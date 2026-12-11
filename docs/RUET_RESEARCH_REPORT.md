@@ -60,4 +60,4 @@ The import ran against local Supabase using the existing PostgreSQL schema. The 
 
 The existing catalog requires a year and non-empty abstract. For a thesis with only a documented completion year, the database uses it for filtering and the interface labels it as a completion year. A supplied editorial summary gets its own label. A record without either an abstract or summary displays an availability note. Undated records remain in the verified export. No unverified lead was imported.
 
-The hosted project's SQL Editor requires owner access to apply the existing schema and RUET seed. The [deployment guide](../DEPLOYMENT_GUIDE.md) lists the commands and the hosted verification steps.
+The hosted Supabase catalog and the [live archive](https://thesisbridge-ruet.vercel.app/research) both returned all 66 eligible record IDs on 11 December 2026. The [deployment guide](../DEPLOYMENT_GUIDE.md) lists the commands and the hosted verification steps.
