@@ -1071,11 +1071,12 @@
     "research_domain": "Construction Materials",
     "doi": "10.7764/rdlc.23.2.413",
     "publication_url": "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/view/58819",
-    "pdf_url": "https://www.scielo.cl/pdf/rconst/v23n2/0718-915X-rconst-23-02-413.pdf",
+    "pdf_url": "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/download/58819/64548/249734",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
       "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/view/58819",
+      "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/download/58819/64548/249734",
       "https://revistaschilenas.uchile.cl/handle/2250/251220"
     ],
     "source_type": "Publisher article",
@@ -1109,15 +1110,54 @@
     ],
     "research_domain": "Materials Engineering",
     "doi": "10.46254/ba08.20250426",
-    "publication_url": "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf",
+    "publication_url": "https://index.ieomsociety.org/index.cfm/item/58321",
     "pdf_url": "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://index.ieomsociety.org/index.cfm/item/58321",
       "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf"
     ],
     "source_type": "Official conference proceedings",
     "affiliation_evidence": "The IEOM Society proceedings identify the affiliation of all listed authors as RUET's Department of Materials Science and Engineering.",
+    "verification_status": "verified"
+  },
+  {
+    "title": "A Multi Skill-based Project Scheduling and Materials Ordering Problem under Constrained Resources",
+    "authors": [
+      "Md. Limonur Rahman Lingkon",
+      "Md. Asadujjaman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Industrial & Production Engineering",
+    "supervisor": null,
+    "research_type": "Conference Paper",
+    "academic_level": null,
+    "publication_year": 2025,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The conference paper considers workforce assignment, equipment availability, and material ordering together when scheduling a construction project with limited resources.",
+    "keywords": [
+      "supply chain",
+      "project scheduling",
+      "resource constraints",
+      "material ordering",
+      "workforce assignment"
+    ],
+    "research_domain": "Operations Research",
+    "doi": "10.46254/ba08.20250227",
+    "publication_url": "https://index.ieomsociety.org/index.cfm/item/58225",
+    "pdf_url": "https://ieomsociety.org/proceedings/bangladesh2025/227.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://index.ieomsociety.org/index.cfm/item/58225",
+      "https://ieomsociety.org/proceedings/bangladesh2025/227.pdf",
+      "https://www.ipe.ruet.ac.bd/Asadujjaman"
+    ],
+    "source_type": "Official conference proceedings and university sources",
+    "affiliation_evidence": "The publisher’s proceedings name both authors and identify the RUET Department of Industrial & Production Engineering. The supervisor’s official RUET bibliography lists the paper separately from the 2026 master’s thesis.",
     "verification_status": "verified"
   }
 ]

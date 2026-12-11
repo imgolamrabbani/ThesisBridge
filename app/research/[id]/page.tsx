@@ -6,7 +6,7 @@ import { BookmarkControl, CitationCopy } from "@/components/record-actions";
 import { RecordLabel } from "@/components/record-label";
 import { hasSupabase } from "@/lib/config";
 import { doiLink, formatCitation, getPaper, METADATA_ONLY_ABSTRACT, type Match, uuidPattern, validExternalUrl } from "@/lib/research";
-import { getRuetMetadata } from "@/lib/ruet-metadata";
+import { getPublicationUrl, getRuetMetadata } from "@/lib/ruet-metadata";
 import { createClient } from "@/lib/supabase/server";
 
 export default async function ResearchDetail({ params }: { params: Promise<{ id: string }> }) {
@@ -25,7 +25,6 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
   ]);
 
   const matches = (related?.data ?? []) as Match[];
-  const citation = formatCitation(paper);
   const catalog = paper.verification_status === "verified" ? getRuetMetadata(paper.id) : undefined;
   const publicationYear = catalog ? catalog.publication_year : paper.publication_year;
   const completionYear = catalog?.completion_year;
@@ -33,18 +32,19 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
   const summary = !catalog?.abstract && catalog?.summary === paper.abstract;
   const pdf = paper.pdf_path ? `/research/${id}/files/pdf` : validExternalUrl(paper.pdf_url);
   const dataset = paper.dataset_path ? `/research/${id}/files/dataset` : validExternalUrl(paper.dataset_url);
-  const source = validExternalUrl(paper.source_url);
+  const publication = getPublicationUrl(paper, catalog);
+  const citation = formatCitation(paper, publication ?? (catalog ? pdf : null));
   const doi = doiLink(paper.doi);
   const evidenceLinks = (catalog?.source_urls ?? []).flatMap((value) => {
     const href = validExternalUrl(value);
-    return href && href !== source && href !== doi ? [{ href, label: new URL(href).hostname }] : [];
+    return href && href !== publication && href !== doi && href !== pdf ? [{ href, label: new URL(href).hostname }] : [];
   });
   const resources = [
-    { href: pdf, label: "PDF", icon: FileText },
+    { href: publication !== pdf ? publication : null, label: "Open publication", icon: Globe },
+    { href: pdf, label: "Read PDF", icon: FileText },
     { href: dataset, label: "Dataset", icon: Database },
     { href: validExternalUrl(catalog?.source_code_url), label: "Source code", icon: Code },
-    { href: source === doi ? null : source, label: metadataOnly || (catalog && !catalog.publication_url) ? "Source record" : "Original publication", icon: Globe },
-    { href: doi, label: "DOI record", icon: Link2 },
+    { href: doi === publication ? null : doi, label: "DOI record", icon: Link2 },
   ].flatMap(({ href, ...resource }) => href ? [{ href, ...resource }] : []);
 
   const facts = [
@@ -88,10 +88,10 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
             </div>
           ) : null}
         </header>
-        {resources.length > 0 ? (
+        {resources.length > 0 || catalog ? (
           <section className="record-file-bar" aria-labelledby="record-files">
             <h2 id="record-files">Available resources</h2>
-            <ul>
+            {resources.length > 0 ? <ul>
               {resources.map(({ href, label, icon: Icon }) => (
                 <li key={label}>
                   <a href={href} target="_blank" rel="noopener noreferrer">
@@ -102,7 +102,7 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
                   </a>
                 </li>
               ))}
-            </ul>
+            </ul> : <p className="muted">No public copy is linked. See the verification sources for the thesis metadata.</p>}
           </section>
         ) : null}
         <div className="publication-layout">

@@ -707,11 +707,12 @@
     ],
     "research_domain": "Computer Vision",
     "doi": "10.1109/ncim65934.2025.11160152",
-    "publication_url": "https://doi.org/10.1109/ncim65934.2025.11160152",
+    "publication_url": "https://ieeexplore.ieee.org/document/11160152/",
     "pdf_url": "https://opus.lib.uts.edu.au/rest/bitstreams/76c2b8f3-131e-4beb-b1ab-2730c17f9132/retrieve",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/11160152/",
       "https://opus.lib.uts.edu.au/handle/10453/192316",
       "https://www.cse.ruet.ac.bd/shylaruet"
     ],
@@ -744,11 +745,12 @@
     ],
     "research_domain": "Data Science",
     "doi": "10.1016/j.caeai.2024.100263",
-    "publication_url": "https://doi.org/10.1016/j.caeai.2024.100263",
+    "publication_url": "https://www.sciencedirect.com/science/article/pii/S2666920X24000663",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S2666920X24000663",
       "https://dblp.org/rec/journals/caeai/SarkerPTH24.html",
       "https://api.crossref.org/works/10.1016/j.caeai.2024.100263",
       "https://eee.ruet.ac.bd/mahitcse",
@@ -818,7 +820,7 @@
     ],
     "research_domain": "Computer Vision",
     "doi": "10.5120/ijca2025924660",
-    "publication_url": "https://doi.org/10.5120/ijca2025924660",
+    "publication_url": "https://ijcaonline.net/archives/volume186/issue76/improving-road-safety-through-deep-learning-based-approaches-for-road-damage-detection-and-classification/",
     "pdf_url": "https://ijcaonline.org/archives/volume186/number76/hasan-2025-ijca-924660.pdf",
     "dataset_url": null,
     "source_code_url": null,
@@ -854,11 +856,12 @@
     ],
     "research_domain": "Wireless Communications",
     "doi": "10.1109/iccit60459.2023.10441651",
-    "publication_url": "https://doi.org/10.1109/iccit60459.2023.10441651",
+    "publication_url": "https://ieeexplore.ieee.org/document/10441651/",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/10441651/",
       "https://api.crossref.org/works/10.1109/ICCIT60459.2023.10441651",
       "https://ruet.ac.bd/public/index.php/tarekhassan"
     ],
@@ -929,17 +932,57 @@
     ],
     "research_domain": "Electrical Power Systems",
     "doi": "10.1109/peeiacon63629.2024.10799956",
-    "publication_url": "https://doi.org/10.1109/peeiacon63629.2024.10799956",
+    "publication_url": "https://ieeexplore.ieee.org/document/10799956/",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/10799956/",
       "https://api.crossref.org/works/10.1109/peeiacon63629.2024.10799956",
       "https://www.ece.ruet.ac.bd/publications",
       "https://urp.ruet.ac.bd/public/index.php/fariya"
     ],
     "source_type": "Publisher and university sources",
     "affiliation_evidence": "IEEE’s Crossref deposit lists both authors with the RUET Electrical & Computer Engineering department. RUET ECE’s departmental bibliography independently lists the paper.",
+    "verification_status": "verified"
+  },
+  {
+    "title": "A novel Fuzzy logic based flux weakening speed control for IPMSM drive with variable direct and quadrature axis inductances",
+    "authors": [
+      "M. J. Hossain",
+      "M. S. Hossain",
+      "M. A. Hoque",
+      "M. S. Anower"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": null,
+    "research_type": "Conference Paper",
+    "academic_level": null,
+    "publication_year": 2007,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "This ICCIT paper studies speed control of an interior permanent-magnet synchronous motor in the field-weakening region, accounting for variable direct- and quadrature-axis inductances.",
+    "keywords": [
+      "fuzzy logic",
+      "field weakening",
+      "motor speed control",
+      "permanent-magnet synchronous motor"
+    ],
+    "research_domain": "Electrical Power Systems",
+    "doi": "10.1109/iccitechn.2007.4579367",
+    "publication_url": "https://ieeexplore.ieee.org/document/4579367/",
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/4579367/",
+      "https://api.crossref.org/works/10.1109/ICCITECHN.2007.4579367",
+      "https://che.ruet.ac.bd/enggselim"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "IEEE metadata deposited with Crossref identifies the RUET Department of Electrical and Electronic Engineering for M. J. Hossain, M. S. Hossain, and M. S. Anower. The official RUET bibliography lists the 2007 conference paper and the 2006 undergraduate thesis as separate outputs.",
     "verification_status": "verified"
   }
 ]

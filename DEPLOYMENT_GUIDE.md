@@ -8,7 +8,7 @@ The hosted Supabase catalog still requires the two SQL scripts below. Apply them
 
 1. Open your Supabase project's **SQL Editor**. Run [supabase/setup.sql](supabase/setup.sql) as the project owner. It creates catalog tables, profile provisioning, search and review functions, RLS, and the private `research-files` bucket.
 2. Run [supabase/ruet-research-seed.sql](supabase/ruet-research-seed.sql). It inserts the verified RUET records that have a documented publication or completion year, preserving existing rows. The separate [demo seed](supabase/seed.sql) is useful for a local test catalog.
-3. Run the query below in the SQL Editor. A fresh database seeded with the RUET import has 36 approved, source-verified records. The research report describes why verified undated records stay in the export.
+3. Run the query below in the SQL Editor. A fresh database seeded with the RUET import has 66 approved, source-verified records. The research report describes why verified undated records stay in the export.
 
 ```sql
 select * from public.archive_stats();

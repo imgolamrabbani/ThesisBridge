@@ -3,7 +3,7 @@ import { FileText, Link2, Table2 } from "lucide-react";
 import { METADATA_ONLY_ABSTRACT, type Paper, validExternalUrl } from "@/lib/research";
 
 import { RecordLabel } from "@/components/record-label";
-import { getRuetMetadata } from "@/lib/ruet-metadata";
+import { getPublicationUrl, getRuetMetadata } from "@/lib/ruet-metadata";
 
 export function ResearchRow({ paper }: { paper: Paper }) {
   const metadata = paper.verification_status === "verified" ? getRuetMetadata(paper.id) : undefined;
@@ -11,7 +11,7 @@ export function ResearchRow({ paper }: { paper: Paper }) {
   const href = `/research/${paper.id}`;
   const pdf = paper.pdf_path ? `${href}/files/pdf` : validExternalUrl(paper.pdf_url);
   const dataset = paper.dataset_path ? `${href}/files/dataset` : validExternalUrl(paper.dataset_url);
-  const source = validExternalUrl(paper.source_url);
+  const publication = getPublicationUrl(paper, metadata);
 
   return (
     <article className="research-row">
@@ -29,11 +29,11 @@ export function ResearchRow({ paper }: { paper: Paper }) {
         <span className="row-year">{completionDate ? `Completed ${paper.publication_year}` : paper.publication_year}</span>
         <RecordLabel status={paper.verification_status} />
         {paper.status !== "approved" && <span className="record-label capitalize">{paper.status}</span>}
-        {(pdf || dataset || source) && (
+        {(pdf || dataset || publication) && (
           <div className="row-files">
             {pdf && <a href={pdf} target="_blank" rel="noopener noreferrer"><FileText size={13} aria-hidden="true" /> PDF</a>}
             {dataset && <a href={dataset} target="_blank" rel="noopener noreferrer"><Table2 size={13} aria-hidden="true" /> Dataset</a>}
-            {source && <a href={source} target="_blank" rel="noopener noreferrer"><Link2 size={13} aria-hidden="true" /> Source</a>}
+            {publication && publication !== pdf && <a href={publication} target="_blank" rel="noopener noreferrer"><Link2 size={13} aria-hidden="true" /> Publication</a>}
           </div>
         )}
       </div>

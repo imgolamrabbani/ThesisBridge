@@ -104,13 +104,13 @@ export function doiLink(doi: string | null) {
   return `https://doi.org/${value.split("/").map(encodeURIComponent).join("/")}`;
 }
 
-export function formatCitation(paper: Paper) {
+export function formatCitation(paper: Paper, publicationUrl = validExternalUrl(paper.source_url)) {
   if (paper.verification_status === "synthetic") {
     return `${paper.title} (${paper.publication_year}). ResearchHub demonstration record.`;
   }
 
   const authors = paper.authors.join(", ");
-  const source = doiLink(paper.doi) ?? validExternalUrl(paper.source_url);
+  const source = doiLink(paper.doi) ?? publicationUrl;
   return [
     authors ? `${authors}.` : null,
     `(${paper.publication_year}).`,

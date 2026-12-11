@@ -131,3 +131,28 @@ test("verified RUET records show source provenance and a documented date", async
   await expect(page.getByRole("heading", { name: "Record information" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Available resources" })).toBeVisible();
 });
+
+test("sidebar uses the official RUET emblem with the university name", async ({ page }) => {
+  await page.goto("/");
+  const university = page.getByRole("link", { name: "Rajshahi University of Engineering & Technology", exact: true });
+  await expect(university).toHaveAttribute("href", "https://www.ruet.ac.bd/");
+  await expect.poll(() => university.locator("img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await expect(university).toBeVisible();
+});
+
+test("uses the publisher and PDF for an article and shows supervision evidence for an unlinked thesis", async ({ page }) => {
+  test.skip(process.env.TEST_RUET_IMPORT !== "1", "Requires the expanded verified RUET import");
+  await page.goto("/research?q=BengaliNet");
+  await expect(page.getByRole("link", { name: "Publication", exact: true })).toHaveAttribute("href", "https://www.mdpi.com/2076-3417/11/15/6845");
+  await page.getByRole("link", { name: /BengaliNet/ }).click();
+  await expect(page.getByRole("link", { name: /^Open publication/ })).toHaveAttribute("href", "https://www.mdpi.com/2076-3417/11/15/6845");
+  await expect(page.getByRole("link", { name: /^Read PDF/ })).toHaveAttribute("href", /applsci-11-06845\.pdf$/);
+
+  await page.goto("/research/1a39dde4-e178-7bd9-e887-e0aad7f7036d");
+  await expect(page.getByText("No public copy is linked.", { exact: false })).toBeVisible();
+  await expect(page.getByRole("link", { name: /^Open publication/ })).toHaveCount(0);
+  const evidence = page.getByRole("region", { name: "Source verification" });
+  await expect(evidence.getByRole("link", { name: /^www\.ipe\.ruet\.ac\.bd/ })).toHaveAttribute("href", "https://www.ipe.ruet.ac.bd/Asadujjaman");
+});

@@ -1,5 +1,9 @@
 # ResearchHub test report
 
+## RUET catalog expansion
+
+The expanded catalog was tested on local Supabase. It added 30 records and refreshed seven publication or PDF links, bringing the local verified count to 66. A repeat inserted and updated zero rows. The Node.js 22 production build, lint, TypeScript, and 10 configured discovery browser tests passed. Chrome checked the official RUET emblem and university name at desktop and mobile widths, the work-level publisher and PDF links for BengaliNet, and the verification-only link for the Lingkon thesis.
+
 ## Workspace redesign and RUET collection
 
 - The Node.js 22 production build, lint, and TypeScript checks passed.

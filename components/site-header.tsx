@@ -1,6 +1,7 @@
 "use client";
 
 import { BookOpen, Bookmark, CircleHelp, Compass, Library, Menu, Plus, X } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
@@ -23,6 +24,7 @@ function sectionTitle(path: string) {
 
 export function SiteHeader({ name, institution, signedIn }: { name: string; institution: string; signedIn: boolean }) {
   const path = usePathname();
+  const showRuetCrest = /^(ruet|rajshahi university of engineering (?:&|and) technology(?:\s*\(ruet\))?)$/i.test(institution);
   const [menuPath, setMenuPath] = useState<string | null>(null);
   const menuButton = useRef<HTMLButtonElement>(null);
   const rail = useRef<HTMLElement>(null);
@@ -83,7 +85,14 @@ export function SiteHeader({ name, institution, signedIn }: { name: string; inst
           </div>
           <div className="rail-footer">
             {navItem({ href: "/about", label: "About the archive", icon: CircleHelp })}
-            <span>{institution}</span>
+            {showRuetCrest ? (
+              <a className="rail-institution" href="https://www.ruet.ac.bd/" target="_blank" rel="noopener noreferrer">
+                <span className="rail-institution-crest">
+                  <Image src="/ruet-website-wordmark.png" alt="" width={445} height={80} unoptimized />
+                </span>
+                <span>{institution}</span>
+              </a>
+            ) : <span className="rail-institution">{institution}</span>}
           </div>
         </nav>
       </aside>

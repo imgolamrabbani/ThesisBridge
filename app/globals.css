@@ -75,7 +75,7 @@ h3 { font-weight: 670; }
 .brand-mark { display: inline-grid; place-items: center; flex: 0 0 26px; height: 26px; border-radius: 5px; background: var(--accent); color: white; }
 .rail-nav { display: flex; flex: 1; flex-direction: column; gap: 22px; padding-top: 15px; }
 .rail-group { display: grid; gap: 2px; }
-.rail-group > p, .rail-footer > span { padding-inline: 8px; color: var(--muted); font-size: .74rem; font-weight: 620; }
+.rail-group > p { padding-inline: 8px; color: var(--muted); font-size: .74rem; font-weight: 620; }
 .rail-group > p { padding-bottom: 5px; }
 .rail-link { display: flex; align-items: center; gap: 9px; min-height: 35px; border-radius: 4px; padding: 7px 8px; font-size: .87rem; font-weight: 590; }
 .rail-link svg { color: var(--muted); }
@@ -83,7 +83,10 @@ h3 { font-weight: 670; }
 .rail-link[aria-current="page"] svg { color: inherit; }
 .rail-link:hover { background: #e3eae2; }
 .rail-footer { display: grid; gap: 5px; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--line); }
-.rail-footer > span { font-weight: 520; line-height: 1.38; }
+.rail-institution { display: flex; align-items: center; gap: 7px; padding: 5px 6px 4px; color: var(--muted); font-size: .75rem; font-weight: 620; line-height: 1.35; }
+a.rail-institution:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .15em; }
+.rail-institution-crest { display: block; flex: 0 0 39px; height: 44px; overflow: hidden; }
+.rail-institution-crest img { display: block; width: auto; height: 100%; max-width: none; }
 .menu-toggle, .mobile-brand { display: none; }
 
 .archive { padding-block: 31px 45px; }

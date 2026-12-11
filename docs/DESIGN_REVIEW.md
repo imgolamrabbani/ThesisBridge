@@ -19,3 +19,5 @@ ResearchHub uses two neutral surfaces, thin rules, and a single forest accent. B
 2. The second pass checked those changes on the RUET catalog. At 390 px the result group moved up by about 155 px, with two complete records visible. At 768 px the Topic Explorer guide still wrapped into a narrow column above the results. The final refinement put the form and results in reading order at that width and explained the overlap score next to the matches. Final Chrome captures show the archive, a verified RUET record, and Topic Explorer before and after a successful query at all four widths.
 
 Browser checks covered keyboard navigation and Escape, search and filter persistence, clearing filters, citation copying, live similarity results, and viewport overflow. The repository also uses a pending state, a retry link that retains search and filters, and separate zero-result and absent-catalog messages.
+
+The lower-left sidebar uses the emblem displayed in the official RUET website masthead alongside the full institution name. [RUET masthead asset](https://www.ruet.ac.bd/public/assets/images/ruet_website_logo2.png)

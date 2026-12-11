@@ -11,6 +11,12 @@
       "eaf64495-7435-4fff-e4f7-7a4dffe43f7a"
     ]
   },
+  "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/download/58819/64548/249734": {
+    "origin": "revistadelaconstruccion.uc.cl",
+    "record_ids": [
+      "eaf64495-7435-4fff-e4f7-7a4dffe43f7a"
+    ]
+  },
   "https://revistaschilenas.uchile.cl/handle/2250/251220": {
     "origin": "revistaschilenas.uchile.cl",
     "record_ids": [
@@ -51,6 +57,24 @@
       "32a3913a-c107-37c1-95ef-29eddd085618"
     ]
   },
+  "https://www.mdpi.com/2071-1050/14/21/14061": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "04dbdfb9-270a-828c-c41b-593cc2b29854"
+    ]
+  },
+  "https://www.mdpi.com/2673-7590/6/3/105": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "6be8bc19-e896-b6b1-8ac0-5f59f6eb6202"
+    ]
+  },
+  "https://www.sciencedirect.com/science/article/pii/S2666920X24000663": {
+    "origin": "www.sciencedirect.com",
+    "record_ids": [
+      "6e681bab-8e78-ffed-cc1c-75316141519a"
+    ]
+  },
   "https://dblp.org/rec/journals/caeai/SarkerPTH24.html": {
     "origin": "dblp.org",
     "record_ids": [
@@ -73,6 +97,31 @@
     "origin": "linkinghub.elsevier.com",
     "record_ids": [
       "6e681bab-8e78-ffed-cc1c-75316141519a"
+    ]
+  },
+  "https://www.mdpi.com/2076-3417/11/15/6845": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "0fbe771b-6e75-5b29-efb9-88b98b8871d7"
+    ]
+  },
+  "https://www.cse.ruet.ac.bd/publications": {
+    "origin": "www.cse.ruet.ac.bd",
+    "record_ids": [
+      "0fbe771b-6e75-5b29-efb9-88b98b8871d7",
+      "bc4fa2c1-d16a-b0b3-d2f3-0b5b72bb0ddc"
+    ]
+  },
+  "https://www.mdpi.com/1424-8220/21/24/8407": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "bc4fa2c1-d16a-b0b3-d2f3-0b5b72bb0ddc"
+    ]
+  },
+  "https://www.mdpi.com/1999-4893/19/9/729": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "8cc78366-c216-1ea6-535c-a87be6b9cb5f"
     ]
   },
   "https://phy.ruet.ac.bd/public/index.php/news-and-event/historic-moment-cse-ruet-awards-its-first-ever-phd-degree": {
@@ -131,6 +180,12 @@
       "f3e09fd3-d71a-2349-7f27-ad7d92076501"
     ]
   },
+  "https://ieeexplore.ieee.org/document/11160152/": {
+    "origin": "ieeexplore.ieee.org",
+    "record_ids": [
+      "9562f7b9-f4dc-4c93-af50-b72091342533"
+    ]
+  },
   "https://opus.lib.uts.edu.au/handle/10453/192316": {
     "origin": "opus.lib.uts.edu.au",
     "record_ids": [
@@ -156,6 +211,12 @@
       "e7791a70-bd2f-6c35-8b3a-c3b8ee0b3230"
     ]
   },
+  "https://ieeexplore.ieee.org/document/10799956/": {
+    "origin": "ieeexplore.ieee.org",
+    "record_ids": [
+      "b0a276d2-4b7d-29c4-aede-2c4a8171fe42"
+    ]
+  },
   "https://api.crossref.org/works/10.1109/peeiacon63629.2024.10799956": {
     "origin": "api.crossref.org",
     "record_ids": [
@@ -175,6 +236,12 @@
       "d0a0e5e3-0c88-401f-9967-7f475b0adea1"
     ]
   },
+  "https://www.mdpi.com/2227-7080/11/5/134": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "729398f4-5529-de59-107a-e30638e036af"
+    ]
+  },
   "https://www.ruet.ac.bd/publications": {
     "origin": "www.ruet.ac.bd",
     "record_ids": [
@@ -186,7 +253,26 @@
     "origin": "che.ruet.ac.bd",
     "record_ids": [
       "9462aae8-1e7c-c95c-90fa-1215fe2eccac",
+      "7fb4155c-2b14-d5a1-5a05-8142474be758",
       "8e0d4e27-020c-018c-aff9-dbc7e66f7f13"
+    ]
+  },
+  "https://ieeexplore.ieee.org/document/4579367/": {
+    "origin": "ieeexplore.ieee.org",
+    "record_ids": [
+      "7fb4155c-2b14-d5a1-5a05-8142474be758"
+    ]
+  },
+  "https://api.crossref.org/works/10.1109/ICCITECHN.2007.4579367": {
+    "origin": "api.crossref.org",
+    "record_ids": [
+      "7fb4155c-2b14-d5a1-5a05-8142474be758"
+    ]
+  },
+  "https://www.mdpi.com/2071-1050/16/18/8051": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "b4d4efe9-41ba-50b3-598e-7a02b8f25e73"
     ]
   },
   "https://www.eee.ruet.ac.bd/sohel": {
@@ -201,11 +287,33 @@
       "9934794b-a5e1-a59e-9aa2-8d6ee1c70138"
     ]
   },
+  "https://mse.ruet.ac.bd/mri.sheikh": {
+    "origin": "mse.ruet.ac.bd",
+    "record_ids": [
+      "5c7118c5-4b8a-9b05-4ef9-2e555f29ec77",
+      "7e39b1be-42d4-79c4-f1f9-77eac9af3d18",
+      "2bb0dc61-2b25-9609-d8b7-cd7a38959c44",
+      "919019ef-f601-e161-bc50-6186fb36d2f5"
+    ]
+  },
   "https://mmh-mahmud.github.io/": {
     "origin": "mmh-mahmud.github.io",
     "record_ids": [
       "62f7bf0b-42c0-fa3b-9f00-32c7e226313a",
       "2460870a-ccb4-bb06-5905-e7ef1d67ec7d"
+    ]
+  },
+  "https://www.mdpi.com/2071-1050/14/13/7802": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "e13cb41f-22cd-2fa8-73bc-cd4de198bc08"
+    ]
+  },
+  "https://www.eee.ruet.ac.bd/publications": {
+    "origin": "www.eee.ruet.ac.bd",
+    "record_ids": [
+      "e13cb41f-22cd-2fa8-73bc-cd4de198bc08",
+      "9fd08da2-c03d-666b-d824-24d304c25d37"
     ]
   },
   "https://hstu.ac.bd/teacher/hassanul": {
@@ -227,6 +335,24 @@
       "9934794b-a5e1-a59e-9aa2-8d6ee1c70138"
     ]
   },
+  "https://www.mdpi.com/2227-9717/12/3/546": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "9fd08da2-c03d-666b-d824-24d304c25d37"
+    ]
+  },
+  "https://gce.ruet.ac.bd/prof.dr.masudrana": {
+    "origin": "gce.ruet.ac.bd",
+    "record_ids": [
+      "5c380c4b-0b1a-1e63-1842-b7f46ef6633e"
+    ]
+  },
+  "https://ieeexplore.ieee.org/document/10441651/": {
+    "origin": "ieeexplore.ieee.org",
+    "record_ids": [
+      "b2f3c6da-3c3d-bcdf-d352-4cb1eb47e008"
+    ]
+  },
   "https://api.crossref.org/works/10.1109/ICCIT60459.2023.10441651": {
     "origin": "api.crossref.org",
     "record_ids": [
@@ -243,13 +369,44 @@
       "806249dc-13c6-1ceb-4972-16981ac4afa6"
     ]
   },
+  "https://index.ieomsociety.org/index.cfm/item/58225": {
+    "origin": "index.ieomsociety.org",
+    "record_ids": [
+      "939bd10d-e43b-b56e-cc12-821596ca41ee"
+    ]
+  },
+  "https://ieomsociety.org/proceedings/bangladesh2025/227.pdf": {
+    "origin": "ieomsociety.org",
+    "record_ids": [
+      "939bd10d-e43b-b56e-cc12-821596ca41ee"
+    ]
+  },
   "https://www.ipe.ruet.ac.bd/Asadujjaman": {
     "origin": "www.ipe.ruet.ac.bd",
     "record_ids": [
+      "939bd10d-e43b-b56e-cc12-821596ca41ee",
       "1a39dde4-e178-7bd9-e887-e0aad7f7036d",
       "4aa0bbe4-5cd1-a78a-6932-b326fd69359d",
       "66ce29c6-1e97-8995-ec42-a264296cf9ef",
       "8936f114-9521-1fa1-7785-fa97b67c7693"
+    ]
+  },
+  "https://link.springer.com/article/10.1007/s44163-026-01983-w": {
+    "origin": "link.springer.com",
+    "record_ids": [
+      "98cda9d6-ee66-8e9e-e7be-7006c38de4eb"
+    ]
+  },
+  "https://link.springer.com/article/10.1007/s11356-022-19178-y": {
+    "origin": "link.springer.com",
+    "record_ids": [
+      "576fb292-3682-58fd-c0e2-e0bb227d4beb"
+    ]
+  },
+  "https://index.ieomsociety.org/index.cfm/item/58321": {
+    "origin": "index.ieomsociety.org",
+    "record_ids": [
+      "64c5665c-8b6d-3006-11d1-14f9f8591364"
     ]
   },
   "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf": {
@@ -274,6 +431,12 @@
       "84b77115-b768-7577-7605-499ae52b242c"
     ]
   },
+  "https://link.springer.com/article/10.1007/s10973-026-15845-1": {
+    "origin": "link.springer.com",
+    "record_ids": [
+      "099d4469-c5ca-e3f9-72f9-a287cdd45990"
+    ]
+  },
   "https://www.mdpi.com/1996-1073/16/4/1571": {
     "origin": "www.mdpi.com",
     "record_ids": [
@@ -290,6 +453,58 @@
     "origin": "phy.ruet.ac.bd",
     "record_ids": [
       "e79ae549-9e85-41f1-fef5-39cf2459c58a"
+    ]
+  },
+  "https://www.mdpi.com/2220-9964/11/4/220": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "7186aa0d-7c28-d409-9bab-fafc8fb45a18"
+    ]
+  },
+  "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=16": {
+    "origin": "www.bip.org.bd",
+    "record_ids": [
+      "232380cf-6b77-6203-8ab8-a299e77adba4",
+      "874f5c34-1da1-a221-1a77-d274d9857714"
+    ]
+  },
+  "https://www.urp.ruet.ac.bd/hjaiid01": {
+    "origin": "www.urp.ruet.ac.bd",
+    "record_ids": [
+      "232380cf-6b77-6203-8ab8-a299e77adba4"
+    ]
+  },
+  "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=15": {
+    "origin": "www.bip.org.bd",
+    "record_ids": [
+      "5b02f2ee-cc5a-9d66-c451-df78014eb44c",
+      "41e8c385-f895-dbe4-b0e2-f087e79ca428",
+      "76577dbb-5e17-d57e-ce08-098df6bb54c7"
+    ]
+  },
+  "https://www.mdpi.com/2072-4292/12/20/3363": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "81114178-8e7f-7e58-97f1-0e45fc648402"
+    ]
+  },
+  "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=17": {
+    "origin": "www.bip.org.bd",
+    "record_ids": [
+      "f92e9438-cd2e-18a6-24c9-b6e55cf2bcbd",
+      "d7e17637-b128-ef7f-2981-a37938334bf3"
+    ]
+  },
+  "https://www.mdpi.com/2220-9964/7/12/453": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "3452e0a4-ac87-060e-7c69-12621b46d6c0"
+    ]
+  },
+  "https://www.mdpi.com/2673-7086/6/3/88": {
+    "origin": "www.mdpi.com",
+    "record_ids": [
+      "6718b74c-6d08-7c8f-898f-a4b0ae64dccb"
     ]
   },
   "https://www.mdpi.com/2220-9964/11/5/313": {

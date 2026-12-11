@@ -75,11 +75,12 @@
     "research_domain": "Construction Materials",
     "doi": "10.7764/rdlc.23.2.413",
     "publication_url": "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/view/58819",
-    "pdf_url": "https://www.scielo.cl/pdf/rconst/v23n2/0718-915X-rconst-23-02-413.pdf",
+    "pdf_url": "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/download/58819/64548/249734",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
       "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/view/58819",
+      "https://revistadelaconstruccion.uc.cl/index.php/RDLC/article/download/58819/64548/249734",
       "https://revistaschilenas.uchile.cl/handle/2250/251220"
     ],
     "source_type": "Publisher article",
@@ -295,6 +296,91 @@
     "import_eligible": true
   },
   {
+    "title": "Proposal of Resilient Housing Features for the Disaster Affected Community of Bangladesh",
+    "authors": [
+      "G. M. Harun-Or-Rashid",
+      "Juan Jose Castro",
+      "Mithun Chakrabartty",
+      "Md. Kamruzzaman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Civil Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2022,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The article examines whether post-cyclone reconstruction met household needs in Bangladesh and proposes design changes for resilient housing.",
+    "keywords": [
+      "post-disaster housing",
+      "housing reconstruction",
+      "cyclone resilience"
+    ],
+    "research_domain": "Structural Engineering",
+    "doi": "10.3390/su142114061",
+    "publication_url": "https://www.mdpi.com/2071-1050/14/21/14061",
+    "pdf_url": "https://pub.mdpi-res.com/sustainability/sustainability-14-14061/article_deploy/sustainability-14-14061.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2071-1050/14/21/14061"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Sustainability lists Mithun Chakrabartty and Md. Kamruzzaman from RUET’s Department of Civil Engineering.",
+    "verification_status": "verified",
+    "id": "04dbdfb9-270a-828c-c41b-593cc2b29854",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Seasonal Patterns and Future Projections of ADAS and ADS Crashes: A Time-Series Forecasting Study",
+    "authors": [
+      "Joydeep Banik",
+      "Md Emon Miah",
+      "Arman Hossain",
+      "Md Sifat Bin Siraj",
+      "Armana Sabiha Huq",
+      "Tiziana Campisi"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Civil Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2026,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors compare historical crash patterns for vehicles fitted with driver assistance or automated driving systems and model future trends.",
+    "keywords": [
+      "road safety",
+      "advanced driver assistance",
+      "crash trends",
+      "time series"
+    ],
+    "research_domain": "Transportation Engineering",
+    "doi": "10.3390/futuretransp6030105",
+    "publication_url": "https://www.mdpi.com/2673-7590/6/3/105",
+    "pdf_url": "https://pub.mdpi-res.com/futuretransp/futuretransp-06-00105/article_deploy/futuretransp-06-00105.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2673-7590/6/3/105"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Future Transportation identifies Md Emon Miah as affiliated with RUET’s Department of Civil Engineering.",
+    "verification_status": "verified",
+    "id": "6be8bc19-e896-b6b1-8ac0-5f59f6eb6202",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "Strength Characteristics of Eco-Friendly Concrete Mix with Waste Aggregate Materials",
     "authors": [
       "Mithun Chakrabartty"
@@ -395,11 +481,12 @@
     ],
     "research_domain": "Data Science",
     "doi": "10.1016/j.caeai.2024.100263",
-    "publication_url": "https://doi.org/10.1016/j.caeai.2024.100263",
+    "publication_url": "https://www.sciencedirect.com/science/article/pii/S2666920X24000663",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S2666920X24000663",
       "https://dblp.org/rec/journals/caeai/SarkerPTH24.html",
       "https://api.crossref.org/works/10.1016/j.caeai.2024.100263",
       "https://eee.ruet.ac.bd/mahitcse",
@@ -409,6 +496,141 @@
     "affiliation_evidence": "DBLP and Crossref confirm citation metadata. The published byline identifies the CSE department of RUET and the university faculty bibliography corroborates the article.",
     "verification_status": "verified",
     "id": "6e681bab-8e78-ffed-cc1c-75316141519a",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "BengaliNet: A Low-Cost Novel Convolutional Neural Network for Bengali Handwritten Characters Recognition",
+    "authors": [
+      "Abu Sayeed",
+      "Jungpil Shin",
+      "Md. Al Mehedi Hasan",
+      "Azmain Yakin Srizon",
+      "Md. Mehedi Hasan"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Computer Science & Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2021,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors evaluate a lightweight image classifier for handwritten Bengali numerals and characters.",
+    "keywords": [
+      "Bengali handwriting",
+      "optical character recognition",
+      "deep learning"
+    ],
+    "research_domain": "Computer Vision",
+    "doi": "10.3390/app11156845",
+    "publication_url": "https://www.mdpi.com/2076-3417/11/15/6845",
+    "pdf_url": "https://pub.mdpi-res.com/applsci/applsci-11-06845/article_deploy/applsci-11-06845.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2076-3417/11/15/6845",
+      "https://www.cse.ruet.ac.bd/publications"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "Applied Sciences associates Abu Sayeed, Azmain Yakin Srizon and Md. Mehedi Hasan with RUET CSE. The departmental list also records the article.",
+    "verification_status": "verified",
+    "id": "0fbe771b-6e75-5b29-efb9-88b98b8871d7",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Deep Learning Based Air-Writing Recognition with the Choice of Proper Interpolation Technique",
+    "authors": [
+      "Fuad Al Abir",
+      "Md. Al Siam",
+      "Abu Sayeed",
+      "Md. Al Mehedi Hasan",
+      "Jungpil Shin"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Computer Science & Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2021,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors compare ways to prepare motion trajectories before classifying characters written in the air.",
+    "keywords": [
+      "air-writing",
+      "gesture recognition",
+      "interpolation",
+      "accessibility"
+    ],
+    "research_domain": "Computer Vision",
+    "doi": "10.3390/s21248407",
+    "publication_url": "https://www.mdpi.com/1424-8220/21/24/8407",
+    "pdf_url": "https://pub.mdpi-res.com/sensors/sensors-21-08407/article_deploy/sensors-21-08407.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/1424-8220/21/24/8407",
+      "https://www.cse.ruet.ac.bd/publications"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "Sensors links Fuad Al Abir, Md. Al Siam, Abu Sayeed and Md. Al Mehedi Hasan to RUET CSE. The CSE departmental bibliography corroborates the article.",
+    "verification_status": "verified",
+    "id": "bc4fa2c1-d16a-b0b3-d2f3-0b5b72bb0ddc",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "EDBERT: Predicting Emergency Department Disposition Using a BERT-Based Architecture",
+    "authors": [
+      "Md Ali Hossain",
+      "Krishan Chavinda",
+      "Mitchell D. Woodbright",
+      "Isuru Senadheera",
+      "Srikandabala Kogul",
+      "Sam Freeman",
+      "Mark Putland",
+      "Hamed Akhlaghi",
+      "Damminda Alahakoon",
+      "Md Anisur Rahman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Computer Science & Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2026,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors evaluate a language model that combines triage notes and patient context to predict emergency-department disposition.",
+    "keywords": [
+      "emergency department",
+      "triage text",
+      "natural language processing",
+      "decision support"
+    ],
+    "research_domain": "Data Science",
+    "doi": "10.3390/a19090729",
+    "publication_url": "https://www.mdpi.com/1999-4893/19/9/729",
+    "pdf_url": "https://pub.mdpi-res.com/algorithms/algorithms-19-00729/article_deploy/algorithms-19-00729.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/1999-4893/19/9/729"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Algorithms lists Md Ali Hossain with RUET’s Department of Computer Science and Engineering as one of his byline affiliations.",
+    "verification_status": "verified",
+    "id": "8cc78366-c216-1ea6-535c-a87be6b9cb5f",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -558,7 +780,7 @@
     ],
     "research_domain": "Computer Vision",
     "doi": "10.5120/ijca2025924660",
-    "publication_url": "https://doi.org/10.5120/ijca2025924660",
+    "publication_url": "https://ijcaonline.net/archives/volume186/issue76/improving-road-safety-through-deep-learning-based-approaches-for-road-damage-detection-and-classification/",
     "pdf_url": "https://ijcaonline.org/archives/volume186/number76/hasan-2025-ijca-924660.pdf",
     "dataset_url": null,
     "source_code_url": null,
@@ -639,11 +861,12 @@
     ],
     "research_domain": "Computer Vision",
     "doi": "10.1109/ncim65934.2025.11160152",
-    "publication_url": "https://doi.org/10.1109/ncim65934.2025.11160152",
+    "publication_url": "https://ieeexplore.ieee.org/document/11160152/",
     "pdf_url": "https://opus.lib.uts.edu.au/rest/bitstreams/76c2b8f3-131e-4beb-b1ab-2730c17f9132/retrieve",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/11160152/",
       "https://opus.lib.uts.edu.au/handle/10453/192316",
       "https://www.cse.ruet.ac.bd/shylaruet"
     ],
@@ -760,11 +983,12 @@
     ],
     "research_domain": "Electrical Power Systems",
     "doi": "10.1109/peeiacon63629.2024.10799956",
-    "publication_url": "https://doi.org/10.1109/peeiacon63629.2024.10799956",
+    "publication_url": "https://ieeexplore.ieee.org/document/10799956/",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/10799956/",
       "https://api.crossref.org/works/10.1109/peeiacon63629.2024.10799956",
       "https://www.ece.ruet.ac.bd/publications",
       "https://urp.ruet.ac.bd/public/index.php/fariya"
@@ -773,6 +997,50 @@
     "affiliation_evidence": "IEEE’s Crossref deposit lists both authors with the RUET Electrical & Computer Engineering department. RUET ECE’s departmental bibliography independently lists the paper.",
     "verification_status": "verified",
     "id": "b0a276d2-4b7d-29c4-aede-2c4a8171fe42",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Multi-Scale CNN: An Explainable AI-Integrated Unique Deep Learning Framework for Lung-Affected Disease Classification",
+    "authors": [
+      "Ovi Sarkar",
+      "Md. Robiul Islam",
+      "Md. Khalid Syfullah",
+      "Md. Tohidul Islam",
+      "Md. Faysal Ahamed",
+      "Mominul Ahsan",
+      "Julfikar Haider"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Computer Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2023,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors compare a machine-learning classifier across multiple public collections of chest radiographs and examine its explanations.",
+    "keywords": [
+      "chest X-ray",
+      "medical image classification",
+      "explainable AI"
+    ],
+    "research_domain": "Computer Vision",
+    "doi": "10.3390/technologies11050134",
+    "publication_url": "https://www.mdpi.com/2227-7080/11/5/134",
+    "pdf_url": "https://pub.mdpi-res.com/technologies/technologies-11-00134/article_deploy/technologies-11-00134.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2227-7080/11/5/134"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Technologies identifies Ovi Sarkar, Md. Robiul Islam and Md. Khalid Syfullah with RUET’s Department of Electrical and Computer Engineering.",
+    "verification_status": "verified",
+    "id": "729398f4-5529-de59-107a-e30638e036af",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -818,6 +1086,94 @@
     "import_eligible": true
   },
   {
+    "title": "A novel Fuzzy logic based flux weakening speed control for IPMSM drive with variable direct and quadrature axis inductances",
+    "authors": [
+      "M. J. Hossain",
+      "M. S. Hossain",
+      "M. A. Hoque",
+      "M. S. Anower"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": null,
+    "research_type": "Conference Paper",
+    "academic_level": null,
+    "publication_year": 2007,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "This ICCIT paper studies speed control of an interior permanent-magnet synchronous motor in the field-weakening region, accounting for variable direct- and quadrature-axis inductances.",
+    "keywords": [
+      "fuzzy logic",
+      "field weakening",
+      "motor speed control",
+      "permanent-magnet synchronous motor"
+    ],
+    "research_domain": "Electrical Power Systems",
+    "doi": "10.1109/iccitechn.2007.4579367",
+    "publication_url": "https://ieeexplore.ieee.org/document/4579367/",
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://ieeexplore.ieee.org/document/4579367/",
+      "https://api.crossref.org/works/10.1109/ICCITECHN.2007.4579367",
+      "https://che.ruet.ac.bd/enggselim"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "IEEE metadata deposited with Crossref identifies the RUET Department of Electrical and Electronic Engineering for M. J. Hossain, M. S. Hossain, and M. S. Anower. The official RUET bibliography lists the 2007 conference paper and the 2006 undergraduate thesis as separate outputs.",
+    "verification_status": "verified",
+    "id": "7fb4155c-2b14-d5a1-5a05-8142474be758",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "A Techno-Economic Analysis of a Hybrid Microgrid System in a Residential Area of Bangladesh: Optimizing Renewable Energy",
+    "authors": [
+      "Md. Feroz Ali",
+      "Md. Alamgir Hossain",
+      "Mir Md. Julhash",
+      "Md Ashikuzzaman",
+      "Md Shafiul Alam",
+      "Md. Rafiqul Islam Sheikh"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2024,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The article compares the costs and energy performance of several hybrid electricity systems for a residential area in Pabna.",
+    "keywords": [
+      "hybrid microgrid",
+      "residential electricity",
+      "renewable energy",
+      "Bangladesh"
+    ],
+    "research_domain": "Renewable Energy",
+    "doi": "10.3390/su16188051",
+    "publication_url": "https://www.mdpi.com/2071-1050/16/18/8051",
+    "pdf_url": "https://pub.mdpi-res.com/sustainability/sustainability-16-08051/article_deploy/sustainability-16-08051.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2071-1050/16/18/8051"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "The publisher associates coauthor Md. Rafiqul Islam Sheikh with the RUET Department of Electrical and Electronic Engineering.",
+    "verification_status": "verified",
+    "id": "b4d4efe9-41ba-50b3-598e-7a02b8f25e73",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "Advanced PWM Techniques for Multilevel Inverters to Improve Power Quality",
     "authors": [
       "Shuvra Prokash Biswas"
@@ -850,6 +1206,44 @@
     "affiliation_evidence": "Rana’s RUET master’s thesis evaluation list names the student, title, institution and award year. His evaluator role does not establish a supervisor.",
     "verification_status": "verified",
     "id": "ac77eed5-d617-95f4-c77e-af1ea91a91a7",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "An Advanced Control Strategy to Improve LVRT Capability of DFIG Based Wind Farm",
+    "authors": [
+      "Md. Rashidul Islam"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": "Md. Rafiqul Islam Sheikh",
+    "research_type": "Master's Thesis",
+    "academic_level": "Postgraduate",
+    "publication_year": null,
+    "completion_year": 2017,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "low-voltage ride through",
+      "doubly fed induction generators",
+      "wind farms"
+    ],
+    "research_domain": "Renewable Energy",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://mse.ruet.ac.bd/mri.sheikh"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET Electrical & Electronic Engineering faculty profile for Md. Rafiqul Islam Sheikh lists this title and author in its master's supervision table and records an October 2017 award.",
+    "verification_status": "verified",
+    "id": "5c7118c5-4b8a-9b05-4ef9-2e555f29ec77",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -934,6 +1328,85 @@
     "import_eligible": true
   },
   {
+    "title": "Design and Optimization of PV-Based Hybrid Microgrid Systems in Bangladesh",
+    "authors": [
+      "Md. Firoj Ali"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": "Md. Rafiqul Islam Sheikh",
+    "research_type": "PhD Dissertation",
+    "academic_level": "Doctoral",
+    "publication_year": null,
+    "completion_year": 2025,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "solar photovoltaics",
+      "hybrid microgrids",
+      "Bangladesh"
+    ],
+    "research_domain": "Renewable Energy",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://mse.ruet.ac.bd/mri.sheikh"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET Electrical & Electronic Engineering faculty profile for Md. Rafiqul Islam Sheikh lists this title and author in its PhD supervision table and records a 24 December 2025 award.",
+    "verification_status": "verified",
+    "id": "7e39b1be-42d4-79c4-f1f9-77eac9af3d18",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Design of Robust Integral Terminal Sliding Mode Controllers with Exponential Reaching Laws for Solar PV and BESS-Based DC Microgrids with Uncertainties",
+    "authors": [
+      "Sabrina Yeasmin",
+      "Tushar Kanti Roy",
+      "Subarto Kumar Ghosh"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2022,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors study how a controller responds to changes in a solar-and-battery-powered DC microgrid.",
+    "keywords": [
+      "solar photovoltaics",
+      "battery storage",
+      "microgrid control"
+    ],
+    "research_domain": "Electrical Power Systems",
+    "doi": "10.3390/su14137802",
+    "publication_url": "https://www.mdpi.com/2071-1050/14/13/7802",
+    "pdf_url": "https://pub.mdpi-res.com/sustainability/sustainability-14-07802/article_deploy/sustainability-14-07802.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2071-1050/14/13/7802",
+      "https://www.eee.ruet.ac.bd/publications"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "Sustainability lists Subarto Kumar Ghosh in RUET EEE and Sabrina Yeasmin and Tushar Kanti Roy in RUET Electronics and Telecommunication Engineering. The EEE departmental bibliography includes the work.",
+    "verification_status": "verified",
+    "id": "e13cb41f-22cd-2fa8-73bc-cd4de198bc08",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "Development of a Hybrid Metaheuristic Optimization Based Control Platform for Three Phase Microgrid Systems",
     "authors": [
       "Md. Mahmudul Hasan"
@@ -1012,6 +1485,45 @@
     "import_eligible": true
   },
   {
+    "title": "Investigation of AgInSe2-Based Thin Film Heterojunction Solar Cells for Enhanced Energy Conversion",
+    "authors": [
+      "Mst. Aysha Siddika"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": "Md. Rafiqul Islam Sheikh",
+    "research_type": "Master's Thesis",
+    "academic_level": "Postgraduate",
+    "publication_year": null,
+    "completion_year": 2025,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "thin-film solar cells",
+      "heterojunctions",
+      "AgInSe2",
+      "energy conversion"
+    ],
+    "research_domain": "Renewable Energy",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://mse.ruet.ac.bd/mri.sheikh"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET Electrical & Electronic Engineering faculty profile for Md. Rafiqul Islam Sheikh lists this title and author in its master's supervision table and records an 18 October 2025 award.",
+    "verification_status": "verified",
+    "id": "2bb0dc61-2b25-9609-d8b7-cd7a38959c44",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "IoT Based Pilot Wireless Differential Relay",
     "authors": [
       "Md. Fatin Ishraque"
@@ -1084,6 +1596,128 @@
     "affiliation_evidence": "RUET’s institutional bibliography records this 2009 EEE master’s thesis. The author’s official bibliography repeats the entry.",
     "verification_status": "verified",
     "id": "8e0d4e27-020c-018c-aff9-dbc7e66f7f13",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Optimizing Short-Term Photovoltaic Power Forecasting: A Novel Approach with Gaussian Process Regression and Bayesian Hyperparameter Tuning",
+    "authors": [
+      "Md. Samin Safayat Islam",
+      "Puja Ghosh",
+      "Md. Omer Faruque",
+      "Md. Rashidul Islam",
+      "Md. Alamgir Hossain",
+      "Md. Shafiul Alam",
+      "Md. Rafiqul Islam Sheikh"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2024,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The article assesses a statistical forecasting method for short-term power output from solar photovoltaic systems.",
+    "keywords": [
+      "solar forecasting",
+      "Gaussian process regression",
+      "photovoltaic generation"
+    ],
+    "research_domain": "Renewable Energy",
+    "doi": "10.3390/pr12030546",
+    "publication_url": "https://www.mdpi.com/2227-9717/12/3/546",
+    "pdf_url": "https://pub.mdpi-res.com/processes/processes-12-00546/article_deploy/processes-12-00546.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2227-9717/12/3/546",
+      "https://www.eee.ruet.ac.bd/publications"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "Processes lists Md. Samin Safayat Islam, Puja Ghosh, Md. Rashidul Islam and Md. Rafiqul Islam Sheikh with RUET EEE. The departmental bibliography also records the work.",
+    "verification_status": "verified",
+    "id": "9fd08da2-c03d-666b-d824-24d304c25d37",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Robust Voltage Control of Islanded Microgrid Using Positive Position Feedback Controller",
+    "authors": [
+      "Drista Datta"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": "Md. Rafiqul Islam Sheikh",
+    "research_type": "Master's Thesis",
+    "academic_level": "Postgraduate",
+    "publication_year": null,
+    "completion_year": 2019,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "islanded microgrids",
+      "voltage control",
+      "positive position feedback"
+    ],
+    "research_domain": "Electrical Power Systems",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://mse.ruet.ac.bd/mri.sheikh"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET Electrical & Electronic Engineering faculty profile for Md. Rafiqul Islam Sheikh lists this title and author in its master's supervision table and records a July 2019 award.",
+    "verification_status": "verified",
+    "id": "919019ef-f601-e161-bc50-6186fb36d2f5",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Smart Wheelchair with Multiple Control Options and Convertible Bed for the Physically Disabled People",
+    "authors": [
+      "Shadman Mahmood Khan Pathan"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electrical & Electronic Engineering",
+    "supervisor": "Md. Masud Rana",
+    "research_type": "Master's Thesis",
+    "academic_level": "Postgraduate",
+    "publication_year": null,
+    "completion_year": 2022,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "smart wheelchairs",
+      "assistive technology",
+      "mobility aids",
+      "convertible beds"
+    ],
+    "research_domain": "Assistive Technology",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://gce.ruet.ac.bd/prof.dr.masudrana"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET Electrical & Electronic Engineering faculty profile for Md. Masud Rana lists this title and author in its master's supervision table and records a June 2022 award.",
+    "verification_status": "verified",
+    "id": "5c380c4b-0b1a-1e63-1842-b7f46ef6633e",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -1191,11 +1825,12 @@
     ],
     "research_domain": "Wireless Communications",
     "doi": "10.1109/iccit60459.2023.10441651",
-    "publication_url": "https://doi.org/10.1109/iccit60459.2023.10441651",
+    "publication_url": "https://ieeexplore.ieee.org/document/10441651/",
     "pdf_url": null,
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://ieeexplore.ieee.org/document/10441651/",
       "https://api.crossref.org/works/10.1109/ICCIT60459.2023.10441651",
       "https://ruet.ac.bd/public/index.php/tarekhassan"
     ],
@@ -1203,6 +1838,92 @@
     "affiliation_evidence": "IEEE’s Crossref deposit lists a RUET ETE affiliation for each author. Hassan’s official profile corroborates the published paper.",
     "verification_status": "verified",
     "id": "b2f3c6da-3c3d-bcdf-d352-4cb1eb47e008",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "A Multi Skill-based Project Scheduling and Materials Ordering Problem under Constrained Resources",
+    "authors": [
+      "Md. Limonur Rahman Lingkon",
+      "Md. Asadujjaman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Industrial & Production Engineering",
+    "supervisor": null,
+    "research_type": "Conference Paper",
+    "academic_level": null,
+    "publication_year": 2025,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The conference paper considers workforce assignment, equipment availability, and material ordering together when scheduling a construction project with limited resources.",
+    "keywords": [
+      "supply chain",
+      "project scheduling",
+      "resource constraints",
+      "material ordering",
+      "workforce assignment"
+    ],
+    "research_domain": "Operations Research",
+    "doi": "10.46254/ba08.20250227",
+    "publication_url": "https://index.ieomsociety.org/index.cfm/item/58225",
+    "pdf_url": "https://ieomsociety.org/proceedings/bangladesh2025/227.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://index.ieomsociety.org/index.cfm/item/58225",
+      "https://ieomsociety.org/proceedings/bangladesh2025/227.pdf",
+      "https://www.ipe.ruet.ac.bd/Asadujjaman"
+    ],
+    "source_type": "Official conference proceedings and university sources",
+    "affiliation_evidence": "The publisher’s proceedings name both authors and identify the RUET Department of Industrial & Production Engineering. The supervisor’s official RUET bibliography lists the paper separately from the 2026 master’s thesis.",
+    "verification_status": "verified",
+    "id": "939bd10d-e43b-b56e-cc12-821596ca41ee",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Hazard classification and risk prioritization in heavy manufacturing industries using natural language processing and MCDM method",
+    "authors": [
+      "Rupok Islam Avi",
+      "Emonur Rahman Fahim",
+      "Md. Atiur Rahman",
+      "Shantonu Nonda",
+      "Md. Sanowar Hossain"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Industrial & Production Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2026,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The article combines text classification and multicriteria decision analysis to rank occupational hazards in heavy manufacturing.",
+    "keywords": [
+      "occupational safety",
+      "risk prioritization",
+      "manufacturing",
+      "natural language processing"
+    ],
+    "research_domain": "Operations Research",
+    "doi": "10.1007/s44163-026-01983-w",
+    "publication_url": "https://link.springer.com/article/10.1007/s44163-026-01983-w",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44163-026-01983-w.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://link.springer.com/article/10.1007/s44163-026-01983-w"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Discover Artificial Intelligence lists Rupok Islam Avi, Emonur Rahman Fahim, Md. Atiur Rahman, Shantonu Nonda and Md. Sanowar Hossain with RUET’s Department of Industrial and Production Engineering.",
+    "verification_status": "verified",
+    "id": "98cda9d6-ee66-8e9e-e7be-7006c38de4eb",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -1247,6 +1968,48 @@
     "import_eligible": true
   },
   {
+    "title": "Yard waste prediction from estimated municipal solid waste using the grey theory to achieve a zero-waste strategy",
+    "authors": [
+      "Md Rakibul Islam",
+      "Golam Kabir",
+      "Kelvin Tsun Wai Ng",
+      "Syed Mithun Ali"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Industrial & Production Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2022,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The article models how much municipal yard waste a city might generate to support planning for waste diversion.",
+    "keywords": [
+      "municipal solid waste",
+      "yard waste",
+      "forecasting",
+      "grey models"
+    ],
+    "research_domain": "Operations Research",
+    "doi": "10.1007/s11356-022-19178-y",
+    "publication_url": "https://link.springer.com/article/10.1007/s11356-022-19178-y",
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://link.springer.com/article/10.1007/s11356-022-19178-y"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Environmental Science and Pollution Research lists Md Rakibul Islam with RUET’s Department of Industrial and Production Engineering.",
+    "verification_status": "verified",
+    "id": "576fb292-3682-58fd-c0e2-e0bb227d4beb",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "The Study of the Green Synthesis of Y-Doped TiO₂ Nanoparticles for enhancing the performance of Solar Cells",
     "authors": [
       "S. Mahmud Nabil",
@@ -1273,11 +2036,12 @@
     ],
     "research_domain": "Materials Engineering",
     "doi": "10.46254/ba08.20250426",
-    "publication_url": "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf",
+    "publication_url": "https://index.ieomsociety.org/index.cfm/item/58321",
     "pdf_url": "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf",
     "dataset_url": null,
     "source_code_url": null,
     "source_urls": [
+      "https://index.ieomsociety.org/index.cfm/item/58321",
       "https://ieomsociety.org/proceedings/bangladesh2025/426.pdf"
     ],
     "source_type": "Official conference proceedings",
@@ -1323,6 +2087,46 @@
     "affiliation_evidence": "The official RUET profile for Md. Emdadul Hoque, a faculty member in Mechanical Engineering, lists the named author or authors and thesis title in its Masters Students supervision table. Karal's own official profile records an M.Sc. in Mechanical Engineering at RUET in 2025.",
     "verification_status": "verified",
     "id": "84b77115-b768-7577-7605-499ae52b242c",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Experimental investigation of a novel incinerator flue gas-based convective food drying system: design, CFD simulation, and performance evaluation",
+    "authors": [
+      "Shajjadur Rahman Shajid",
+      "Md. Fakhruzzaman Khan",
+      "Md. Nahid Hossan"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Mechanical Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2026,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors model and test a convective dryer that uses heat recovered from an incinerator exhaust stream.",
+    "keywords": [
+      "waste heat recovery",
+      "food drying",
+      "convection"
+    ],
+    "research_domain": "Energy Engineering",
+    "doi": "10.1007/s10973-026-15845-1",
+    "publication_url": "https://link.springer.com/article/10.1007/s10973-026-15845-1",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10973-026-15845-1.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://link.springer.com/article/10.1007/s10973-026-15845-1"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Journal of Thermal Analysis and Calorimetry lists Md. Fakhruzzaman Khan and Md. Nahid Hossan from RUET Mechanical Engineering. Its acknowledgements also mention the department’s laboratory support.",
+    "verification_status": "verified",
+    "id": "099d4469-c5ca-e3f9-72f9-a287cdd45990",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
@@ -1412,6 +2216,400 @@
     "import_eligible": true
   },
   {
+    "title": "A Novel Composite Index to Measure Environmental Benefits in Urban Land Use Optimization Problems",
+    "authors": [
+      "Md. Mostafizur Rahman",
+      "György Szabó"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2022,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors develop a composite index to compare the environmental benefits of alternative land-use allocations in Rajshahi.",
+    "keywords": [
+      "land use",
+      "environmental benefits",
+      "GIS"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": "10.3390/ijgi11040220",
+    "publication_url": "https://www.mdpi.com/2220-9964/11/4/220",
+    "pdf_url": "https://pub.mdpi-res.com/ijgi/ijgi-11-00220/article_deploy/ijgi-11-00220.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2220-9964/11/4/220"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "The ISPRS International Journal of Geo-Information byline gives Md. Mostafizur Rahman a RUET Urban and Regional Planning affiliation.",
+    "verification_status": "verified",
+    "id": "7186aa0d-7c28-d409-9bab-fafc8fb45a18",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "A Study on the Mobility Pattern of Senior Citizens in Dhaka South City Corporation",
+    "authors": [
+      "Shadea Afrin Tumpa",
+      "Shad Hossain"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Jahid Hasan",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "senior citizens",
+      "mobility patterns",
+      "Dhaka South"
+    ],
+    "research_domain": "Transportation Engineering",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=16",
+      "https://www.urp.ruet.ac.bd/hjaiid01"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 125, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list. The RUET supervisor's Undergraduate Students list also identifies both students and a matching thesis topic.",
+    "verification_status": "verified",
+    "id": "232380cf-6b77-6203-8ab8-a299e77adba4",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "An Integrated Approach to Identify Heatwave Vulnerable Areas and Understanding Community Needs: A Case Study of Rangpur, Bangladesh",
+    "authors": [
+      "Rafia Anjum Rimi"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Muhaiminul Islam",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "heatwaves",
+      "heat vulnerability",
+      "community needs",
+      "Rangpur"
+    ],
+    "research_domain": "Urban Climate",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=15"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 124, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "5b02f2ee-cc5a-9d66-c451-df78014eb44c",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Assessing Agricultural Vulnerability to Drought in a Heterogeneous Environment: A Remote Sensing-Based Approach",
+    "authors": [
+      "Mst Ilme Faridatul",
+      "Bayes Ahmed"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2020,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors use satellite observations to map how drought vulnerability varies across Bangladesh’s agricultural landscapes.",
+    "keywords": [
+      "agricultural drought",
+      "satellite imagery",
+      "Bangladesh"
+    ],
+    "research_domain": "Remote Sensing",
+    "doi": "10.3390/rs12203363",
+    "publication_url": "https://www.mdpi.com/2072-4292/12/20/3363",
+    "pdf_url": "https://pub.mdpi-res.com/remotesensing/remotesensing-12-03363/article_deploy/remotesensing-12-03363.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2072-4292/12/20/3363"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Remote Sensing gives Mst Ilme Faridatul’s affiliation as RUET Urban and Regional Planning.",
+    "verification_status": "verified",
+    "id": "81114178-8e7f-7e58-97f1-0e45fc648402",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Assessing River Water Pollution Using Geospatial Data: A Case of Buriganga River",
+    "authors": [
+      "Jannatul Ferdouse Ratu"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Mst Ilme Faridatul",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "water pollution",
+      "geospatial data",
+      "Buriganga River"
+    ],
+    "research_domain": "Environmental Monitoring",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=17"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 126, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "f92e9438-cd2e-18a6-24c9-b6e55cf2bcbd",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Assessing the Impact of Urban Expansion on Carbon Emission",
+    "authors": [
+      "Kaniz Shaleha Akter",
+      "Md. Naimur Rahman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Mst Ilme Faridatul",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "urban expansion",
+      "carbon emissions",
+      "land use"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=15"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 124, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "41e8c385-f895-dbe4-b0e2-f087e79ca428",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Automatic Classification of Major Urban Land Covers Based on Novel Spectral Indices",
+    "authors": [
+      "Mst Ilme Faridatul",
+      "Bo Wu"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2018,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The authors test satellite-image indices for separating common urban land-cover classes.",
+    "keywords": [
+      "land cover",
+      "spectral indices",
+      "urban remote sensing"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": "10.3390/ijgi7120453",
+    "publication_url": "https://www.mdpi.com/2220-9964/7/12/453",
+    "pdf_url": "https://pub.mdpi-res.com/ijgi/ijgi-07-00453/article_deploy/ijgi-07-00453.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2220-9964/7/12/453"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "The ISPRS International Journal of Geo-Information byline assigns Mst Ilme Faridatul to RUET’s Department of Urban and Regional Planning.",
+    "verification_status": "verified",
+    "id": "3452e0a4-ac87-060e-7c69-12621b46d6c0",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Estimating PM2.5 in Cities with a Low Number of Air Quality Stations Using Land-Use Regression Model and Remote Sensing Data",
+    "authors": [
+      "Tasnuva Rahman"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Md. Mostafizur Rahman",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "PM2.5",
+      "land-use regression",
+      "remote sensing",
+      "air quality"
+    ],
+    "research_domain": "Environmental Monitoring",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=15"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 124, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "76577dbb-5e17-d57e-ce08-098df6bb54c7",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Evaluating Solid Waste Management and Suitability of Landfill Site in Rajshahi City Corporation",
+    "authors": [
+      "Md. Abdulla Hill Baki",
+      "Jannatul Farjana"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Mst Ilme Faridatul",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "solid waste management",
+      "landfill siting",
+      "Rajshahi"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=16"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 125, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "874f5c34-1da1-a221-1a77-d274d9857714",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Multi-Sensor Downscaling of Land Surface Temperature Using Sentinel-2 and Landsat 8 Imagery: Evidence from Dhaka City, Bangladesh",
+    "authors": [
+      "Md. Mostafizur Rahman",
+      "Jannatul Ferdouse Ratu",
+      "Md. Kamruzzaman",
+      "Md. Arshadul Islam",
+      "György Szabó"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2026,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": "The study uses images from two satellite missions to map finer-scale surface temperature patterns across Dhaka.",
+    "keywords": [
+      "land surface temperature",
+      "Sentinel-2",
+      "Landsat 8",
+      "Dhaka"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": "10.3390/geographies6030088",
+    "publication_url": "https://www.mdpi.com/2673-7086/6/3/88",
+    "pdf_url": "https://pub.mdpi-res.com/geographies/geographies-06-00088/article_deploy/geographies-06-00088.pdf",
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.mdpi.com/2673-7086/6/3/88"
+    ],
+    "source_type": "Publisher source",
+    "affiliation_evidence": "Geographies lists Md. Mostafizur Rahman, Jannatul Ferdouse Ratu and Md. Arshadul Islam in RUET Urban and Regional Planning. Md. Kamruzzaman is listed in RUET Civil Engineering.",
+    "verification_status": "verified",
+    "id": "6718b74c-6d08-7c8f-898f-a4b0ae64dccb",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
     "title": "Sustainable Urban Land-Use Optimization Using GIS-Based Multicriteria Decision-Making (GIS-MCDM) Approach",
     "authors": [
       "Md. Mostafizur Rahman",
@@ -1448,6 +2646,46 @@
     "affiliation_evidence": "The article gives Md. Mostafizur Rahman a RUET Urban and Regional Planning affiliation. The department's publications list and the author's official profile corroborate the paper.",
     "verification_status": "verified",
     "id": "056e6858-8287-0d91-c8d1-60e500c96c10",
+    "verified_at": "2026-12-11",
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": true
+  },
+  {
+    "title": "Trends and Driving Forces of Apartment Building Development in Rajshahi City Corporation",
+    "authors": [
+      "Mrittika Rahman Meem",
+      "Nur Setara",
+      "Abdul Momin"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Urban & Regional Planning",
+    "supervisor": "Mst Ilme Faridatul",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": 2023,
+    "completion_status": "Completed",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "apartment buildings",
+      "housing development",
+      "Rajshahi"
+    ],
+    "research_domain": "Urban Planning",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=17"
+    ],
+    "source_type": "Professional institute thesis bibliography",
+    "affiliation_evidence": "The Journal of Bangladesh Institute of Planners, volume 16, page 126, identifies the students, title and supervisor in the RUET subsection of its 2023 completed BURP thesis list.",
+    "verification_status": "verified",
+    "id": "d7e17637-b128-ef7f-2981-a37938334bf3",
     "verified_at": "2026-12-11",
     "imported_at": null,
     "is_demo": false,
