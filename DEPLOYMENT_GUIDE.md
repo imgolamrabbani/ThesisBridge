@@ -1,6 +1,6 @@
 # Deployment guide
 
-The redesign from source commit `ba3f2d8` is live on the existing Vercel project. It was deployed directly because the Vercel GitHub app could not read the private repository. Vercel already has the Supabase URL, publishable key, and production origin. [Vercel site](https://thesisbridge-omega.vercel.app/) · [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge)
+The RUET branding, publication-link update, and expanded catalog frontend from source commit `9d28cae` are live on the existing Vercel project. It was deployed directly because the Vercel GitHub app could not read the private repository. Vercel already has the Supabase URL, publishable key, and production origin. [Vercel site](https://thesisbridge-omega.vercel.app/) · [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge)
 
 The hosted Supabase catalog still requires the two SQL scripts below. Apply them as the owner of the existing ThesisBridge project. [ThesisBridge SQL Editor](https://supabase.com/dashboard/project/vnpqefycvccwmvpyjnls/sql/new)
 
