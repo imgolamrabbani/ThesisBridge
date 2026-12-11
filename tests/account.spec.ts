@@ -48,8 +48,8 @@ async function enterSubmission(page: Page, title: string) {
   await page.getByLabel("Research title").fill(title);
   await page.getByLabel(/^Authors/).fill("Browser Test Author");
   await page.getByLabel("University", { exact: true }).fill("Test Institution");
-  await page.getByLabel("Department", { exact: true }).selectOption({ index: 1 });
-  await page.getByLabel("Research domain", { exact: true }).selectOption({ index: 1 });
+  await page.getByRole("combobox", { name: "Department", exact: true }).selectOption({ index: 1 });
+  await page.getByRole("combobox", { name: "Research domain", exact: true }).selectOption({ index: 1 });
   await page.getByLabel(/^Abstract/).fill("This disposable fixture examines the academic repository’s review workflow and data persistence.");
   await page.getByLabel(/^Keywords/).fill("repository, review workflow");
 }
@@ -130,6 +130,11 @@ test("student can register when disposable Auth automatically confirms accounts"
   await expect(page).toHaveURL(/\/dashboard$/);
   await expect(page.getByRole("heading", { name: "My workspace" })).toBeVisible();
   await expect(page.getByLabel("Full name")).toHaveValue("Browser Test Student");
+  await page.getByLabel("Full name").fill("Updated Browser Student");
+  await page.getByRole("button", { name: "Save profile" }).click();
+  await expect(page.getByRole("status").getByText("Profile saved.")).toBeVisible();
+  await page.reload();
+  await expect(page.getByLabel("Full name")).toHaveValue("Updated Browser Student");
   await signOut(page);
 });
 
@@ -185,7 +190,11 @@ test("student saves and edits a private draft, uploads files, and receives revie
   await signIn(page, student);
   await test.step("Save a private draft and persist the PDF and CSV", async () => {
     await enterSubmission(page, acceptedTitle);
-    await page.getByLabel(/^PDF file/).setInputFiles({ name: "thesis.pdf", mimeType: "application/pdf", buffer: pdfContent() });
+    const pdfInput = page.getByLabel(/^PDF file/);
+    await pdfInput.setInputFiles({ name: "invalid.pdf", mimeType: "application/pdf", buffer: Buffer.from("invalid PDF") });
+    await page.getByRole("button", { name: "Save draft" }).click();
+    await expect(page.getByRole("main").getByRole("alert")).toContainText("valid PDF header");
+    await pdfInput.setInputFiles({ name: "thesis.pdf", mimeType: "application/pdf", buffer: pdfContent() });
     await page.getByLabel(/^Dataset file/).setInputFiles({ name: "observations.csv", mimeType: "text/csv", buffer: Buffer.from("sample,value\n1,42\n") });
     await page.getByRole("button", { name: "Save draft" }).click();
     await expect(page).toHaveURL(/notice=draft/);
@@ -208,6 +217,9 @@ test("student saves and edits a private draft, uploads files, and receives revie
       await otherPage.goto(`/submit/${recordId}`);
       await expect(otherPage.getByRole("heading", { name: "Page unavailable" })).toBeVisible();
       await expect(otherPage.getByLabel("Research title")).toHaveCount(0);
+      for (const resource of ["pdf", "dataset"]) {
+        expect((await context.request.get(`/research/${recordId}/files/${resource}`)).status()).toBe(404);
+      }
     } finally {
       await context.close();
     }

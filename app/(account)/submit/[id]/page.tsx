@@ -4,7 +4,8 @@ import { ArrowLeft } from "lucide-react";
 import { SubmissionForm } from "@/components/account/submission-form";
 import { SubmissionStatusPill } from "@/components/account/status";
 import { isUuid } from "@/lib/account";
-import { readTaxonomies, requireAccount } from "@/lib/account-server";
+import { requireAccount } from "@/lib/account-server";
+import { listTaxonomy } from "@/lib/research";
 import { editableSubmissionFields, type EditableSubmission } from "@/lib/submission";
 
 export const metadata = { title: "Edit submission" };
@@ -14,7 +15,7 @@ export default async function EditSubmissionPage({ params }: { params: Promise<{
   if (!isUuid(id)) notFound();
   const { supabase, user } = await requireAccount(`/submit/${id}`);
   const [taxonomies, { data: paper, error }] = await Promise.all([
-    readTaxonomies(supabase),
+    listTaxonomy(supabase),
     supabase.from("research_papers").select(editableSubmissionFields).eq("id", id).eq("owner_id", user.id).maybeSingle(),
   ]);
   if (error) {

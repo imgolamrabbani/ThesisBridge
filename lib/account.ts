@@ -1,3 +1,5 @@
+import { uuidPattern, type Status } from "@/lib/research";
+
 export function accountDestination(value: string | null | undefined, fallback = "/dashboard") {
   if (typeof value !== "string" || !value.startsWith("/") || value.startsWith("//") || value.includes("\\") || Array.from(value).some((character) => character.charCodeAt(0) < 32)) {
     return fallback;
@@ -10,11 +12,11 @@ export function accountDestination(value: string | null | undefined, fallback = 
 }
 
 export function isUuid(value: string) {
-  return /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
+  return uuidPattern.test(value);
 }
 
-export const submissionStatuses = ["draft", "pending", "approved", "rejected"] as const;
-export type SubmissionStatus = (typeof submissionStatuses)[number];
+export const submissionStatuses = ["draft", "pending", "approved", "rejected"] as const satisfies readonly Status[];
+export type SubmissionStatus = Status;
 
 export const submissionStatusLabels: Record<SubmissionStatus, string> = {
   draft: "Draft",
@@ -22,5 +24,3 @@ export const submissionStatusLabels: Record<SubmissionStatus, string> = {
   approved: "Approved",
   rejected: "Rejected",
 };
-
-export type Taxonomy = { id: string; name: string; slug: string };

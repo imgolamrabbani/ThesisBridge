@@ -9,8 +9,15 @@
 | Schema, seed, permissions, and queries | Disposable PostgreSQL 14 with Supabase-shaped Auth and Storage schemas | 35 assertions passed |
 | Public and mobile browser smoke | Chrome against local Next.js using the hosted project before schema installation | 5 passed |
 | Account entry browser smoke | Chrome against local Next.js with hosted Supabase Auth | 3 passed |
+| Seeded discovery | Chrome, Next.js, local Supabase Auth, PostgREST, and PostgreSQL 17.12 | 7 passed |
+| Account, attachments, and review | Chrome, Next.js, local Supabase Auth, PostgREST, Storage, PostgreSQL 17.12, and Mailpit | 7 passed |
+| Production dependency audit | `npm audit --omit=dev` | 0 reported vulnerabilities |
 
 The PostgreSQL suite ran setup and seed twice and verified counts, search, filters, pagination, topic matching, profile provisioning, restrictions on role changes, student ownership, private reads, attachment policy, admin approval and rejection, feedback, bookmarks, and draft deletion. The Auth and Storage schemas used by the SQL suite are fixtures for exercising database policies. The browser smoke exercised the real hosted invalid-password response, guest redirects, authentication pages, mobile layouts at 360 and 390 pixels, site navigation, graceful missing-record responses, and catalog error paths.
+
+The seeded discovery run also covered the home page totals and featured records, text retrieval, department/domain/year filters, pagination, research details, citation copying, scored topic matches, and an unrelated idea. Real Auth, PostgreSQL, PostgREST, and Storage backed these requests.
+
+The local account run covered registration, profile persistence, valid and invalid login, session retention, logout, protected pages, email password reset using Mailpit, editable drafts, both PDF and CSV upload, rejection of an invalid PDF, cross-user denial, pending review, approval, rejection with student feedback, draft/rejected deletion, private and public download boundaries, and adding/removing bookmarks. The full account flow used isolated disposable accounts. The production email provider has its own verification step.
 
 ## Reproduce the checks
 
@@ -20,7 +27,7 @@ Run `npm run lint`, `npm run typecheck`, and `npm run build`. Run `scripts/verif
 TEST_BASE_URL=http://localhost:3000 npm run test:e2e
 ```
 
-Set `TEST_DATABASE_READY=1` for the seeded data scenarios. Set `TEST_DATABASE_UNAVAILABLE=1` only for the missing-schema fallback scenario. Supply disposable test accounts through the `TEST_STUDENT_*`, `TEST_OTHER_*`, and `TEST_ADMIN_*` variables used by the account spec. Enable `TEST_DISPOSABLE_AUTH=1` only on an isolated local Auth instance. Set `TEST_MAILPIT_URL` to exercise local email and password recovery.
+Set `TEST_DATABASE_READY=1` for the seeded data scenarios. Set `TEST_DATABASE_UNAVAILABLE=1` only for the missing-schema fallback scenario. Supply disposable test accounts through the `TEST_STUDENT_*`, `TEST_OTHER_STUDENT_*`, and `TEST_ADMIN_*` variables used by the account spec. Enable `TEST_DISPOSABLE_AUTH=1` only on an isolated local Auth instance. Set `TEST_MAILPIT_URL` to exercise local email and password recovery.
 
 ## Hosted verification
 

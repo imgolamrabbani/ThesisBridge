@@ -5,7 +5,7 @@ export default defineConfig({
   timeout: 45_000,
   workers: 1,
   use: {
-    baseURL: process.env.TEST_BASE_URL ?? "http://127.0.0.1:3100",
+    baseURL: process.env.TEST_BASE_URL ?? "http://localhost:3000",
     channel: process.env.PLAYWRIGHT_BROWSER_CHANNEL || undefined,
     trace: "retain-on-failure",
   },

@@ -4,7 +4,7 @@ import { useActionState, useState } from "react";
 import { Check, Plus, X } from "lucide-react";
 import { deleteTaxonomy, reviewSubmission, saveTaxonomy } from "@/app/(account)/admin/actions";
 import { SmallAction } from "@/components/account/actions";
-import type { Taxonomy } from "@/lib/account";
+import type { Taxonomy } from "@/lib/research";
 
 type TaxonomyTable = "departments" | "research_categories";
 

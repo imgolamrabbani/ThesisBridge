@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, FileCheck2, FileUp, Save } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
-import { type Taxonomy } from "@/lib/account";
+import { type Taxonomy } from "@/lib/research";
 import {
   allowedAttachmentExtensions,
   attachmentName,

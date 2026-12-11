@@ -2,7 +2,8 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, ClipboardCheck, ShieldCheck } from "lucide-react";
 import { TaxonomyManager } from "@/components/account/admin-forms";
 import { SubmissionStatusPill, accountDate } from "@/components/account/status";
-import { readTaxonomies, requireAdmin } from "@/lib/account-server";
+import { requireAdmin } from "@/lib/account-server";
+import { listTaxonomy } from "@/lib/research";
 import { submissionStatusLabels, type SubmissionStatus } from "@/lib/account";
 
 export const metadata = { title: "Administration" };
@@ -21,7 +22,7 @@ export default async function AdminPage({ searchParams }: {
   const [records, taxonomies, ...counts] = await Promise.all([
     supabase.from("research_papers").select("id,title,authors,publication_year,updated_at,status", { count: "exact" })
       .eq("status", filter).order("updated_at", { ascending: filter === "pending" }).range(offset, offset + pageSize - 1),
-    readTaxonomies(supabase),
+    listTaxonomy(supabase),
     ...reviewStatuses.map((item) => supabase.from("research_papers").select("id", { count: "exact", head: true }).eq("status", item)),
   ]);
   const pages = Math.max(1, Math.ceil((records.count ?? 0) / pageSize));

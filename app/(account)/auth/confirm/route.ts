@@ -1,5 +1,6 @@
-import { type NextRequest, NextResponse } from "next/server";
+import type { NextRequest } from "next/server";
 import { accountDestination } from "@/lib/account";
+import { authRedirect } from "@/lib/account-server";
 import { createClient } from "@/lib/supabase/server";
 
 export async function GET(request: NextRequest) {
@@ -11,9 +12,9 @@ export async function GET(request: NextRequest) {
     const { error } = await supabase.auth.verifyOtp({ token_hash: hash, type });
     if (!error) {
       const next = type === "recovery" ? "/reset-password" : accountDestination(request.nextUrl.searchParams.get("next"));
-      return NextResponse.redirect(new URL(next, request.nextUrl), 303);
+      return authRedirect(next);
     }
   }
 
-  return NextResponse.redirect(new URL("/login?notice=invalid-link", request.nextUrl), 303);
+  return authRedirect("/login?notice=invalid-link");
 }

@@ -2,14 +2,15 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { SubmissionForm } from "@/components/account/submission-form";
 import { universityName } from "@/lib/config";
-import { readTaxonomies, requireAccount } from "@/lib/account-server";
+import { requireAccount } from "@/lib/account-server";
+import { listTaxonomy } from "@/lib/research";
 
 export const metadata = { title: "New submission" };
 
 export default async function NewSubmissionPage() {
   const { supabase, user } = await requireAccount("/submit");
   const [{ departments, categories, error }, profile] = await Promise.all([
-    readTaxonomies(supabase),
+    listTaxonomy(supabase),
     supabase.from("profiles").select("display_name,department_id").eq("id", user.id).maybeSingle(),
   ]);
 

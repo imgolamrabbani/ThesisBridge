@@ -20,15 +20,9 @@ export async function requireAdmin(next = "/admin") {
   return account;
 }
 
-export async function readTaxonomies(supabase: Awaited<ReturnType<typeof createClient>>) {
-  const [departments, categories] = await Promise.all([
-    supabase.from("departments").select("id,name,slug").order("name"),
-    supabase.from("research_categories").select("id,name,slug").order("name"),
-  ]);
-
-  return {
-    departments: departments.data ?? [],
-    categories: categories.data ?? [],
-    error: departments.error || categories.error,
-  };
+export function authRedirect(destination: string) {
+  return new Response(null, {
+    status: 303,
+    headers: { Location: destination, "Cache-Control": "private, no-store" },
+  });
 }

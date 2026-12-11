@@ -1,6 +1,7 @@
 # ResearchHub
 
-University Research and Thesis Repository  
+University Research and Thesis Repository
+
 Software project report · 11 December 2026
 
 ## Abstract

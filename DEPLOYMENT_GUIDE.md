@@ -1,6 +1,6 @@
 # Deployment guide
 
-Use the existing Supabase project and a Vercel deployment on the connected account. Hobby/default infrastructure suffices for the demonstration. The application requires no paid AI or search service.
+Use the existing Supabase project and the Vercel project on the connected account. The GitHub repository is private. Vercel's GitHub app needs permission to read it before automatic Git deployments can be enabled. [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge) Hobby/default infrastructure suffices for the demonstration. The application requires no paid AI or search service.
 
 ## Install the Supabase schema
 
@@ -16,7 +16,7 @@ Do not use a service-role key or database password as a Vercel public variable. 
 
 ## Deploy to Vercel
 
-1. In Vercel, choose **Add New → Project** and import the project repository. Allow the Vercel GitHub app to read it if the import cannot see it. Select **Next.js**, the repository root, `npm ci`, and `npm run build`.
+1. To connect future pushes to deployment, grant the Vercel GitHub app access to the private **ThesisBridge** repository. In the existing Vercel project, open **Settings → Git** and connect that repository. The project uses **Next.js**, Node.js 22, the repository root, and `npm ci`.
 2. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in **Settings → Environment Variables**. Apply them to Production and any Preview environment you intend to use. Add `NEXT_PUBLIC_SITE_NAME` and `NEXT_PUBLIC_UNIVERSITY_NAME` as needed. The name defaults to ResearchHub, with generic university branding.
 3. Set `NEXT_PUBLIC_SITE_URL` to the canonical production origin, without a path. Use the corresponding preview origin for any dedicated preview that sends auth emails. With no override, the app uses Vercel's deployment host variables or `http://localhost:3000`.
 4. Deploy or redeploy after environment changes. Check the deployment is **Ready**, open its canonical HTTPS URL, and walk through the checklist below.
@@ -26,13 +26,13 @@ Do not use a service-role key or database password as a Vercel public variable. 
 In **Authentication → URL Configuration**, set **Site URL** to the canonical production HTTPS origin. Add the exact callback URLs for each site you test. The app uses the PKCE callback by default.
 
 ```text
-https://your-project.vercel.app/auth/callback?next=%2Fdashboard
-https://your-project.vercel.app/auth/callback?next=%2Freset-password
+https://thesisbridge-omega.vercel.app/auth/callback?next=%2Fdashboard
+https://thesisbridge-omega.vercel.app/auth/callback?next=%2Freset-password
 http://localhost:3000/auth/callback?next=%2Fdashboard
 http://localhost:3000/auth/callback?next=%2Freset-password
 ```
 
-Registration can also return to an internal ResearchHub page, such as a record where the user chose to sign in. If enabling those destinations, add an appropriately narrow Supabase wildcard for the same callback path and origin. For example, `https://your-project.vercel.app/auth/callback?next=**`. Keep production and local redirect entries separate. Use the local test origin (matching hostname and port exactly) for a different local configuration.
+Registration can also return to an internal ResearchHub page, such as a record where the user chose to sign in. If enabling those destinations, add an appropriately narrow Supabase wildcard for the same callback path and origin. For example, `https://thesisbridge-omega.vercel.app/auth/callback?next=**`. Keep production and local redirect entries separate. Use the local test origin (matching hostname and port exactly) for a different local configuration.
 
 The default email flow uses Supabase's confirmation URL and the browser that initiated the request. For a token-hash flow from another device, see [API documentation](API_DOCUMENTATION.md) for `/auth/confirm` and customize the email templates. Hosted email delivery and rate limits depend on the Auth project's setup. For a demo with pre-confirmed test accounts, create them in the dashboard as an owner or confirm using email before the demo. Check the current default email limits and recipient restrictions. [Supabase Redirect URLs](https://supabase.com/docs/guides/auth/redirect-urls) · [Supabase Custom SMTP](https://supabase.com/docs/guides/auth/auth-smtp)
 

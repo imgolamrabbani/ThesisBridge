@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState, type ReactNode } from "react";
-import { type Taxonomy } from "@/lib/account";
+import { type Taxonomy } from "@/lib/research";
 import { updateProfile } from "@/app/(account)/dashboard/actions";
 
 type ActionState = { error?: string; message?: string };

@@ -5,14 +5,9 @@ import { ReviewForm } from "@/components/account/admin-forms";
 import { SubmissionStatusPill, accountDate } from "@/components/account/status";
 import { isUuid, type SubmissionStatus } from "@/lib/account";
 import { requireAdmin } from "@/lib/account-server";
-import { attachmentName, fileBucket } from "@/lib/submission";
+import { doiLink, validExternalUrl } from "@/lib/research";
 
 export const metadata = { title: "Review submission" };
-
-function safeUrl(value: string | null | undefined) {
-  const url = value ? URL.parse(value) : null;
-  return url && ["http:", "https:"].includes(url.protocol) && !url.username && !url.password ? url.href : null;
-}
 
 export default async function ReviewPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -28,20 +23,17 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
   if (error) return <div className="shell account-workspace"><h1>Review submission</h1><p className="account-alert" role="alert">This submission could not be loaded. Refresh to try again.</p></div>;
   if (!paper) notFound();
 
-  const storage = supabase.storage.from(fileBucket);
-  const [department, category, pdf, dataset] = await Promise.all([
+  const [department, category] = await Promise.all([
     supabase.from("departments").select("name").eq("id", paper.department_id).maybeSingle(),
     supabase.from("research_categories").select("name").eq("id", paper.category_id).maybeSingle(),
-    paper.pdf_path && storage.createSignedUrl(paper.pdf_path, 300, { download: attachmentName(paper.pdf_path) }),
-    paper.dataset_path && storage.createSignedUrl(paper.dataset_path, 300, { download: attachmentName(paper.dataset_path) }),
   ]);
   const links = [
-    { label: "Download submitted PDF", url: pdf && pdf.data?.signedUrl, download: true },
-    { label: "Download submitted dataset", url: dataset && dataset.data?.signedUrl, download: true },
-    { label: "External PDF", url: safeUrl(paper.pdf_url) },
-    { label: "External dataset", url: safeUrl(paper.dataset_url) },
-    { label: "Original source", url: safeUrl(paper.source_url) },
-    { label: "DOI", url: paper.doi && safeUrl(`https://doi.org/${paper.doi}`) },
+    { label: "Download submitted PDF", url: paper.pdf_path && `/research/${id}/files/pdf`, download: true },
+    { label: "Download submitted dataset", url: paper.dataset_path && `/research/${id}/files/dataset`, download: true },
+    { label: "External PDF", url: validExternalUrl(paper.pdf_url) },
+    { label: "External dataset", url: validExternalUrl(paper.dataset_url) },
+    { label: "Original source", url: validExternalUrl(paper.source_url) },
+    { label: "DOI", url: doiLink(paper.doi) },
   ].filter((item): item is { label: string; url: string; download?: boolean } => Boolean(item.url));
 
   return (
@@ -71,7 +63,6 @@ export default async function ReviewPage({ params }: { params: Promise<{ id: str
           </article>
           <section className="panel account-section">
             <div className="account-section-head"><h2>Resources</h2></div>
-            {((pdf && pdf.error) || (dataset && dataset.error)) && <p role="alert" className="account-alert">An uploaded resource is unavailable. Refresh to retry.</p>}
             {links.length ? <ul className="account-resource-list">
               {links.map((item) => <li key={item.label}><a className="account-back" href={item.url} target="_blank" rel="noopener noreferrer">
                 {item.download ? <Download size={17} aria-hidden="true" /> : <ArrowUpRight size={17} aria-hidden="true" />} {item.label}

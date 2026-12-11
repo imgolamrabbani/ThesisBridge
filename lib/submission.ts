@@ -1,4 +1,5 @@
 import { isUuid } from "@/lib/account";
+import { validExternalUrl } from "@/lib/research";
 
 export const attachmentLimit = 10 * 1024 * 1024;
 export const fileBucket = "research-files";
@@ -52,11 +53,11 @@ function textValue(form: FormData, key: string) {
 function contentUrl(form: FormData, key: string, label: string) {
   const raw = textValue(form, key);
   if (!raw) return null;
-  const value = URL.parse(raw);
-  if (!value || !["http:", "https:"].includes(value.protocol) || value.username || value.password || value.href.length > 2048) {
+  const value = validExternalUrl(raw);
+  if (!value || value.length > 2048) {
     throw new Error(`Enter a complete HTTP or HTTPS address for ${label}.`);
   }
-  return value.href;
+  return value;
 }
 
 export function readSubmissionForm(form: FormData): SubmissionFields {

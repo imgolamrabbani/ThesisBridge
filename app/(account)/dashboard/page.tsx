@@ -96,8 +96,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                     return (
                       <li className="account-record" key={paper.id}>
                         <div>
-                          <h3>{status === "approved" ? <Link href={`/research/${paper.id}`}>{paper.title}</Link>
-                            : editable ? <Link href={`/submit/${paper.id}`}>{paper.title}</Link> : paper.title}</h3>
+                          <h3><Link href={`/research/${paper.id}`}>{paper.title}</Link></h3>
                           <p className="account-meta">{paper.publication_year} · Updated {accountDate(paper.updated_at)}</p>
                           {feedback.get(paper.id) && <p className="account-feedback"><strong>Reviewer feedback</strong><br />{feedback.get(paper.id)}</p>}
                         </div>
