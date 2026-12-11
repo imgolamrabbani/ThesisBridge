@@ -11,13 +11,14 @@
 | Account entry browser smoke | Chrome against local Next.js with hosted Supabase Auth | 3 passed |
 | Seeded discovery | Chrome, Next.js, local Supabase Auth, PostgREST, and PostgreSQL 17.12 | 7 passed |
 | Account, attachments, and review | Chrome, Next.js, local Supabase Auth, PostgREST, Storage, PostgreSQL 17.12, and Mailpit | 7 passed |
+| Production browser smoke | Chrome against the public Vercel deployment and hosted Supabase Auth | 8 passed, 7 require configured catalog or disposable account access |
 | Production dependency audit | `npm audit --omit=dev` | 0 reported vulnerabilities |
 
 The PostgreSQL suite ran setup and seed twice and verified counts, search, filters, pagination, topic matching, profile provisioning, restrictions on role changes, student ownership, private reads, attachment policy, admin approval and rejection, feedback, bookmarks, and draft deletion. The Auth and Storage schemas used by the SQL suite are fixtures for exercising database policies. The browser smoke exercised the real hosted invalid-password response, guest redirects, authentication pages, mobile layouts at 360 and 390 pixels, site navigation, graceful missing-record responses, and catalog error paths.
 
 The seeded discovery run also covered the home page totals and featured records, text retrieval, department/domain/year filters, pagination, research details, citation copying, scored topic matches, and an unrelated idea. Real Auth, PostgreSQL, PostgREST, and Storage backed these requests.
 
-The local account run covered registration, profile persistence, valid and invalid login, session retention, logout, protected pages, email password reset using Mailpit, editable drafts, both PDF and CSV upload, rejection of an invalid PDF, cross-user denial, pending review, approval, rejection with student feedback, draft/rejected deletion, private and public download boundaries, and adding/removing bookmarks. The full account flow used isolated disposable accounts. The production email provider has its own verification step.
+The local account run covered registration, profile persistence, valid and invalid login, session retention, logout, protected pages, email password reset using Mailpit, editable drafts, both PDF and CSV upload, rejection of an invalid PDF, cross-user denial, pending review, approval, rejection with student feedback, draft/rejected deletion, private and public download boundaries, and adding/removing bookmarks. The full account flow used isolated disposable accounts. A separate browser check added, renamed, and removed an unused department as an administrator and exercised both workspaces at 360 pixels. The production email provider has its own verification step.
 
 ## Reproduce the checks
 
@@ -31,4 +32,6 @@ Set `TEST_DATABASE_READY=1` for the seeded data scenarios. Set `TEST_DATABASE_UN
 
 ## Hosted verification
 
-The hosted Auth endpoint accepted the configured publishable key. The hosted database did not have the ResearchHub schema at the time of the smoke test. The production URL and hosted registration, recovery, file transfers, and role workflows require a completed Supabase setup and a deployment smoke test.
+Vercel reported the production deployment ready. Chrome smoke confirmed that the public home, repository, explorer, about and authentication routes render, guest protection redirects, invalid login receives feedback from the real hosted Auth service, invalid record IDs return HTTP 404, and the missing-schema error states render. HTTP responses advertised frame and content-type protections. [Production deployment](https://thesisbridge-omega.vercel.app/)
+
+The hosted project accepts the publishable key and still needs the ResearchHub SQL setup. Hosted seeded discovery, successful sign-in, sign-up and email delivery, review actions, and attachment delivery are pending. They passed on the isolated local stack with its configured users and mail capture.

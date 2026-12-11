@@ -2,6 +2,8 @@
 
 Use the existing Supabase project and the Vercel project on the connected account. The GitHub repository is private. Vercel's GitHub app needs permission to read it before automatic Git deployments can be enabled. [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge) Hobby/default infrastructure suffices for the demonstration. The application requires no paid AI or search service.
 
+Vercel built and deployed source commit `fed45de` directly after GitHub import returned `repo_not_found`. The portal is reachable, and Vercel has the Supabase URL, publishable key, and production site origin. The hosted catalog requires the owner to apply the SQL scripts below. [Vercel site](https://thesisbridge-omega.vercel.app/)
+
 ## Install the Supabase schema
 
 1. Open your Supabase project's **SQL Editor**. Run [supabase/setup.sql](supabase/setup.sql) as the project owner. It creates catalog tables, profile provisioning, search and review functions, RLS, and the private `research-files` bucket.
@@ -14,7 +16,7 @@ select * from public.archive_stats();
 
 Do not use a service-role key or database password as a Vercel public variable. The supplied publishable key is the intended application credential. Keep `.env.local` out of version control.
 
-## Deploy to Vercel
+## Connect future deployments to GitHub
 
 1. To connect future pushes to deployment, grant the Vercel GitHub app access to the private **ThesisBridge** repository. In the existing Vercel project, open **Settings → Git** and connect that repository. The project uses **Next.js**, Node.js 22, the repository root, and `npm ci`.
 2. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in **Settings → Environment Variables**. Apply them to Production and any Preview environment you intend to use. Add `NEXT_PUBLIC_SITE_NAME` and `NEXT_PUBLIC_UNIVERSITY_NAME` as needed. The name defaults to ResearchHub, with generic university branding.
@@ -48,7 +50,7 @@ where id = '<confirmed-demo-account-uuid>'::uuid
 returning id, role;
 ```
 
-3. Confirm exactly one row returned. Sign in as that account, open **Dashboard → Review queue**, and check `/admin` opens. Use a separate student account for submission. Keep demo credentials in your password manager.
+3. Confirm exactly one row returned. Sign in as that account, open **Dashboard → Admin dashboard**, and check `/admin` opens. Use a separate student account for submission. Keep demo credentials in your password manager.
 4. After the demo, you can change the demo user's role back to `student` through the SQL Editor.
 
 ## Production smoke test

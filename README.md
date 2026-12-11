@@ -2,6 +2,8 @@
 
 ResearchHub is a university research and thesis repository. Students can find previous research, compare a proposed topic with the archive, save records, and submit their own work for review. Reviewers publish approved records and return feedback on rejected submissions.
 
+The [Vercel deployment](https://thesisbridge-omega.vercel.app/) is reachable. The hosted catalog requires the Supabase setup listed in the [deployment guide](DEPLOYMENT_GUIDE.md).
+
 ## Run locally
 
 Use Node.js 22 or 24, npm, and a Supabase project.
@@ -41,4 +43,11 @@ The standalone PostgreSQL checks require PostgreSQL command-line tools on `PATH`
 | [User manual](USER_MANUAL.md) | Browse, explore, submit, and review |
 | [Academic project report](PROJECT_REPORT.md) | Rationale, implementation, limitations, and five-minute demo |
 
-The site cover is an original ImageGen asset saved as [public/library.webp](public/library.webp). The prompt describes an empty university reading room with walnut shelves, an oak study table, arched windows, muted green shadows, and afternoon daylight. It depicts a fictional library.
+The fictional library cover was generated with the built-in ImageGen tool and saved as [public/library.webp](public/library.webp).
+
+<details>
+<summary>Image generation prompt</summary>
+
+> Use case: photorealistic-natural. Cover photograph for a modern academic thesis repository website. Quiet, empty university library reading room, viewed diagonally across a warm oak study table. Architectural early-twentieth-century dark walnut bookcases with books, tall arched multi-pane windows, soft warm afternoon daylight on the right, subtle dust and authentic editorial film grain. No people, no legible writing, no campus signs, no logos, no overlays, no watermarks. Rich dark green shadows with muted olive, warm bronze, and honey paper tones. Calm, sophisticated institutional editorial photography, realistic architectural detail. Rectangle landscape 3:2 framing, focal tall windows and reading room on right and center, suitable for cropping to tall landscape near square.
+
+</details>
