@@ -1,11 +1,12 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Bookmark, Database, FileText, Globe, Link2 } from "lucide-react";
+import { ArrowUpRight, Bookmark, ChevronRight, Code, Database, FileText, Globe, Link2 } from "lucide-react";
 import { MatchList } from "@/components/matches";
 import { BookmarkControl, CitationCopy } from "@/components/record-actions";
-import { RecordLabel } from "@/components/research-card";
+import { RecordLabel } from "@/components/record-label";
 import { hasSupabase } from "@/lib/config";
-import { doiLink, formatCitation, getPaper, type Match, uuidPattern, validExternalUrl } from "@/lib/research";
+import { doiLink, formatCitation, getPaper, METADATA_ONLY_ABSTRACT, type Match, uuidPattern, validExternalUrl } from "@/lib/research";
+import { getRuetMetadata } from "@/lib/ruet-metadata";
 import { createClient } from "@/lib/supabase/server";
 
 export default async function ResearchDetail({ params }: { params: Promise<{ id: string }> }) {
@@ -25,48 +26,141 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
 
   const matches = (related?.data ?? []) as Match[];
   const citation = formatCitation(paper);
+  const catalog = paper.verification_status === "verified" ? getRuetMetadata(paper.id) : undefined;
+  const publicationYear = catalog ? catalog.publication_year : paper.publication_year;
+  const completionYear = catalog?.completion_year;
+  const metadataOnly = paper.verification_status === "verified" && paper.abstract === METADATA_ONLY_ABSTRACT;
+  const summary = !catalog?.abstract && catalog?.summary === paper.abstract;
   const pdf = paper.pdf_path ? `/research/${id}/files/pdf` : validExternalUrl(paper.pdf_url);
   const dataset = paper.dataset_path ? `/research/${id}/files/dataset` : validExternalUrl(paper.dataset_url);
+  const source = validExternalUrl(paper.source_url);
+  const doi = doiLink(paper.doi);
+  const evidenceLinks = (catalog?.source_urls ?? []).flatMap((value) => {
+    const href = validExternalUrl(value);
+    return href && href !== source && href !== doi ? [{ href, label: new URL(href).hostname }] : [];
+  });
   const resources = [
-    { href: pdf, label: "Thesis PDF", icon: FileText },
+    { href: pdf, label: "PDF", icon: FileText },
     { href: dataset, label: "Dataset", icon: Database },
-    { href: validExternalUrl(paper.source_url), label: "Original publication", icon: Globe },
-    { href: doiLink(paper.doi), label: "DOI record", icon: Link2 },
-  ].filter((resource) => resource.href);
+    { href: validExternalUrl(catalog?.source_code_url), label: "Source code", icon: Code },
+    { href: source === doi ? null : source, label: metadataOnly || (catalog && !catalog.publication_url) ? "Source record" : "Original publication", icon: Globe },
+    { href: doi, label: "DOI record", icon: Link2 },
+  ].flatMap(({ href, ...resource }) => href ? [{ href, ...resource }] : []);
 
   const facts = [
+    ["Research type", catalog?.research_type],
     ["Department", paper.department_name], ["Institution", paper.university],
     ["Supervisor", paper.supervisor], ["Research domain", paper.category_name],
-    ["Publication year", paper.publication_year], ["Record status", paper.status],
-    ...(paper.doi ? [["DOI", paper.doi]] : []),
+    ["Academic level", catalog?.academic_level],
+    ["Publication year", publicationYear], ["Completion year", completionYear],
+    ["Research status", catalog?.completion_status === "Unknown" ? null : catalog?.completion_status],
+    ["Record status", paper.status], ["DOI", paper.doi],
   ].filter(([, value]) => value);
 
   return (
-    <>
-      <section className="page-intro record-intro"><div className="shell">
-        <Link href="/research" className="text-link"><ArrowLeft size={16} /> All research</Link>
-        <div className="record-badges">{paper.category_name && <span className="pill">{paper.category_name}</span>}<RecordLabel status={paper.verification_status} /></div>
-        <h1>{paper.title}</h1>
-        <p>{[paper.authors.join(", "), paper.publication_year].filter(Boolean).join(" · ")}</p>
-        <div className="record-actions">
-          {paper.status === "approved" && (user ? <BookmarkControl id={id} saved={Boolean(bookmark?.data)} /> : <Link className="button button-secondary" href={`/login?next=${encodeURIComponent(`/research/${id}`)}`}><Bookmark size={17} /> Sign in to bookmark</Link>)}
-          <CitationCopy citation={citation} />
+    <div className="shell reading-page record-page">
+      <nav aria-label="Breadcrumb" className="reading-breadcrumb">
+        <Link href="/research">Repository</Link>
+        <ChevronRight size={13} aria-hidden="true" />
+        <span aria-current="page">Research record</span>
+      </nav>
+      <article aria-labelledby="record-title">
+        <header className="reading-header record-header">
+          <div>
+            {paper.category_name ? <p className="record-subject">{[catalog?.research_type, paper.category_name].filter(Boolean).join(" · ")}</p> : null}
+            <h1 id="record-title">{paper.title}</h1>
+            <div className="record-byline">
+              {paper.authors.length > 0 ? <p>{paper.authors.join(", ")}</p> : null}
+              {publicationYear ? <span className="record-year">{publicationYear}</span> : null}
+              {!publicationYear && completionYear ? <span className="record-year">Completed {completionYear}</span> : null}
+              <RecordLabel status={paper.verification_status} />
+            </div>
+          </div>
+          {paper.status === "approved" ? (
+            <div className="record-save">
+              {user ? (
+                <BookmarkControl id={id} saved={Boolean(bookmark?.data)} />
+              ) : (
+                <Link className="button button-secondary" href={`/login?next=${encodeURIComponent(`/research/${id}`)}`}>
+                  <Bookmark size={16} aria-hidden="true" /> Sign in to bookmark
+                </Link>
+              )}
+            </div>
+          ) : null}
+        </header>
+        {resources.length > 0 ? (
+          <section className="record-file-bar" aria-labelledby="record-files">
+            <h2 id="record-files">Available resources</h2>
+            <ul>
+              {resources.map(({ href, label, icon: Icon }) => (
+                <li key={label}>
+                  <a href={href} target="_blank" rel="noopener noreferrer">
+                    <Icon size={16} aria-hidden="true" />
+                    <span>{label}</span>
+                    <ArrowUpRight size={13} aria-hidden="true" />
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+        <div className="publication-layout">
+          <div className="publication-text">
+            <section className="publication-section" aria-labelledby="record-abstract">
+              <h2 id="record-abstract">{summary ? "Editorial summary" : "Abstract"}</h2>
+              <p className={metadataOnly ? "publication-abstract muted" : "publication-abstract"}>{paper.abstract}</p>
+            </section>
+            {paper.keywords.length > 0 ? (
+              <section className="publication-section" aria-labelledby="record-keywords">
+                <h2 id="record-keywords">Keywords</h2>
+                <ul className="publication-keywords">
+                  {paper.keywords.map((keyword) => (
+                    <li key={keyword}><Link href={`/research?q=${encodeURIComponent(keyword)}`}>{keyword}</Link></li>
+                  ))}
+                </ul>
+              </section>
+            ) : null}
+            <section className="publication-section" aria-labelledby="record-citation">
+              <div className="citation-heading">
+                <h2 id="record-citation">Citation</h2>
+                <CitationCopy citation={citation} />
+              </div>
+              <p className="publication-citation">{citation}</p>
+            </section>
+          </div>
+          <aside className="publication-metadata" aria-labelledby="record-information">
+            <h2 id="record-information">Record information</h2>
+            <dl>
+              {facts.map(([label, value]) => (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd className={label === "Record status" ? "capitalize" : undefined}>{value}</dd>
+                </div>
+              ))}
+            </dl>
+            {catalog?.affiliation_evidence ? (
+              <section className="publication-provenance" aria-labelledby="record-verification">
+                <h3 id="record-verification">Source verification</h3>
+                <p>{catalog.affiliation_evidence}</p>
+                {evidenceLinks.length > 0 ? (
+                  <ul>
+                    {evidenceLinks.map(({ href, label }) => (
+                      <li key={href}><a href={href} target="_blank" rel="noopener noreferrer">{label}<span className="sr-only"> (opens in a new tab)</span></a></li>
+                    ))}
+                  </ul>
+                ) : null}
+              </section>
+            ) : null}
+          </aside>
         </div>
-      </div></section>
-      <div className="shell content-section detail-layout">
-        <div className="detail-content">
-          <section><h2>Abstract</h2><p className="long-text">{paper.abstract}</p></section>
-          {paper.keywords.length > 0 && <section><h2>Keywords</h2><ul className="tag-list">{paper.keywords.map((keyword) => <li key={keyword}><Link href={`/research?q=${encodeURIComponent(keyword)}`}>{keyword}</Link></li>)}</ul></section>}
-          <section><h2>Citation</h2><p className="citation">{citation}</p></section>
-          {matches.length > 0 && <section><h2>Related research</h2><MatchList matches={matches} /></section>}
-        </div>
-        <aside className="detail-sidebar">
-          <div className="panel"><h2>Record information</h2><dl className="facts">{facts.map(([label, value]) => <div key={label}><dt>{label}</dt><dd className={label === "Record status" ? "capitalize" : undefined}>{value}</dd></div>)}</dl></div>
-          {resources.length > 0 && <div className="panel"><h2>Available resources</h2><ul className="resource-list">
-            {resources.map(({ href, label, icon: Icon }) => <li key={label}><a href={href!} target="_blank" rel="noopener noreferrer"><Icon size={16} /> {label} <ArrowUpRight size={15} /></a></li>)}
-          </ul></div>}
-        </aside>
-      </div>
-    </>
+        {matches.length > 0 || related?.error ? (
+          <section className="publication-section publication-related" aria-labelledby="record-related">
+            <h2 id="record-related">Related research</h2>
+            {related?.error ? <p className="muted">Related records could not be loaded.</p> : <MatchList matches={matches} />}
+          </section>
+        ) : null}
+      </article>
+    </div>
   );
 }

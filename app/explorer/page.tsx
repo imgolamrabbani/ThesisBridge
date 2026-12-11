@@ -5,13 +5,12 @@ export const metadata: Metadata = { title: "Thesis Topic Explorer" };
 
 export default function ExplorerPage() {
   return (
-    <>
-      <section className="page-intro"><div className="shell">
-        <p className="eyebrow">Develop your thesis idea</p>
+    <div className="shell reading-page explorer-page">
+      <header className="reading-header">
         <h1>Thesis Topic Explorer</h1>
-        <p>Compare a working title or research idea with previous work in the repository.</p>
-      </div></section>
-      <div className="shell content-section"><ExplorerForm /></div>
-    </>
+        <p>Compare a working title or short proposal with published records in the repository.</p>
+      </header>
+      <ExplorerForm />
+    </div>
   );
 }

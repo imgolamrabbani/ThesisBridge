@@ -1,13 +1,12 @@
 import { expect, test } from "@playwright/test";
 
-test("home and navigation render with a loaded cover image", async ({ page }) => {
+test("home opens in the repository and navigation reaches project information", async ({ page }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Research worth building on." })).toBeVisible();
-  await expect(page.locator(".hero-visual img")).toHaveJSProperty("complete", true);
-  expect(await page.locator(".hero-visual img").evaluate((img: HTMLImageElement) => img.naturalWidth)).toBeGreaterThan(0);
-  await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "About" }).click();
+  await expect(page.getByRole("heading", { name: "Research Repository" })).toBeVisible();
+  await expect(page.getByRole("searchbox", { name: "Search research" })).toBeVisible();
+  await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "About the archive" }).click();
   await expect(page.getByRole("heading", { name: "Submission guidelines" })).toBeVisible();
   expect(errors).toEqual([]);
 });
@@ -16,8 +15,15 @@ test("mobile navigation and research form fit a 390 px viewport", async ({ page 
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
   await page.getByRole("button", { name: "Open menu" }).click();
-  await page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Repository" }).click();
+  const repository = page.getByRole("navigation", { name: "Main navigation" }).getByRole("link", { name: "Repository" });
+  await expect(repository).toBeFocused();
+  await repository.press("Escape");
+  await expect(page.getByRole("button", { name: "Open menu" })).toBeFocused();
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await repository.click();
   await expect(page.getByRole("heading", { name: "Research Repository" })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Apply filters" })).not.toBeVisible();
+  await page.getByRole("button", { name: "Filters", exact: true }).click();
   await expect(page.getByRole("button", { name: "Apply filters" })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
@@ -37,10 +43,13 @@ test("topic example fills the form and leaves the method note visible", async ({
 
 test("public catalog fetch failures have a usable fallback", async ({ page }) => {
   test.skip(process.env.TEST_DATABASE_UNAVAILABLE !== "1", "Requires an endpoint without the schema");
-  await page.goto("/research");
+  await page.goto("/research?q=transport&year=2024");
   await expect(page.getByRole("heading", { name: "Research records could not be loaded" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Try again" })).toHaveAttribute("href", "/research?q=transport&year=2024");
   await page.goto("/explorer");
-  await page.getByRole("button", { name: "Campus drainage and stormwater on university grounds" }).click();
+  const idea = "Campus drainage and stormwater on university grounds";
+  await page.getByRole("textbox", { name: "Your proposed thesis idea" }).fill(idea);
+  await expect(page.getByText(`${idea.length} of 600 characters`)).toBeVisible();
   await page.getByRole("button", { name: "Find related research" }).click();
   await expect(page.getByRole("heading", { name: "Topic search unavailable" })).toBeVisible();
 });
@@ -48,16 +57,15 @@ test("public catalog fetch failures have a usable fallback", async ({ page }) =>
 test.describe("seeded database", () => {
   test.skip(process.env.TEST_DATABASE_READY !== "1", "Requires the setup and seed SQL");
 
-  test("shows real statistics, seed labels, pagination and record detail", async ({ page }) => {
+  test("lists records and opens a citable demonstration record", async ({ page }) => {
     await page.goto("/");
-    await expect(page.getByRole("region", { name: "Repository statistics" })).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Featured research" })).toBeVisible();
-    await expect(page.getByText("Demonstration record", { exact: true }).first()).toBeVisible();
+    await expect(page.locator(".repository-results article")).toHaveCount(9);
     await page.goto("/research");
     await expect(page.locator(".repository-results article")).toHaveCount(9);
     await page.getByRole("link", { name: "Next", exact: true }).click();
     await expect(page.getByText(/Page 2 of/)).toBeVisible();
-    await page.locator(".repository-results article h3 a").first().click();
+    await page.goto("/research?q=stormwater%20runoff");
+    await page.locator(".repository-results article").filter({ hasText: "Demonstration record" }).first().locator("h3 a").click();
     await expect(page.getByRole("heading", { name: "Abstract", exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Record information" })).toBeVisible();
     await expect(page.getByText("Demonstration record", { exact: true }).first()).toBeVisible();
@@ -74,11 +82,11 @@ test.describe("seeded database", () => {
     await expect(page.getByRole("heading", { name: /Results for.*stormwater runoff/ })).toBeVisible();
     await expect(page.locator(".repository-results article").first()).toBeVisible();
 
-    await page.getByLabel("Search terms").fill("");
+    await page.getByRole("searchbox", { name: "Search research" }).fill("");
     await page.getByLabel("Department").selectOption({ label: "Civil Engineering" });
     await page.getByRole("button", { name: "Apply filters" }).click();
     await expect(page.locator(".repository-results article").first()).toBeVisible();
-    for (const item of await page.locator(".repository-results article .card-meta").all()) {
+    for (const item of await page.locator(".repository-results article .row-byline").all()) {
       await expect(item).toContainText("Civil Engineering");
     }
 
@@ -86,16 +94,16 @@ test.describe("seeded database", () => {
     await page.getByLabel("Research domain").selectOption({ label: "Human-Computer Interaction" });
     await page.getByRole("button", { name: "Apply filters" }).click();
     await expect(page.locator(".repository-results article").first()).toBeVisible();
-    for (const item of await page.locator(".repository-results article .card-domain").all()) {
+    for (const item of await page.locator(".repository-results article .row-domain").all()) {
       await expect(item).toHaveText("Human-Computer Interaction");
     }
 
     await page.getByLabel("Research domain").selectOption("");
-    await page.getByLabel("Publication year").selectOption("2024");
+    await page.getByLabel("Year").selectOption("2024");
     await page.getByRole("button", { name: "Apply filters" }).click();
     await expect(page.locator(".repository-results article").first()).toBeVisible();
-    for (const item of await page.locator(".repository-results article .card-year").all()) {
-      await expect(item).toHaveText("2024");
+    for (const item of await page.locator(".repository-results article .row-year").all()) {
+      await expect(item).toContainText("2024");
     }
   });
 
@@ -111,4 +119,15 @@ test.describe("seeded database", () => {
     await page.getByRole("button", { name: "Find related research" }).click();
     await expect(page.getByRole("heading", { name: "No close matches found" })).toBeVisible();
   });
+});
+
+test("verified RUET records show source provenance and a documented date", async ({ page }) => {
+  test.skip(process.env.TEST_RUET_IMPORT !== "1", "Requires the verified RUET import");
+  await page.goto("/research?q=thesis");
+  await expect(page.getByText("Source verified", { exact: true }).first()).toBeVisible();
+  const result = page.locator(".repository-results article").filter({ hasText: "Source verified" }).first();
+  await expect(result.locator(".row-type")).toBeVisible();
+  await result.locator("h3 a").click();
+  await expect(page.getByRole("heading", { name: "Record information" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Available resources" })).toBeVisible();
 });

@@ -7,8 +7,8 @@ Vercel built and deployed source commit `fed45de` directly after GitHub import r
 ## Install the Supabase schema
 
 1. Open your Supabase project's **SQL Editor**. Run [supabase/setup.sql](supabase/setup.sql) as the project owner. It creates catalog tables, profile provisioning, search and review functions, RLS, and the private `research-files` bucket.
-2. Run [supabase/seed.sql](supabase/seed.sql). Rerunning the seed preserves existing records and inserts missing demonstration rows by their stable IDs.
-3. Run the query below in the SQL Editor. A fresh database seeded for this project has 24 approved demonstration records, eight represented departments, and zero verified sources.
+2. Run [supabase/ruet-research-seed.sql](supabase/ruet-research-seed.sql). It inserts the verified RUET records that have a documented publication or completion year, preserving existing rows. The separate [demo seed](supabase/seed.sql) is useful for a local test catalog.
+3. Run the query below in the SQL Editor. A fresh database seeded with the RUET import has 36 approved, source-verified records. The research report describes why verified undated records stay in the export.
 
 ```sql
 select * from public.archive_stats();
@@ -55,8 +55,8 @@ returning id, role;
 
 ## Production smoke test
 
-- The home page shows live database counts and visibly labeled demonstration records.
-- Repository search for **stormwater runoff** returns matching seed results. Topic Explorer returns scored results for **Campus drainage and stormwater on university grounds**.
+- The repository opens on the home route. Search and filters show live records and source verification labels.
+- Repository search for **pervious concrete** returns verified catalog results after the RUET import. Topic Explorer returns scored results for a related proposal.
 - A signed-out browser is redirected to sign-in when visiting `/submit` and `/admin`.
 - A verified student can save a draft, attach a permitted sample PDF or dataset, and submit it.
 - A reviewer can open attachments and approve or reject the pending record. A separate signed-out browser can find an approved record and download its attachments.

@@ -1,5 +1,7 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
 
+export const METADATA_ONLY_ABSTRACT = "An abstract was not available in the cited source. See the source for the published metadata.";
+
 export type Status = "draft" | "pending" | "approved" | "rejected";
 export type Verification = "submitted" | "verified" | "synthetic";
 

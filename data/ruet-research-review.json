@@ -1,0 +1,126 @@
+[
+  {
+    "title": "Improvement of the production of fresh water with solar still including fin, PCM, nano-particle, reflector, absorber, etc.",
+    "authors": [
+      "Md. Tarak Hossain",
+      "Md. Mahin Ashad"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Mechanical Engineering",
+    "supervisor": "Pronob Das",
+    "research_type": "Undergraduate Thesis",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": null,
+    "completion_status": "Unknown",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "solar still",
+      "freshwater production",
+      "solar thermal energy"
+    ],
+    "research_domain": "Energy Engineering",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://www.me.ruet.ac.bd/pronobdasruet"
+    ],
+    "source_type": "Official RUET faculty supervision record",
+    "affiliation_evidence": "The official RUET supervisor profile repeats this title for two students in its undergraduate table and labels both as students. Joint authorship and completion need corroboration.",
+    "verification_status": "needs_review",
+    "id": "1bd6dadf-ad49-90f3-87d3-518f6d085e07",
+    "verified_at": null,
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": false,
+    "review_reason": "The official RUET supervisor profile repeats this title for two students in its undergraduate table and labels both as students. Joint authorship and completion need corroboration."
+  },
+  {
+    "title": "IoT Based Weather Station with Real-Time Online Monitoring",
+    "authors": [
+      "Md. Rajibul Hassen"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Electronics & Telecommunication Engineering",
+    "supervisor": "Md. Tarek Hassan",
+    "research_type": "Undergraduate Project",
+    "academic_level": "Undergraduate",
+    "publication_year": null,
+    "completion_year": null,
+    "completion_status": "Unknown",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "Internet of Things",
+      "weather monitoring",
+      "sensors"
+    ],
+    "research_domain": "Internet of Things",
+    "doi": null,
+    "publication_url": null,
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://ruet.ac.bd/public/index.php/tarekhassan"
+    ],
+    "source_type": "University sources",
+    "affiliation_evidence": "The official supervision profile describes the work as an ETE 3200 course project.",
+    "verification_status": "needs_review",
+    "review_reason": "Course project listed. Completion and final-year classification are unconfirmed.",
+    "id": "806249dc-13c6-1ceb-4972-16981ac4afa6",
+    "verified_at": null,
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": false
+  },
+  {
+    "title": "Segmentation-based deep 2D-3D multibranch learning approach for effective hyperspectral image classification",
+    "authors": [
+      "Tanver Ahmed",
+      "Adiba Mahjabin Nitu",
+      "Masud Ibn Afjal",
+      "Md Abdulla Al Mamun",
+      "Md Palash Uddin"
+    ],
+    "institution": "Rajshahi University of Engineering & Technology",
+    "department": "Computer Science & Engineering",
+    "supervisor": null,
+    "research_type": "Journal Article",
+    "academic_level": null,
+    "publication_year": 2025,
+    "completion_year": null,
+    "completion_status": "Published",
+    "abstract": null,
+    "summary": null,
+    "keywords": [
+      "hyperspectral imagery",
+      "deep learning",
+      "remote sensing"
+    ],
+    "research_domain": "Remote Sensing",
+    "doi": "10.1371/journal.pone.0321559",
+    "publication_url": "https://doi.org/10.1371/journal.pone.0321559",
+    "pdf_url": null,
+    "dataset_url": null,
+    "source_code_url": null,
+    "source_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/40446012/",
+      "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0321559",
+      "https://www.hstu.ac.bd/teacher/masud"
+    ],
+    "source_type": "Publisher and university sources",
+    "affiliation_evidence": "A coauthor earned a RUET PhD, but the publisher lists only HSTU and Varendra University affiliations for this article.",
+    "verification_status": "needs_review",
+    "review_reason": "No RUET affiliation at publication or directly documented thesis-output relationship.",
+    "id": "7226a8e1-3c93-8eee-a2b6-91e7ee405976",
+    "verified_at": null,
+    "imported_at": null,
+    "is_demo": false,
+    "import_eligible": false
+  }
+]

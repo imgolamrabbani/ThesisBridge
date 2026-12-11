@@ -1,5 +1,15 @@
 # ResearchHub test report
 
+## Workspace redesign and RUET collection
+
+- The Node.js 22 production build, lint, and TypeScript checks passed.
+- The real local Supabase browser suite passed 15 checks for discovery, authentication, bookmarks, uploads, review, downloads, and RUET source provenance. The final discovery rerun passed all eight configured checks after the last visual refinement. The missing-schema test passed separately and verified that retry preserves the search and year.
+- The database verification script passed 35 assertions against disposable PostgreSQL. The existing Auth and Storage policy definitions are unchanged.
+- The local RUET import inserted 36 source-verified rows. An immediate repeat inserted zero. The generated CSV, JSON, and source index agreed on IDs and provenance.
+- Chrome captured the repository, a verified RUET record, and Topic Explorer at 1440, 1280, 768, and 390 px in two visual review rounds. The final pages showed no horizontal overflow or uncaught exceptions. [Design review](docs/DESIGN_REVIEW.md)
+
+The live Supabase API still reported the archive RPC missing during this work. Hosted integration and a new Vercel deployment require owner-side SQL access and the Vercel deployment connection. The baseline results below concern the initial deployment.
+
 ## Automated checks
 
 | Check | Environment | Result |
