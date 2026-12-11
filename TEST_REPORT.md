@@ -8,7 +8,9 @@
 - The local RUET import inserted 36 source-verified rows. An immediate repeat inserted zero. The generated CSV, JSON, and source index agreed on IDs and provenance.
 - Chrome captured the repository, a verified RUET record, and Topic Explorer at 1440, 1280, 768, and 390 px in two visual review rounds. The final pages showed no horizontal overflow or uncaught exceptions. [Design review](docs/DESIGN_REVIEW.md)
 
-The live Supabase API still reported the archive RPC missing during this work. Hosted integration and a new Vercel deployment require owner-side SQL access and the Vercel deployment connection. The baseline results below concern the initial deployment.
+The redesigned source commit `ba3f2d8` is ready on Vercel. Eight production smoke checks passed for repository and account entry, navigation, mobile forms, invalid login, missing record handling, and a retry that retains filters. Eight checks that require a seeded catalog or disposable accounts were skipped in the hosted run. The hosted Supabase API still reports that the archive RPC is missing. The 36-record import was verified on the local stack. [Vercel site](https://thesisbridge-omega.vercel.app/)
+
+The baseline results below concern the initial deployment.
 
 ## Automated checks
 

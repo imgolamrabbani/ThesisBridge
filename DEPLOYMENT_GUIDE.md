@@ -1,8 +1,8 @@
 # Deployment guide
 
-Use the existing Supabase project and the Vercel project on the connected account. The GitHub repository is private. Vercel's GitHub app needs permission to read it before automatic Git deployments can be enabled. [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge) Hobby/default infrastructure suffices for the demonstration. The application requires no paid AI or search service.
+The redesign from source commit `ba3f2d8` is live on the existing Vercel project. It was deployed directly because the Vercel GitHub app could not read the private repository. Vercel already has the Supabase URL, publishable key, and production origin. [Vercel site](https://thesisbridge-omega.vercel.app/) · [ThesisBridge repository](https://github.com/imgolamrabbani/ThesisBridge)
 
-Vercel built and deployed source commit `fed45de` directly after GitHub import returned `repo_not_found`. The portal is reachable, and Vercel has the Supabase URL, publishable key, and production site origin. The hosted catalog requires the owner to apply the SQL scripts below. [Vercel site](https://thesisbridge-omega.vercel.app/)
+The hosted Supabase catalog still requires the two SQL scripts below. Apply them as the owner of the existing ThesisBridge project. [ThesisBridge SQL Editor](https://supabase.com/dashboard/project/vnpqefycvccwmvpyjnls/sql/new)
 
 ## Install the Supabase schema
 
@@ -19,7 +19,7 @@ Do not use a service-role key or database password as a Vercel public variable. 
 ## Connect future deployments to GitHub
 
 1. To connect future pushes to deployment, grant the Vercel GitHub app access to the private **ThesisBridge** repository. In the existing Vercel project, open **Settings → Git** and connect that repository. The project uses **Next.js**, Node.js 22, the repository root, and `npm ci`.
-2. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in **Settings → Environment Variables**. Apply them to Production and any Preview environment you intend to use. Add `NEXT_PUBLIC_SITE_NAME` and `NEXT_PUBLIC_UNIVERSITY_NAME` as needed. The name defaults to ResearchHub, with generic university branding.
+2. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` in **Settings → Environment Variables**. Apply them to Production and any Preview environment you intend to use. Add `NEXT_PUBLIC_SITE_NAME` and `NEXT_PUBLIC_UNIVERSITY_NAME` as needed. The defaults are ResearchHub and Rajshahi University of Engineering & Technology.
 3. Set `NEXT_PUBLIC_SITE_URL` to the canonical production origin, without a path. Use the corresponding preview origin for any dedicated preview that sends auth emails. With no override, the app uses Vercel's deployment host variables or `http://localhost:3000`.
 4. Deploy or redeploy after environment changes. Check the deployment is **Ready**, open its canonical HTTPS URL, and walk through the checklist below.
 
