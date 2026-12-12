@@ -122,6 +122,12 @@ const inputs = [
   "data/ruet-engineering-input.json",
   "data/ruet-publications-additional.json",
   "data/ruet-theses-additional.json",
+  "data/swarm/cse-ece-ete.json",
+  "data/swarm/eee.json",
+  "data/swarm/mech-mecha-ipe.json",
+  "data/swarm/civil-arch-urp.json",
+  "data/swarm/mat-chem-sci.json",
+  "data/swarm/theses-alumni.json",
 ];
 const verified: ResearchRecord[] = [];
 const review: ResearchRecord[] = [];
