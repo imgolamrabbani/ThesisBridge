@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Bookmark, FileText, LayoutDashboard, LogOut, Plus, ShieldCheck, UserRound } from "lucide-react";
+import { ArrowUpRight, Bookmark, FileText, Heart, LayoutDashboard, LogOut, Plus, ShieldCheck, UserRound } from "lucide-react";
 import { deleteSubmission, removeSaved } from "./actions";
 import { signOut } from "../auth/actions";
 import { ProfileForm, SmallAction } from "@/components/account/actions";
@@ -27,7 +27,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const [profile, papers, bookmarks, departments, ...counts] = await Promise.all([
     supabase.from("profiles").select("display_name,department_id,role").eq("id", user.id).maybeSingle(),
     (filter ? paperQuery.eq("status", filter) : paperQuery).limit(100),
-    supabase.from("bookmarks").select("paper_id,research_papers!inner(id,title,publication_year)").eq("user_id", user.id).order("created_at", { ascending: false }).limit(100),
+    supabase.from("bookmarks").select("paper_id,list_type,research_papers!inner(id,title,publication_year)").eq("user_id", user.id).order("created_at", { ascending: false }).limit(200),
     supabase.from("departments").select("id,name,slug").order("name"),
     ...submissionStatuses.map((item) => supabase
       .from("research_papers")
@@ -48,6 +48,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     if (!feedback.has(review.paper_id)) feedback.set(review.paper_id, review.feedback);
   }
   const message = typeof notice === "string" && Object.hasOwn(notices, notice) ? notices[notice] : undefined;
+  const savedRows = bookmarks.data ?? [];
+  const favorites = savedRows.filter((row) => row.list_type === "favorite");
+  const readLater = savedRows.filter((row) => row.list_type === "read_later");
 
   return (
     <div className="shell account-workspace">
@@ -121,25 +124,49 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
             {papers.count !== null && papers.count > 100 && <p className="account-help">Showing the 100 most recently updated submissions. Select a status to narrow the list.</p>}
           </section>
 
-          <section className="panel account-section" id="saved">
+          <section className="panel account-section" id="favorites">
             <div className="account-section-head">
-              <h2><Bookmark aria-hidden="true" size={20} /> Saved research</h2>
+              <h2><Heart aria-hidden="true" size={20} /> Favorite papers</h2>
               <Link href="/research" className="account-back">Browse research <ArrowUpRight size={16} aria-hidden="true" /></Link>
             </div>
-            {bookmarks.error ? <p className="account-alert" role="alert">Saved research could not be loaded. Refresh to try again.</p>
-              : !bookmarks.data?.length ? <div className="account-empty"><Bookmark size={26} aria-hidden="true" /><p>Save a record while browsing the repository to find it here.</p></div>
+            {bookmarks.error ? <p className="account-alert" role="alert">Favorite papers could not be loaded. Refresh to try again.</p>
+              : !favorites.length ? <div className="account-empty"><Heart size={26} aria-hidden="true" /><p>Mark a paper as a favorite while browsing the repository to find it here.</p></div>
               : <ul className="account-list">
-                {bookmarks.data.map((bookmark) => {
+                {favorites.map((bookmark) => {
                   const paper = Array.isArray(bookmark.research_papers)
                     ? bookmark.research_papers[0]
                     : bookmark.research_papers as { id: string; title: string; publication_year: number } | null;
                   if (!paper) return null;
-                  return <li className="account-record" key={bookmark.paper_id}>
+                  return <li className="account-record" key={`favorite-${bookmark.paper_id}`}>
                     <div>
                       <h3><Link href={`/research/${paper.id}`}>{paper.title}</Link></h3>
                       <p className="account-meta">{paper.publication_year}</p>
                     </div>
-                    <SmallAction action={removeSaved.bind(null, bookmark.paper_id)}>Remove bookmark</SmallAction>
+                    <SmallAction action={removeSaved.bind(null, bookmark.paper_id, "favorite")}>Remove favorite</SmallAction>
+                  </li>;
+                })}
+              </ul>}
+          </section>
+
+          <section className="panel account-section" id="read-later">
+            <div className="account-section-head">
+              <h2><Bookmark aria-hidden="true" size={20} /> Read later</h2>
+              <Link href="/research" className="account-back">Browse research <ArrowUpRight size={16} aria-hidden="true" /></Link>
+            </div>
+            {bookmarks.error ? <p className="account-alert" role="alert">Your reading list could not be loaded. Refresh to try again.</p>
+              : !readLater.length ? <div className="account-empty"><Bookmark size={26} aria-hidden="true" /><p>Save papers to your reading list while browsing the repository to read them later.</p></div>
+              : <ul className="account-list">
+                {readLater.map((bookmark) => {
+                  const paper = Array.isArray(bookmark.research_papers)
+                    ? bookmark.research_papers[0]
+                    : bookmark.research_papers as { id: string; title: string; publication_year: number } | null;
+                  if (!paper) return null;
+                  return <li className="account-record" key={`read-later-${bookmark.paper_id}`}>
+                    <div>
+                      <h3><Link href={`/research/${paper.id}`}>{paper.title}</Link></h3>
+                      <p className="account-meta">{paper.publication_year}</p>
+                    </div>
+                    <SmallAction action={removeSaved.bind(null, bookmark.paper_id, "read_later")}>Remove from list</SmallAction>
                   </li>;
                 })}
               </ul>}

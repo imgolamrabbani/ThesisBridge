@@ -124,8 +124,9 @@ delete from public.research_papers where id = '20000000-0000-0000-0000-000000000
 select public.verify_test((select count(*) = 0 from public.research_papers where id = '20000000-0000-0000-0000-000000000002'), 'student can clean detached storage and delete a draft');
 
 select set_config('request.jwt.claim.sub', '10000000-0000-0000-0000-000000000002', true);
-insert into public.bookmarks (paper_id) values ('20000000-0000-0000-0000-000000000001');
-select public.verify_test((select count(*) = 1 from public.bookmarks where user_id = auth.uid()), 'student can bookmark an approved paper');
+insert into public.bookmarks (paper_id, list_type) values ('20000000-0000-0000-0000-000000000001', 'favorite');
+insert into public.bookmarks (paper_id, list_type) values ('20000000-0000-0000-0000-000000000001', 'read_later');
+select public.verify_test((select count(*) = 2 from public.bookmarks where user_id = auth.uid()), 'student can favorite and add an approved paper to read later');
 delete from public.bookmarks where paper_id = '20000000-0000-0000-0000-000000000001';
-select public.verify_test((select count(*) = 0 from public.bookmarks), 'student can remove an owned bookmark');
+select public.verify_test((select count(*) = 0 from public.bookmarks), 'student can remove owned bookmarks');
 rollback;

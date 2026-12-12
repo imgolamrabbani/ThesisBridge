@@ -19,10 +19,11 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
   if (!paper) notFound();
 
   const user = auth.data?.claims.sub;
-  const [related, bookmark] = await Promise.all([
+  const [related, bookmarks] = await Promise.all([
     paper.status === "approved" ? supabase.rpc("similar_research", { p_idea: [paper.title, ...paper.keywords].join(" ").slice(0, 600), p_limit: 3, p_exclude_id: id }) : null,
-    user && paper.status === "approved" ? supabase.from("bookmarks").select("paper_id").eq("user_id", user).eq("paper_id", id).maybeSingle() : null,
+    user && paper.status === "approved" ? supabase.from("bookmarks").select("list_type").eq("user_id", user).eq("paper_id", id) : null,
   ]);
+  const savedLists = new Set((bookmarks?.data ?? []).map((row) => row.list_type));
 
   const matches = (related?.data ?? []) as Match[];
   const catalog = paper.verification_status === "verified" ? getRuetMetadata(paper.id) : undefined;
@@ -79,10 +80,14 @@ export default async function ResearchDetail({ params }: { params: Promise<{ id:
           {paper.status === "approved" ? (
             <div className="record-save">
               {user ? (
-                <BookmarkControl id={id} saved={Boolean(bookmark?.data)} />
+                <BookmarkControl
+                  id={id}
+                  favorite={savedLists.has("favorite")}
+                  readLater={savedLists.has("read_later")}
+                />
               ) : (
                 <Link className="button button-secondary" href={`/login?next=${encodeURIComponent(`/research/${id}`)}`}>
-                  <Bookmark size={16} aria-hidden="true" /> Sign in to bookmark
+                  <Bookmark size={16} aria-hidden="true" /> Sign in to save
                 </Link>
               )}
             </div>

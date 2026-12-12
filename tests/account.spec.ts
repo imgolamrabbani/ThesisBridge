@@ -285,13 +285,22 @@ test("student saves and edits a private draft, uploads files, and receives revie
     }
 
     await page.goto(`/research/${recordId}`);
-    const bookmark = page.getByRole("button", { name: "Bookmark", exact: true });
-    await bookmark.click();
-    await expect(bookmark).toHaveAttribute("aria-pressed", "true");
-    await page.goto("/dashboard#saved");
-    const saved = page.locator("#saved");
-    await expect(saved.getByRole("link", { name: acceptedTitle, exact: true })).toBeVisible();
-    await saved.getByRole("listitem").filter({ hasText: acceptedTitle }).getByRole("button", { name: "Remove bookmark" }).click();
-    await expect(saved.getByRole("link", { name: acceptedTitle, exact: true })).toHaveCount(0);
+    const favorite = page.getByRole("button", { name: "Favorite", exact: true });
+    await favorite.click();
+    await expect(page.getByRole("button", { name: "Favorited", exact: true })).toHaveAttribute("aria-pressed", "true");
+    const readLater = page.getByRole("button", { name: "Read later", exact: true });
+    await readLater.click();
+    await expect(page.getByRole("button", { name: "In reading list", exact: true })).toHaveAttribute("aria-pressed", "true");
+
+    await page.goto("/dashboard#favorites");
+    const favorites = page.locator("#favorites");
+    await expect(favorites.getByRole("link", { name: acceptedTitle, exact: true })).toBeVisible();
+    await favorites.getByRole("listitem").filter({ hasText: acceptedTitle }).getByRole("button", { name: "Remove favorite" }).click();
+    await expect(favorites.getByRole("link", { name: acceptedTitle, exact: true })).toHaveCount(0);
+
+    const readingList = page.locator("#read-later");
+    await expect(readingList.getByRole("link", { name: acceptedTitle, exact: true })).toBeVisible();
+    await readingList.getByRole("listitem").filter({ hasText: acceptedTitle }).getByRole("button", { name: "Remove from list" }).click();
+    await expect(readingList.getByRole("link", { name: acceptedTitle, exact: true })).toHaveCount(0);
   });
 });

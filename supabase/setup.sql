@@ -118,8 +118,9 @@ create table if not exists public.research_papers (
 create table if not exists public.bookmarks (
   user_id uuid not null default auth.uid() references public.profiles(id) on delete cascade,
   paper_id uuid not null references public.research_papers(id) on delete cascade,
+  list_type text not null default 'favorite' check (list_type in ('favorite', 'read_later')),
   created_at timestamptz not null default now(),
-  primary key (user_id, paper_id)
+  primary key (user_id, paper_id, list_type)
 );
 
 create table if not exists public.submission_reviews (
@@ -214,7 +215,7 @@ grant update (title, authors, supervisor, department_id, university, publication
   keywords, category_id, status, doi, source_url, pdf_url, dataset_url, pdf_path, dataset_path)
   on public.research_papers to authenticated;
 grant delete on public.research_papers to authenticated;
-grant insert (user_id, paper_id), delete on public.bookmarks to authenticated;
+grant insert (user_id, paper_id, list_type), delete on public.bookmarks to authenticated;
 
 drop policy if exists departments_read on public.departments;
 create policy departments_read on public.departments for select to anon, authenticated using (true);

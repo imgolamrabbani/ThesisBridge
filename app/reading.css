@@ -88,6 +88,13 @@
   min-height: 38px;
 }
 
+.record-save-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: flex-start;
+}
+
 .record-file-bar {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);

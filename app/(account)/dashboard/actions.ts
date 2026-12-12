@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { isUuid } from "@/lib/account";
 import { requireAccount } from "@/lib/account-server";
+import type { BookmarkListType } from "@/lib/research";
 
 type ActionState = { error?: string; message?: string };
 
@@ -27,14 +28,27 @@ export async function updateProfile(_state: ActionState, form: FormData): Promis
   return { message: "Profile saved." };
 }
 
-export async function removeSaved(paperId: string): Promise<ActionState> {
-  if (!isUuid(paperId)) return { error: "That record is unavailable." };
+export async function removeSaved(paperId: string, listType: BookmarkListType = "favorite"): Promise<ActionState> {
+  if (!isUuid(paperId) || (listType !== "favorite" && listType !== "read_later")) {
+    return { error: "That record is unavailable." };
+  }
   const { supabase, user } = await requireAccount();
-  const { error } = await supabase.from("bookmarks").delete().eq("paper_id", paperId).eq("user_id", user.id);
-  if (error) return { error: "This bookmark could not be removed. Try again." };
+  const { error } = await supabase
+    .from("bookmarks")
+    .delete()
+    .eq("paper_id", paperId)
+    .eq("user_id", user.id)
+    .eq("list_type", listType);
+  if (error) {
+    return {
+      error: listType === "read_later"
+        ? "This paper could not be removed from your reading list. Try again."
+        : "This paper could not be removed from your favorites. Try again.",
+    };
+  }
   revalidatePath("/dashboard");
   revalidatePath(`/research/${paperId}`);
-  return { message: "Bookmark removed." };
+  return { message: listType === "read_later" ? "Removed from reading list." : "Removed from favorites." };
 }
 
 export async function deleteSubmission(paperId: string, updatedAt: string): Promise<ActionState> {

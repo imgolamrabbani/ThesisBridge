@@ -1,23 +1,37 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { Bookmark, Check, Copy } from "lucide-react";
+import { Bookmark, Check, Copy, Heart } from "lucide-react";
 import { setBookmark } from "@/app/research/actions";
+import type { BookmarkListType } from "@/lib/research";
 
-export function BookmarkControl({ id, saved: initial }: { id: string; saved: boolean }) {
+function SaveListButton({
+  id,
+  saved: initial,
+  listType,
+  label,
+  activeLabel,
+}: {
+  id: string;
+  saved: boolean;
+  listType: BookmarkListType;
+  label: string;
+  activeLabel: string;
+}) {
   const [saved, setSaved] = useState(initial);
   const [pending, start] = useTransition();
   const [error, setError] = useState("");
+  const Icon = listType === "favorite" ? Heart : Bookmark;
 
   function toggle() {
     setError("");
     start(async () => {
       try {
-        const next = await setBookmark(id, !saved);
+        const next = await setBookmark(id, !saved, listType);
         if (next.error) setError(next.error);
         else setSaved(next.saved);
       } catch {
-        setError("The bookmark could not be updated.");
+        setError(listType === "read_later" ? "Your reading list could not be updated." : "Your favorites could not be updated.");
       }
     });
   }
@@ -25,9 +39,26 @@ export function BookmarkControl({ id, saved: initial }: { id: string; saved: boo
   return (
     <div className="record-action">
       <button type="button" className="button button-secondary" aria-pressed={saved} disabled={pending} onClick={toggle}>
-        <Bookmark size={17} fill={saved ? "currentColor" : "none"} /> {pending ? "Updating…" : "Bookmark"}
+        <Icon size={17} fill={saved ? "currentColor" : "none"} /> {pending ? "Updating…" : saved ? activeLabel : label}
       </button>
       {error && <small role="alert">{error}</small>}
+    </div>
+  );
+}
+
+export function BookmarkControl({
+  id,
+  favorite,
+  readLater,
+}: {
+  id: string;
+  favorite: boolean;
+  readLater: boolean;
+}) {
+  return (
+    <div className="record-save-group">
+      <SaveListButton id={id} saved={favorite} listType="favorite" label="Favorite" activeLabel="Favorited" />
+      <SaveListButton id={id} saved={readLater} listType="read_later" label="Read later" activeLabel="In reading list" />
     </div>
   );
 }

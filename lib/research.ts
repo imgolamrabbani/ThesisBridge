@@ -4,6 +4,7 @@ export const METADATA_ONLY_ABSTRACT = "An abstract was not available in the cite
 
 export type Status = "draft" | "pending" | "approved" | "rejected";
 export type Verification = "submitted" | "verified" | "synthetic";
+export type BookmarkListType = "favorite" | "read_later";
 
 export type Paper = {
   id: string;
