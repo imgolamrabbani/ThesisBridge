@@ -57,6 +57,18 @@
       "32a3913a-c107-37c1-95ef-29eddd085618"
     ]
   },
+  "https://doi.org/10.1016/j.indic.2023.100248": {
+    "origin": "doi.org",
+    "record_ids": [
+      "e06bbda1-0a56-3d02-e16d-4727158a729f"
+    ]
+  },
+  "https://openalex.org/W4328104238": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "e06bbda1-0a56-3d02-e16d-4727158a729f"
+    ]
+  },
   "https://www.mdpi.com/2071-1050/14/21/14061": {
     "origin": "www.mdpi.com",
     "record_ids": [
@@ -67,6 +79,42 @@
     "origin": "www.mdpi.com",
     "record_ids": [
       "6be8bc19-e896-b6b1-8ac0-5f59f6eb6202"
+    ]
+  },
+  "https://doi.org/10.1016/j.indic.2022.100176": {
+    "origin": "doi.org",
+    "record_ids": [
+      "10a53c75-0605-46b9-5d94-95e7c72967dc"
+    ]
+  },
+  "https://openalex.org/W4210554780": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "10a53c75-0605-46b9-5d94-95e7c72967dc"
+    ]
+  },
+  "https://doi.org/10.1109/access.2022.3232490": {
+    "origin": "doi.org",
+    "record_ids": [
+      "70b298d1-52c6-5908-30c5-47391276bb96"
+    ]
+  },
+  "https://openalex.org/W4312402856": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "70b298d1-52c6-5908-30c5-47391276bb96"
+    ]
+  },
+  "https://doi.org/10.1016/j.compmedimag.2023.102313": {
+    "origin": "doi.org",
+    "record_ids": [
+      "b3ec3f54-79b1-1616-0f46-ccb824693ce6"
+    ]
+  },
+  "https://openalex.org/W4388980030": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "b3ec3f54-79b1-1616-0f46-ccb824693ce6"
     ]
   },
   "https://www.sciencedirect.com/science/article/pii/S2666920X24000663": {
@@ -152,6 +200,18 @@
       "43e34833-3ff2-9553-688d-a45c6dbba685"
     ]
   },
+  "https://doi.org/10.1007/s00521-024-10855-2": {
+    "origin": "doi.org",
+    "record_ids": [
+      "5393119e-71b6-4603-df34-60dc37745fa9"
+    ]
+  },
+  "https://openalex.org/W4405718863": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "5393119e-71b6-4603-df34-60dc37745fa9"
+    ]
+  },
   "https://iict.ruet.ac.bd/dr.almamun": {
     "origin": "iict.ruet.ac.bd",
     "record_ids": [
@@ -178,6 +238,18 @@
     "origin": "ijcaonline.net",
     "record_ids": [
       "f3e09fd3-d71a-2349-7f27-ad7d92076501"
+    ]
+  },
+  "https://doi.org/10.3390/app13053029": {
+    "origin": "doi.org",
+    "record_ids": [
+      "249a2dc4-9f00-3a06-33f8-4f024f419b4b"
+    ]
+  },
+  "https://openalex.org/W4322503366": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "249a2dc4-9f00-3a06-33f8-4f024f419b4b"
     ]
   },
   "https://ieeexplore.ieee.org/document/11160152/": {
@@ -209,6 +281,102 @@
     "origin": "pubmed.ncbi.nlm.nih.gov",
     "record_ids": [
       "e7791a70-bd2f-6c35-8b3a-c3b8ee0b3230"
+    ]
+  },
+  "https://doi.org/10.1109/access.2023.3320686": {
+    "origin": "doi.org",
+    "record_ids": [
+      "c5e6329d-f4e4-d050-ff28-a71debd96b63"
+    ]
+  },
+  "https://openalex.org/W4387197138": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "c5e6329d-f4e4-d050-ff28-a71debd96b63"
+    ]
+  },
+  "https://doi.org/10.1109/access.2024.3372425": {
+    "origin": "doi.org",
+    "record_ids": [
+      "6b5d5c5f-5c43-0b1c-852c-dd18b89a9311"
+    ]
+  },
+  "https://openalex.org/W4392397356": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "6b5d5c5f-5c43-0b1c-852c-dd18b89a9311"
+    ]
+  },
+  "https://doi.org/10.1038/s41598-025-85874-7": {
+    "origin": "doi.org",
+    "record_ids": [
+      "8d6a79fc-1e21-dee8-c320-46703651b19c"
+    ]
+  },
+  "https://openalex.org/W4406237144": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "8d6a79fc-1e21-dee8-c320-46703651b19c"
+    ]
+  },
+  "https://doi.org/10.3390/s22197268": {
+    "origin": "doi.org",
+    "record_ids": [
+      "f210ca95-7d5c-548e-8398-fb7dfb2971ce"
+    ]
+  },
+  "https://openalex.org/W4297225617": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "f210ca95-7d5c-548e-8398-fb7dfb2971ce"
+    ]
+  },
+  "https://doi.org/10.1016/j.compbiomed.2022.105602": {
+    "origin": "doi.org",
+    "record_ids": [
+      "798ab996-85fe-5a06-1727-06ee373597fc"
+    ]
+  },
+  "https://openalex.org/W4229451621": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "798ab996-85fe-5a06-1727-06ee373597fc"
+    ]
+  },
+  "https://doi.org/10.1016/j.eswa.2023.119557": {
+    "origin": "doi.org",
+    "record_ids": [
+      "c615c76f-204e-619d-b5a0-3157a4baeaad"
+    ]
+  },
+  "https://openalex.org/W4315977407": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "c615c76f-204e-619d-b5a0-3157a4baeaad"
+    ]
+  },
+  "https://doi.org/10.1038/s41598-024-66989-9": {
+    "origin": "doi.org",
+    "record_ids": [
+      "eb4f748c-fc11-9ea3-4b04-67cbfea1769c"
+    ]
+  },
+  "https://openalex.org/W4400557192": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "eb4f748c-fc11-9ea3-4b04-67cbfea1769c"
+    ]
+  },
+  "https://doi.org/10.1016/j.prime.2023.100107": {
+    "origin": "doi.org",
+    "record_ids": [
+      "7c00d4d7-cec3-8ad0-c086-98a750bee751"
+    ]
+  },
+  "https://openalex.org/W4327862731": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "7c00d4d7-cec3-8ad0-c086-98a750bee751"
     ]
   },
   "https://ieeexplore.ieee.org/document/10799956/": {
@@ -269,6 +437,18 @@
       "7fb4155c-2b14-d5a1-5a05-8142474be758"
     ]
   },
+  "https://doi.org/10.1016/j.ecmx.2025.100922": {
+    "origin": "doi.org",
+    "record_ids": [
+      "9d5e83f4-a2b6-9f6e-9fe3-fd01d4102cf4"
+    ]
+  },
+  "https://openalex.org/W4407386749": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "9d5e83f4-a2b6-9f6e-9fe3-fd01d4102cf4"
+    ]
+  },
   "https://www.mdpi.com/2071-1050/16/18/8051": {
     "origin": "www.mdpi.com",
     "record_ids": [
@@ -322,6 +502,30 @@
       "ebe81338-bfef-64c4-b168-28a71c56a58e"
     ]
   },
+  "https://doi.org/10.1016/j.sbsr.2022.100502": {
+    "origin": "doi.org",
+    "record_ids": [
+      "cafef693-b087-d9e8-9a85-279e50cb0925"
+    ]
+  },
+  "https://openalex.org/W4286784885": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "cafef693-b087-d9e8-9a85-279e50cb0925"
+    ]
+  },
+  "https://doi.org/10.3390/bios12080603": {
+    "origin": "doi.org",
+    "record_ids": [
+      "2dc15dbb-e8fe-fe99-6bcb-50bc91a3d1b0"
+    ]
+  },
+  "https://openalex.org/W4290465786": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "2dc15dbb-e8fe-fe99-6bcb-50bc91a3d1b0"
+    ]
+  },
   "https://www.pust.ac.bd/includes/images/teachers/cv/Complete_CV_MFI.pdf#page=1": {
     "origin": "www.pust.ac.bd",
     "record_ids": [
@@ -345,6 +549,42 @@
     "origin": "gce.ruet.ac.bd",
     "record_ids": [
       "5c380c4b-0b1a-1e63-1842-b7f46ef6633e"
+    ]
+  },
+  "https://doi.org/10.1109/access.2023.3241927": {
+    "origin": "doi.org",
+    "record_ids": [
+      "237e24bb-1c27-de9b-b3ed-2d8bf5efeb1e"
+    ]
+  },
+  "https://openalex.org/W4319068538": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "237e24bb-1c27-de9b-b3ed-2d8bf5efeb1e"
+    ]
+  },
+  "https://doi.org/10.3390/technologies12040056": {
+    "origin": "doi.org",
+    "record_ids": [
+      "36565ba4-65ba-b17d-2c73-4b6ca5d5f385"
+    ]
+  },
+  "https://openalex.org/W4394998358": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "36565ba4-65ba-b17d-2c73-4b6ca5d5f385"
+    ]
+  },
+  "https://doi.org/10.1016/j.health.2023.100297": {
+    "origin": "doi.org",
+    "record_ids": [
+      "02229810-f65e-9291-8b7c-0c49c00addf5"
+    ]
+  },
+  "https://openalex.org/W4390452766": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "02229810-f65e-9291-8b7c-0c49c00addf5"
     ]
   },
   "https://ieeexplore.ieee.org/document/10441651/": {
@@ -403,6 +643,18 @@
       "576fb292-3682-58fd-c0e2-e0bb227d4beb"
     ]
   },
+  "https://doi.org/10.1016/j.rinma.2024.100559": {
+    "origin": "doi.org",
+    "record_ids": [
+      "de316fa8-58d6-26e0-b542-02399b008fe0"
+    ]
+  },
+  "https://openalex.org/W4392624097": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "de316fa8-58d6-26e0-b542-02399b008fe0"
+    ]
+  },
   "https://index.ieomsociety.org/index.cfm/item/58321": {
     "origin": "index.ieomsociety.org",
     "record_ids": [
@@ -431,6 +683,18 @@
       "84b77115-b768-7577-7605-499ae52b242c"
     ]
   },
+  "https://doi.org/10.1016/j.enconman.2023.117865": {
+    "origin": "doi.org",
+    "record_ids": [
+      "72c132b2-eb00-9505-caf6-2a91382beb26"
+    ]
+  },
+  "https://openalex.org/W4388593806": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "72c132b2-eb00-9505-caf6-2a91382beb26"
+    ]
+  },
   "https://link.springer.com/article/10.1007/s10973-026-15845-1": {
     "origin": "link.springer.com",
     "record_ids": [
@@ -449,10 +713,106 @@
       "59e10f4a-ae24-a7b3-a1e2-9aa1537db049"
     ]
   },
+  "https://doi.org/10.1016/j.csite.2022.102256": {
+    "origin": "doi.org",
+    "record_ids": [
+      "7fc22c33-2bdc-6a6f-7041-03cacbb1c1e0"
+    ]
+  },
+  "https://openalex.org/W4283771904": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "7fc22c33-2bdc-6a6f-7041-03cacbb1c1e0"
+    ]
+  },
   "https://phy.ruet.ac.bd/shahtakrim": {
     "origin": "phy.ruet.ac.bd",
     "record_ids": [
       "e79ae549-9e85-41f1-fef5-39cf2459c58a"
+    ]
+  },
+  "https://doi.org/10.1016/j.heliyon.2024.e23985": {
+    "origin": "doi.org",
+    "record_ids": [
+      "2a2d1b2b-d221-5b04-0336-991ace20e414"
+    ]
+  },
+  "https://openalex.org/W4390546548": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "2a2d1b2b-d221-5b04-0336-991ace20e414"
+    ]
+  },
+  "https://doi.org/10.1007/s13367-022-00021-2": {
+    "origin": "doi.org",
+    "record_ids": [
+      "09be967e-bde4-a1df-d54b-ff832c1ae1ba"
+    ]
+  },
+  "https://openalex.org/W4224243300": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "09be967e-bde4-a1df-d54b-ff832c1ae1ba"
+    ]
+  },
+  "https://doi.org/10.1016/j.esr.2024.101298": {
+    "origin": "doi.org",
+    "record_ids": [
+      "cb91633d-1915-27f6-c234-43f6971153c0"
+    ]
+  },
+  "https://openalex.org/W4390770894": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "cb91633d-1915-27f6-c234-43f6971153c0"
+    ]
+  },
+  "https://doi.org/10.1186/s41601-023-00319-5": {
+    "origin": "doi.org",
+    "record_ids": [
+      "6c437bc9-f608-3d9d-3d62-20020c9f8e89"
+    ]
+  },
+  "https://openalex.org/W4386482471": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "6c437bc9-f608-3d9d-3d62-20020c9f8e89"
+    ]
+  },
+  "https://doi.org/10.1016/j.heliyon.2024.e26503": {
+    "origin": "doi.org",
+    "record_ids": [
+      "fa1c2157-5311-57bd-97d6-8b14c07d6c0b"
+    ]
+  },
+  "https://openalex.org/W4392017487": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "fa1c2157-5311-57bd-97d6-8b14c07d6c0b"
+    ]
+  },
+  "https://doi.org/10.1016/j.egyai.2022.100213": {
+    "origin": "doi.org",
+    "record_ids": [
+      "979843d2-d2ac-e183-bad4-9dba7191ceb1"
+    ]
+  },
+  "https://openalex.org/W4309020802": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "979843d2-d2ac-e183-bad4-9dba7191ceb1"
+    ]
+  },
+  "https://doi.org/10.1016/j.heliyon.2023.e13359": {
+    "origin": "doi.org",
+    "record_ids": [
+      "91edcef4-608f-85be-16bd-23dda26a62aa"
+    ]
+  },
+  "https://openalex.org/W4319736413": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "91edcef4-608f-85be-16bd-23dda26a62aa"
     ]
   },
   "https://www.mdpi.com/2220-9964/11/4/220": {
@@ -499,6 +859,18 @@
     "origin": "www.mdpi.com",
     "record_ids": [
       "3452e0a4-ac87-060e-7c69-12621b46d6c0"
+    ]
+  },
+  "https://doi.org/10.1016/j.treng.2022.100122": {
+    "origin": "doi.org",
+    "record_ids": [
+      "97940982-dedb-d2a1-5f25-09b83a2cf28b"
+    ]
+  },
+  "https://openalex.org/W4283725827": {
+    "origin": "openalex.org",
+    "record_ids": [
+      "97940982-dedb-d2a1-5f25-09b83a2cf28b"
     ]
   },
   "https://www.mdpi.com/2673-7086/6/3/88": {

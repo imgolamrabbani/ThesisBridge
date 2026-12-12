@@ -211,6 +211,43 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "e06bbda1-0a56-3d02-e16d-4727158a729f",
+    "title": "Monitoring and predicting the influences of land use/land cover change on cropland characteristics and drought severity using remote sensing techniques",
+    "authors": [
+      "Taiwo Emmanuel Balogun",
+      "Abdulla ‐ Al Kafy",
+      "Ajeyomi Adedoyin Samuel",
+      "Zullyadini A. Rahaman",
+      "Ologun Emmanuel Ayowole",
+      "Mahir Shahrier",
+      "Bushra Monowar Duti",
+      "Muhammad Tauhidur Rahman",
+      "Olarewaju Timilehin Peter",
+      "Olamiju Olayinka Abosede"
+    ],
+    "supervisor": null,
+    "department": "Civil Engineering",
+    "department_slug": "civil-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "The Federal University of Technology at Akure (FUTA) in Nigeria is experiencing ongoing development that is leading to the replacement of agricultural and forestry land cover types. This study aimed to assess and predict changes in land use/land cover (LULC) types and their impact on crop characteristics in 17 plots of FUTA from 1991 to 2031. Crop characteristics were evaluated using the normalized difference vegetation index (NDVI), normalized difference water index (NDWI), normalized difference moisture index (NDMI), vegetation condition index (VCI), watershed delineation, and spectral characteristics using Landsat imageries. The land change modeler in TerraSet software was used to predict future LULC scenarios. Results showed an increase in built-up areas (15%) and bare land areas (14%), but a reduction of 19% in light vegetation cover from 1991 to 2021. The predicted LULC map illustrated a decrease in light vegetation area (11%) and an increase in built-up area (19%) from 1991 to 2031. NDVI values denoting vegetation health and coverage extent, and NDWI & NDMI values indicating water stress in vegetation and soil showed that palm tree (Plot 1) had the highest average indices values (0.31, 0.34, and 0.06, respectively), while mixed cropping of cassava, cashew, and potatoes (Plot 6) had the lowest average indices values (0.23, 0.28, and −0.029 respectively). This indicates that Plot 1 (palm tree) had better vegetation health with higher green canopy coverage and lower water stress in vegetation and soil compared to Plot 6 (cassava, cashew, and mixed potato vegetation). Drought analysis (VCI) showed that light drought areas became severe drought areas during 2001–2021 in Plots 4 and 6. The reduction of green cover and growing built-up areas accelerated the increase in drought severity. This study advocates for sustainable land use management to manage water stress and drought at the field level.",
+    "keywords": [
+      "land use and land cover change",
+      "drought severity",
+      "vegetation condition index",
+      "NDVI",
+      "NDWI",
+      "NDMI"
+    ],
+    "category": "Urban Planning",
+    "category_slug": "urban-planning",
+    "doi": "10.1016/j.indic.2023.100248",
+    "work_url": "https://doi.org/10.1016/j.indic.2023.100248",
+    "source_url": "https://doi.org/10.1016/j.indic.2023.100248",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
     "id": "04dbdfb9-270a-828c-c41b-593cc2b29854",
     "title": "Proposal of Resilient Housing Features for the Disaster Affected Community of Bangladesh",
     "authors": [
@@ -270,6 +307,36 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "10a53c75-0605-46b9-5d94-95e7c72967dc",
+    "title": "Statistical optimization of Methylene Blue dye removal from a synthetic textile wastewater using indigenous adsorbents",
+    "authors": [
+      "Md Zahanggir Alam",
+      "Md. Niamul Bari",
+      "Sayera Kawsari"
+    ],
+    "supervisor": null,
+    "department": "Civil Engineering",
+    "department_slug": "civil-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "This study was carried out to determine the most suitable indigenous adsorbents to remove Methylene Blue (MB) dye from aqueous solution and to statistically optimize the removal process parameters. Experiments were performed to investigate the adsorption capacities of indigenous bio-adsorbents such as charcoal, banana leaves ash (BLA), coconut coal, neem seed and rice husk ash to remove dye from industrial effluent. The dye removal process parameters were optimized using the One-Factor-at-a-Time (OFAT) method and statistically using central composite design (CCD). Banana leaves ash with particle sizes of 0.053–0.075 mm was found to be a potential adsorbent for dye removal. Among six parameters pH, incubation temperature and particle size were fixed at 8.7 (without control), 30 ± 0.5 °C (ambient) and 0.053–0.075 mm, respectively from the experimental results using the OFAT method. The other three parameters, adsorbent dose, shaking time and shaking speed were finally optimized statistically. The highest removal of MB (93.75%) was obtained through the statistical experimental design at optimum conditions of 23.9 mg/100 ml adsorbent (BLA) dose, 3 h shaking time and 356 rpm shaking speed. The ANOVA showed that the developed model is highly significant with an R2 value of 0.99. All model terms are also highly significant (p-value<0.01, except for the interactive terms ‘adsorbent dose’ and ‘shaking time’ (p-value<0.05) (also significance at 5% confidence level). The validation experiment demonstrated great similarity between predicted and experimental results. The study indicates that BLA could be employed as a low-cost alternative adsorbent in wastewater treatment to remove dyes.",
+    "keywords": [
+      "methylene blue",
+      "dye removal",
+      "textile wastewater",
+      "biosorbent",
+      "adsorption optimization",
+      "central composite design"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1016/j.indic.2022.100176",
+    "work_url": "https://doi.org/10.1016/j.indic.2022.100176",
+    "source_url": "https://doi.org/10.1016/j.indic.2022.100176",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2665972722000083/pdf",
+    "dataset_url": null
+  },
+  {
     "id": "004fd66b-a901-cbfc-fcb9-84ee549b84aa",
     "title": "Strength Characteristics of Eco-Friendly Concrete Mix with Waste Aggregate Materials",
     "authors": [
@@ -316,6 +383,73 @@ select * from jsonb_to_recordset($ruet_catalog$
     "doi": null,
     "work_url": null,
     "source_url": "https://www.becm.ruet.ac.bd/robi95",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "70b298d1-52c6-5908-30c5-47391276bb96",
+    "title": "A Machine Learning Framework for Early-Stage Detection of Autism Spectrum Disorders",
+    "authors": [
+      "S. M. Mahedy Hasan",
+      "Md Palash Uddin",
+      "Md. Al Mamun",
+      "Muhammad Imran Sharif",
+      "Anwaar Ulhaq",
+      "Govind Krishnamoorthy"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Autism Spectrum Disorder (ASD) is a type of neurodevelopmental disorder that affects the everyday life of affected patients. Though it is considered hard to completely eradicate this disease, disease severity can be mitigated by taking early interventions. In this paper, we propose an effective framework for the evaluation of various Machine Learning (ML) techniques for the early detection of ASD. The proposed framework employs four different Feature Scaling (FS) strategies i.e., Quantile Transformer (QT), Power Transformer (PT), Normalizer, and Max Abs Scaler (MAS). Then, the feature-scaled datasets are classified through eight simple but effective ML algorithms like Ada Boost (AB), Random Forest (RF), Decision Tree (DT), K-Nearest Neighbors (KNN), Gaussian Naïve Bayes (GNB), Logistic Regression (LR), Support Vector Machine (SVM) and Linear Discriminant Analysis (LDA). Our experiments are performed on four standard ASD datasets (Toddlers, Adolescents, Children, and Adults). Comparing the classification outcomes using various statistical evaluation measures (Accuracy, Receiver Operating Characteristic: ROC curve, F1-score, Precision, Recall, Mathews Correlation Coefficient: MCC, Kappa score, and Log loss), the best-performing classification methods, and the best FS techniques for each ASD dataset are identified. After analyzing the experimental outcomes of different classifiers on feature-scaled ASD datasets, it is found that AB predicted ASD with the highest accuracy of 99.25%, and 97.95% for Toddlers and Children, respectively and LDA predicted ASD with the highest accuracy of 97.12% and 99.03% for Adolescents and Adults datasets, respectively. These highest accuracies are achieved while scaling Toddlers and Children with normalizer FS and Adolescents and Adults with the QT FS method. Afterward, the ASD risk factors are calculated, and the most important attributes are ranked according to their importance values using four different Feature Selection Techniques (FSTs) i.e., Info Gain Attribute Evaluator (IGAE), Gain Ratio Attribute Evaluator (GRAE), Relief F Attribute Evaluator (RFAE), and Correlation Attribute Evaluator (CAE). These detailed experimental evaluations indicate that proper finetuning of the ML methods can play an essential role in predicting ASD in people of different ages. We argue that the detailed feature importance analysis in this paper will guide the decision-making of healthcare practitioners while screening ASD cases. The proposed framework has achieved promising results compared to existing approaches for the early detection of ASD.",
+    "keywords": [
+      "autism spectrum disorder",
+      "early detection",
+      "feature scaling",
+      "feature selection",
+      "AdaBoost",
+      "linear discriminant analysis"
+    ],
+    "category": "Data Science",
+    "category_slug": "data-science",
+    "doi": "10.1109/access.2022.3232490",
+    "work_url": "https://doi.org/10.1109/access.2022.3232490",
+    "source_url": "https://doi.org/10.1109/access.2022.3232490",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/09999443.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "b3ec3f54-79b1-1616-0f46-ccb824693ce6",
+    "title": "A review on brain tumor segmentation based on deep learning methods with federated learning techniques",
+    "authors": [
+      "Md. Faysal Ahamed",
+      "Md. Munawar Hossain",
+      "Md. Nahiduzzaman",
+      "Md. Rabiul Islam",
+      "M. Robiul Islam",
+      "Mominul Ahsan",
+      "Julfikar Haider"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Brain tumors have become a severe medical complication in recent years due to their high fatality rate. Radiologists segment the tumor manually, which is time-consuming, error-prone, and expensive. In recent years, automated segmentation based on deep learning has demonstrated promising results in solving computer vision problems such as image classification and segmentation. Brain tumor segmentation has recently become a prevalent task in medical imaging to determine the tumor location, size, and shape using automated methods. Many researchers have worked on various machine and deep learning approaches to determine the most optimal solution using the convolutional methodology. In this review paper, we discuss the most effective segmentation techniques based on the datasets that are widely used and publicly available. We also proposed a survey of federated learning methodologies to enhance global segmentation performance and ensure privacy. A comprehensive literature review is suggested after studying more than 100 papers to generalize the most recent techniques in segmentation and multi-modality information. Finally, we concentrated on unsolved problems in brain tumor segmentation and a client-based federated model training strategy. Based on this review, future researchers will understand the optimal solution path to solve these issues.",
+    "keywords": [
+      "brain tumor segmentation",
+      "federated learning",
+      "medical image segmentation",
+      "convolutional neural networks",
+      "data privacy",
+      "automated tumor segmentation"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1016/j.compmedimag.2023.102313",
+    "work_url": "https://doi.org/10.1016/j.compmedimag.2023.102313",
+    "source_url": "https://doi.org/10.1016/j.compmedimag.2023.102313",
     "pdf_url": null,
     "dataset_url": null
   },
@@ -492,6 +626,43 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "5393119e-71b6-4603-df34-60dc37745fa9",
+    "title": "Enhancing waste sorting and recycling efficiency: robust deep learning-based approach for classification and detection",
+    "authors": [
+      "Faizul Rakib Sayem",
+      "Md. Sakib Bin Islam",
+      "Mansura Naznine",
+      "Mohammad Nashbat",
+      "Mazhar Hasan-Zia",
+      "Ali K. Ansaruddin Kunju",
+      "Amith Abdullah Khandakar",
+      "Azad Ashraf",
+      "Molla Ehsanul Majid",
+      "Saad Bin Abul Kashem",
+      "Muhammad E. H. Chowdhury"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "Given the severity of waste pollution as a major environmental concern, intelligent and sustainable waste management is becoming increasingly crucial in both developed and developing countries. The material composition and volume of urban solid waste are key considerations in processing, managing, and utilizing city waste. Deep learning technologies have emerged as viable solutions to address waste management issues by reducing labor costs and automating complex tasks. However, the limited number of trash image categories and the inadequacy of existing datasets have constrained the proper evaluation of machine learning model performance across a large number of waste classes. In this paper, we present robust waste image classification and object detection studies using deep learning models, utilizing 28 distinct recyclable categories of waste images comprising a total of 10,406 images. For the waste classification task, we proposed a novel dual-stream network that outperformed several state-of-the-art models, achieving an overall classification accuracy of 83.11%. Additionally, we introduced the GELAN-E (generalized efficient layer aggregation network) model for waste object detection tasks, obtaining a mean average precision (mAP50) of 63%, surpassing other state-of-the-art detection models. These advancements demonstrate significant progress in the field of intelligent waste management, paving the way for more efficient and effective solutions.",
+    "keywords": [
+      "waste sorting",
+      "recycling",
+      "solid waste classification",
+      "two-stream network",
+      "recyclable materials"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1007/s00521-024-10855-2",
+    "work_url": "https://doi.org/10.1007/s00521-024-10855-2",
+    "source_url": "https://doi.org/10.1007/s00521-024-10855-2",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00521-024-10855-2.pdf",
+    "dataset_url": null
+  },
+  {
     "id": "eb8802fb-a18f-cf2e-6681-df9274139cb8",
     "title": "Image Reconstruction on the basis of Classified Data Information for the Sequential Transmission of Satellite Images",
     "authors": [
@@ -540,6 +711,40 @@ select * from jsonb_to_recordset($ruet_catalog$
     "work_url": "https://ijcaonline.net/archives/volume186/issue76/improving-road-safety-through-deep-learning-based-approaches-for-road-damage-detection-and-classification/",
     "source_url": "https://ijcaonline.net/archives/volume186/issue76/improving-road-safety-through-deep-learning-based-approaches-for-road-damage-detection-and-classification/",
     "pdf_url": "https://ijcaonline.org/archives/volume186/number76/hasan-2025-ijca-924660.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "249a2dc4-9f00-3a06-33f8-4f024f419b4b",
+    "title": "Korean Sign Language Recognition Using Transformer-Based Deep Neural Network",
+    "authors": [
+      "Jungpil Shin",
+      "Abu Saleh Musa Miah",
+      "Md. Al Mehedi Hasan",
+      "Koki Hirooka",
+      "Kota Suzuki",
+      "Hyoun-Sup Lee",
+      "Si-Woong Jang"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Sign language recognition (SLR) is one of the crucial applications of the hand gesture recognition and computer vision research domain. There are many researchers who have been working to develop a hand gesture-based SLR application for English, Turkey, Arabic, and other sign languages. However, few studies have been conducted on Korean sign language classification because few KSL datasets are publicly available. In addition, the existing Korean sign language recognition work still faces challenges in being conducted efficiently because light illumination and background complexity are the major problems in this field. In the last decade, researchers successfully applied a vision-based transformer for recognizing sign language by extracting long-range dependency within the image. Moreover, there is a significant gap between the CNN and transformer in terms of the performance and efficiency of the model. In addition, we have not found a combination of CNN and transformer-based Korean sign language recognition models yet. To overcome the challenges, we proposed a convolution and transformer-based multi-branch network aiming to take advantage of the long-range dependencies computation of the transformer and local feature calculation of the CNN for sign language recognition. We extracted initial features with the grained model and then parallelly extracted features from the transformer and CNN. After concatenating the local and long-range dependencies features, a new classification module was applied for the classification. We evaluated the proposed model with a KSL benchmark dataset and our lab dataset, where our model achieved 89.00% accuracy for 77 label KSL dataset and 98.30% accuracy for the lab dataset. The higher performance proves that the proposed model can achieve a generalized property with considerably less computational cost.",
+    "keywords": [
+      "Korean Sign Language",
+      "sign language recognition",
+      "transformer models",
+      "convolutional neural networks",
+      "multi-branch network",
+      "long-range dependencies"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.3390/app13053029",
+    "work_url": "https://doi.org/10.3390/app13053029",
+    "source_url": "https://doi.org/10.3390/app13053029",
+    "pdf_url": "https://www.mdpi.com/2076-3417/13/5/3029/pdf?version=1677478751",
     "dataset_url": null
   },
   {
@@ -624,6 +829,43 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "c5e6329d-f4e4-d050-ff28-a71debd96b63",
+    "title": "Plant Disease Classifier: Detection of Dual-Crop Diseases Using Lightweight 2D CNN Architecture",
+    "authors": [
+      "Hasibul Islam Peyal",
+      "Md. Nahiduzzaman",
+      "M. A. H. Pramanik",
+      "Md. Khalid Syfullah",
+      "Saleh Mohammed Shahriar",
+      "Abida Sultana",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Amith Abdullah Khandakar",
+      "Muhammad E. H. Chowdhury"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Tomatoes are the most widely grown crop in the world, and they may be found in a variety of forms in every kitchen, regardless of cuisine. It is, after potato and sweet potato, the most widely farmed crop on the planet. Cotton is another essential cash crop because most farmers grow it in huge quantities. However, many diseases reduce the quality and quantity of tomato and cotton crops, resulting in a significant loss in production and productivity. It is critical to detect these disorders at an early stage of diagnosis. The purpose of this work is to categorize 14 classes for both cotton and tomato crops, with 12 diseased classes and two healthy classes using a deep learning-based lightweight 2D CNN architecture and to implement the model in an android application named “Plant Disease Classifier” for smartphone-assisted plant disease diagnosis system, the results of the experiments reveal that the proposed model outperforms the pre-trained models VGG16, VGG19 and InceptionV3 despite having fewer parameters. With slightly larger parameters than MobileNet and MobileNetV2, proposed model also attains considerably larger accuracy than these models. The classification accuracy varies between 57% and 92% for these models, and the proposed model’s average accuracy is 97.36%. Also, the precision, recall, F1-score of the proposed model is 97 % and Area Under Curve (AUC) score of the model is 99.9% which is an indicator of the very good performance of the model. Class activation maps were shown using the Gradient Weighted Class Activation Mapping (Grad-CAM) technique to visually explain the disease detected by the proposed model, and a heatmap was produced to indicate the responsible region for classification. The app works very impressively and classified the correct disease in a shorter period of time of about 4.84 ms due to the lightweight nature of the model.",
+    "keywords": [
+      "plant disease classification",
+      "tomato diseases",
+      "cotton diseases",
+      "Android application",
+      "Grad-CAM",
+      "class activation maps"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1109/access.2023.3320686",
+    "work_url": "https://doi.org/10.1109/access.2023.3320686",
+    "source_url": "https://doi.org/10.1109/access.2023.3320686",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10267978.pdf",
+    "dataset_url": null
+  },
+  {
     "id": "27bd97f8-79ef-1a3b-97b2-6642fe7b10f9",
     "title": "Recognition of Printed Offline Bangla Character Through Segmentation and Artificial Neural Network",
     "authors": [
@@ -645,6 +887,243 @@ select * from jsonb_to_recordset($ruet_catalog$
     "doi": null,
     "work_url": null,
     "source_url": "https://ete.ruet.ac.bd/boshir",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "6b5d5c5f-5c43-0b1c-852c-dd18b89a9311",
+    "title": "Sign Language Recognition Using Graph and General Deep Neural Network Based on Large Scale Dataset",
+    "authors": [
+      "Abu Saleh Musa Miah",
+      "Md. Al Mehedi Hasan",
+      "Satoshi Nishimura",
+      "Jungpil Shin"
+    ],
+    "supervisor": null,
+    "department": "Computer Science & Engineering",
+    "department_slug": "computer-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "Sign Language Recognition (SLR) represents a revolutionary technology aiming to establish communication between deaf and non-deaf communities, surpassing traditional interpreter-based approaches. Existing efforts in automatic sign recognition predominantly rely on hand skeleton joint information, steering clear of image pixels to address challenges like partial occlusion and redundant backgrounds. Many researchers have been working to develop automatic sign recognition using hand skeleton joint information instead of image pixels to overcome partial occlusion and redundant background problems. However, body motion and facial expression play an essential role in increasing the inner gesture variance in expressing sign language emotion besides hand information for large-scale sign word datasets. Recently, some researchers have been working to develop muti-gesture-based SLR recognition systems, but their performance accuracy and efficiency are unsatisfactory for real-time deployment. Addressing these limitations, we propose a novel approach – a two-stream multistage graph convolution with attention and residual connection (GCAR) – designed to extract spatial-temporal contextual information. The multistage GCAR system, incorporating a channel attention module, dynamically enhances attention levels, particularly for non-connected skeleton points during specific events within spatial-temporal features. The methodology involves capturing joint skeleton points and motion, offering a comprehensive understanding of a person’s entire body movement during sign language gestures and feeding this information into two streams. In the first stream, joint key features undergo processing through sep-TCN, graph convolution, deep learning layer, and a channel attention module across multiple stages, generating intricate spatial-temporal features in sign language gestures. Simultaneously, the joint motion is processed in the second stream, mirroring the steps of the first branch. The fusion of these two features yields the final feature vector, which is then fed into the classification module. The model excels in capturing discriminative structural displacements and short-range dependencies by leveraging unified joint features projected onto a high-dimensional space. Owing to the effectiveness of these features, the proposed method achieved significant accuracies: 90.31%, 94.10%, 99.75%, and 34.41%, for the WLASL, PSL, MSL, and ASLLVD large-scale datasets, respectively, with 0.69 million parameters. The high-performance accuracy, coupled with stable computational complexity, demonstrates the superiority of the proposed model. This innovative approach is anticipated to redefine the landscape of sign language recognition, setting a new standard in the field.",
+    "keywords": [
+      "sign language recognition",
+      "graph convolution",
+      "channel attention",
+      "spatio-temporal features",
+      "two-stream network",
+      "temporal convolutional network"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1109/access.2024.3372425",
+    "work_url": "https://doi.org/10.1109/access.2024.3372425",
+    "source_url": "https://doi.org/10.1109/access.2024.3372425",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10456765.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "8d6a79fc-1e21-dee8-c320-46703651b19c",
+    "title": "A hybrid explainable model based on advanced machine learning and deep learning models for classifying brain tumors using MRI images",
+    "authors": [
+      "Md. Nahiduzzaman",
+      "Lway Faisal Abdulrazak",
+      "Hafsa Binte Kibria",
+      "Amith Abdullah Khandakar",
+      "Mohamed Arselene Ayari",
+      "Md. Faysal Ahamed",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Mohammad Ali Moni",
+      "Marcin Kowalski"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2025,
+    "abstract": "Brain tumors present a significant global health challenge, and their early detection and accurate classification are crucial for effective treatment strategies. This study presents a novel approach combining a lightweight parallel depthwise separable convolutional neural network (PDSCNN) and a hybrid ridge regression extreme learning machine (RRELM) for accurately classifying four types of brain tumors (glioma, meningioma, no tumor, and pituitary) based on MRI images. The proposed approach enhances the visibility and clarity of tumor features in MRI images by employing contrast-limited adaptive histogram equalization (CLAHE). A lightweight PDSCNN is then employed to extract relevant tumor-specific patterns while minimizing computational complexity. A hybrid RRELM model is proposed, enhancing the traditional ELM for improved classification performance. The proposed framework is compared with various state-of-the-art models in terms of classification accuracy, model parameters, and layer sizes. The proposed framework achieved remarkable average precision, recall, and accuracy values of 99.35%, 99.30%, and 99.22%, respectively, through five-fold cross-validation. The PDSCNN-RRELM outperformed the extreme learning machine model with pseudoinverse (PELM) and exhibited superior performance. The introduction of ridge regression in the ELM framework led to significant enhancements in classification performance model parameters and layer sizes compared to those of the state-of-the-art models. Additionally, the interpretability of the framework was demonstrated using Shapley Additive Explanations (SHAP), providing insights into the decision-making process and increasing confidence in real-world diagnosis.",
+    "keywords": [
+      "brain tumor classification",
+      "MRI images",
+      "glioma",
+      "meningioma",
+      "pituitary tumors",
+      "depthwise separable convolutional neural network"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1038/s41598-025-85874-7",
+    "work_url": "https://doi.org/10.1038/s41598-025-85874-7",
+    "source_url": "https://doi.org/10.1038/s41598-025-85874-7",
+    "pdf_url": "https://www.nature.com/articles/s41598-025-85874-7.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "f210ca95-7d5c-548e-8398-fb7dfb2971ce",
+    "title": "An Ensemble Approach for the Prediction of Diabetes Mellitus Using a Soft Voting Classifier with an Explainable AI",
+    "authors": [
+      "Hafsa Binte Kibria",
+      "Md. Nahiduzzaman",
+      "Md. Omaer Faruq Goni",
+      "Mominul Ahsan",
+      "Julfikar Haider"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Diabetes is a chronic disease that continues to be a primary and worldwide health concern since the health of the entire population has been affected by it. Over the years, many academics have attempted to develop a reliable diabetes prediction model using machine learning (ML) algorithms. However, these research investigations have had a minimal impact on clinical practice as the current studies focus mainly on improving the performance of complicated ML models while ignoring their explainability to clinical situations. Therefore, the physicians find it difficult to understand these models and rarely trust them for clinical use. In this study, a carefully constructed, efficient, and interpretable diabetes detection method using an explainable AI has been proposed. The Pima Indian diabetes dataset was used, containing a total of 768 instances where 268 are diabetic, and 500 cases are non-diabetic with several diabetic attributes. Here, six machine learning algorithms (artificial neural network (ANN), random forest (RF), support vector machine (SVM), logistic regression (LR), AdaBoost, XGBoost) have been used along with an ensemble classifier to diagnose the diabetes disease. For each machine learning model, global and local explanations have been produced using the Shapley additive explanations (SHAP), which are represented in different types of graphs to help physicians in understanding the model predictions. The balanced accuracy of the developed weighted ensemble model was 90% with a F1 score of 89% using a five-fold cross-validation (CV). The median values were used for the imputation of the missing values and the synthetic minority oversampling technique (SMOTETomek) was used to balance the classes of the dataset. The proposed approach can improve the clinical understanding of a diabetes diagnosis and help in taking necessary action at the very early stages of the disease.",
+    "keywords": [
+      "diabetes prediction",
+      "ensemble classifiers",
+      "soft voting classifier",
+      "explainable AI",
+      "SHAP",
+      "Pima Indians diabetes dataset"
+    ],
+    "category": "Data Science",
+    "category_slug": "data-science",
+    "doi": "10.3390/s22197268",
+    "work_url": "https://doi.org/10.3390/s22197268",
+    "source_url": "https://doi.org/10.3390/s22197268",
+    "pdf_url": "https://www.mdpi.com/1424-8220/22/19/7268/pdf?version=1664433493",
+    "dataset_url": null
+  },
+  {
+    "id": "798ab996-85fe-5a06-1727-06ee373597fc",
+    "title": "Applying supervised contrastive learning for the detection of diabetic retinopathy and its severity levels from fundus images",
+    "authors": [
+      "Md. Robiul Islam",
+      "Lway Faisal Abdulrazak",
+      "Md. Nahiduzzaman",
+      "Md. Omaer Faruq Goni",
+      "Md. Shamim Anower",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Marcin Kowalski"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Diabetic Retinopathy (DR) is a major complication in human eyes among the diabetic patients. Early detection of the DR can save many patients from permanent blindness. Various artificial intelligent based systems have been proposed and they outperform human analysis in accurate detection of the DR. In most of the traditional deep learning models, the cross-entropy is used as a common loss function in a single stage end-to-end training method. However, it has been recently identified that this loss function has some limitations such as poor margin leading to false results, sensitive to noisy data and hyperparameter variations. To overcome these issues, supervised contrastive learning (SCL) has been introduced. In this study, SCL method, a two-stage training method with supervised contrastive loss function was proposed for the first time to the best of authors' knowledge to identify the DR and its severity stages from fundus images (FIs) using \"APTOS 2019 Blindness Detection\" dataset. \"Messidor-2\" dataset was also used to conduct experiments for further validating the model's performance. Contrast Limited Adaptive Histogram Equalization (CLAHE) was applied for enhancing the image quality and the pre-trained Xception CNN model was deployed as the encoder with transfer learning. To interpret the SCL of the model, t-SNE method was used to visualize the embedding space (unit hyper sphere) composed of 128 D space into a 2 D space. The proposed model achieved a test accuracy of 98.36%, and AUC score of 98.50% to identify the DR (Binary classification) and a test accuracy of 84.364%, and AUC score of 93.819% for five stages grading with the APTOS 2019 dataset. Other evaluation metrics (precision, recall, F1-score) were also determined with APTOS 2019 as well as with Messidor-2 for analyzing the performance of the proposed model. It was also concluded that the proposed method achieved better performance in detecting the DR compared to the conventional CNN without SCL and other state-of-the-art methods.",
+    "keywords": [
+      "diabetic retinopathy",
+      "diabetic retinopathy grading",
+      "fundus images",
+      "supervised contrastive learning",
+      "contrastive loss",
+      "two-stage training"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1016/j.compbiomed.2022.105602",
+    "work_url": "https://doi.org/10.1016/j.compbiomed.2022.105602",
+    "source_url": "https://doi.org/10.1016/j.compbiomed.2022.105602",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "c615c76f-204e-619d-b5a0-3157a4baeaad",
+    "title": "Diabetic retinopathy identification using parallel convolutional neural network based feature extractor and ELM classifier",
+    "authors": [
+      "Md. Nahiduzzaman",
+      "Md. Robiul Islam",
+      "Md. Omaer Faruq Goni",
+      "Md. Shamim Anower",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Marcin Kowalski"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Diabetic retinopathy (DR) is an incurable retinal condition caused by excessive blood sugar that, if left untreated, can result in even blindness. A novel automated technique for DR detection has been proposed in this paper. To accentuate the lesions, the fundus images (FIs) were preprocessed using Contrast Limited Adaptive Histogram Equalization (CLAHE). A parallel convolutional neural network (PCNN) was employed for feature extraction and then the extreme learning machine (ELM) technique was utilized for the DR classification. In comparison to the similar CNN structure, the PCNN design uses fewer parameters and layers, which minimizes the time required to extract distinctive features. The effectiveness of the technique was evaluated on two datasets (Kaggle DR 2015 competition (Dataset 1; 34,984 FIs) and APTOS 2019 (3,662 FIs)), and the results are promising. For the two datasets mentioned, the proposed technique attained accuracies of 91.78 % and 97.27 % respectively. However, one of the study's subsidiary discoveries was that the proposed framework demonstrated stability for both larger and smaller datasets, as well as for balanced and imbalanced datasets. Furthermore, in terms of classifier performance metrics, model parameters and layers, and prediction time, the suggested approach outscored existing state-of-the-art models, which would add significant benefit for the medical practitioners in accurately identifying the DR.",
+    "keywords": [
+      "diabetic retinopathy",
+      "automated disease detection",
+      "fundus images",
+      "parallel convolutional neural network",
+      "extreme learning machine",
+      "feature extraction"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1016/j.eswa.2023.119557",
+    "work_url": "https://doi.org/10.1016/j.eswa.2023.119557",
+    "source_url": "https://doi.org/10.1016/j.eswa.2023.119557",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "eb4f748c-fc11-9ea3-4b04-67cbfea1769c",
+    "title": "Enhancing agriculture through real-time grape leaf disease classification via an edge device with a lightweight CNN architecture and Grad-CAM",
+    "authors": [
+      "Md. Jawadul Karim",
+      "Md. Omaer Faruq Goni",
+      "Md. Nahiduzzaman",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Marcin Kowalski"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "Crop diseases can significantly affect various aspects of crop cultivation, including crop yield, quality, production costs, and crop loss. The utilization of modern technologies such as image analysis via machine learning techniques enables early and precise detection of crop diseases, hence empowering farmers to effectively manage and avoid the occurrence of crop diseases. The proposed methodology involves the use of modified MobileNetV3Large model deployed on edge device for real-time monitoring of grape leaf disease while reducing computational memory demands and ensuring satisfactory classification performance. To enhance applicability of MobileNetV3Large, custom layers consisting of two dense layers were added, each followed by a dropout layer, helped mitigate overfitting and ensured that the model remains efficient. Comparisons among other models showed that the proposed model outperformed those with an average train and test accuracy of 99.66% and 99.42%, with a precision, recall, and F1 score of approximately 99.42%. The model was deployed on an edge device (Nvidia Jetson Nano) using a custom developed GUI app and predicted from both saved and real-time data with high confidence values. Grad-CAM visualization was used to identify and represent image areas that affect the convolutional neural network (CNN) classification decision-making process with high accuracy. This research contributes to the development of plant disease classification technologies for edge devices, which have the potential to enhance the ability of autonomous farming for farmers, agronomists, and researchers to monitor and mitigate plant diseases efficiently and effectively, with a positive impact on global food security.",
+    "keywords": [
+      "grape leaf disease",
+      "plant disease classification",
+      "MobileNetV3",
+      "edge computing",
+      "real-time monitoring",
+      "Grad-CAM"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.1038/s41598-024-66989-9",
+    "work_url": "https://doi.org/10.1038/s41598-024-66989-9",
+    "source_url": "https://doi.org/10.1038/s41598-024-66989-9",
+    "pdf_url": "https://www.nature.com/articles/s41598-024-66989-9.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "7c00d4d7-cec3-8ad0-c086-98a750bee751",
+    "title": "Fast and Accurate Fault Detection and Classification in Transmission Lines using Extreme Learning Machine",
+    "authors": [
+      "Md. Omaer Faruq Goni",
+      "Md. Nahiduzzaman",
+      "Md. Shamim Anower",
+      "Md. Mahabubur Rahman",
+      "Md. Robiul Islam",
+      "Mominul Ahsan",
+      "Julfikar Haider",
+      "Mohammad Shahjalal"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Computer Engineering",
+    "department_slug": "electrical-and-computer-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "To provide stability and a continuous supply of power, the detection and classification of faults in the transmission lines (TLs) are crucial in this modern age. It is required to remove a faulty section from a healthy section to provide safety and to minimize power loss due to the fault. In the contemporary world, machine learning (ML) is extensively used in every aspect of life. In this study, a spontaneous fault detection (FD) and fault classification (FC) system based on ML has been proposed. MATLAB Simulink was employed to simulate two different TLs and to generate normal and fault data (Per unit voltage and current) of ten different types. TL-1 consisted of a single generator and a single load whereas TL-2 consisted of two generators and three loads. Upon normalizing the data, an extreme learning machine (ELM) algorithm was used as the classifier. Two different ELM models were developed for FD and FC purposes through training. The method achieved fault classification accuracies of 99.18% and 99.09% for the TL-1 and TL-2 respectively. On the other hand, fault detection accuracies of 99.53% and 99.60% were achieved for the TL-1 and TL-2. The proposed ELM model compared to a traditional artificial neural network (ANN) model demonstrated relatively a shorter processing time and reduced computational complexity. In addition, the proposed method outperformed the existing state-of-the-art methods.",
+    "keywords": [
+      "transmission line fault detection",
+      "fault classification",
+      "extreme learning machine",
+      "power system protection",
+      "computational complexity reduction",
+      "artificial neural network comparison"
+    ],
+    "category": "Electrical Power Systems",
+    "category_slug": "electrical-power-systems",
+    "doi": "10.1016/j.prime.2023.100107",
+    "work_url": "https://doi.org/10.1016/j.prime.2023.100107",
+    "source_url": "https://doi.org/10.1016/j.prime.2023.100107",
     "pdf_url": null,
     "dataset_url": null
   },
@@ -756,6 +1235,41 @@ select * from jsonb_to_recordset($ruet_catalog$
     "doi": "10.1109/iccitechn.2007.4579367",
     "work_url": "https://ieeexplore.ieee.org/document/4579367/",
     "source_url": "https://ieeexplore.ieee.org/document/4579367/",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "9d5e83f4-a2b6-9f6e-9fe3-fd01d4102cf4",
+    "title": "A state-of-the-art comparative review of load forecasting methods: Characteristics, perspectives, and applications",
+    "authors": [
+      "Mahmudul Hasan",
+      "Zannatul Mifta",
+      "Sumaiya Janefar",
+      "Paromita Roy",
+      "Pronay Dey",
+      "Nafisa Atia Salsabil",
+      "Nahid-Ur-Rahman Chowdhury",
+      "Omar Farrok"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Electronic Engineering",
+    "department_slug": "electrical-and-electronic-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2025,
+    "abstract": "The rapid growth in electricity demand, driven by its expanding applications across diverse sectors, has emphasized the criticality of maintaining a balanced and reliable power supply. Accurate load forecasting has become a cornerstone of modern power system management, enabling the efficient planning, operation, and design of electrical grids. With the increasing penetration of renewable energy sources and the rise of smart grid technologies, the need for precise forecasting methodologies has intensified to ensure enhanced grid stability, efficiency, and seamless renewable integration. This article systematically reviews contemporary state-of-the-art forecasting techniques, critically analyzing their performance, applications, and outcomes. Emphasis is placed on methodologies for predicting renewable energy availability, electricity pricing, and load demand, with an in-depth evaluation of their modeling frameworks and predictive accuracies. The review highlights significant advancements in artificial intelligence-based approaches, particularly machine learning and neural network models, which consistently outperform traditional forecasting methods in terms of precision and robustness. For enhanced clarity, key insights and comparative analyses are summarized in comprehensive tables, facilitating efficient reference. This review aims to provide researchers with a thorough understanding of advanced forecasting models, their capabilities, and limitations, thereby guiding future research endeavors in the domain of load forecasting.",
+    "keywords": [
+      "load forecasting",
+      "renewable energy forecasting",
+      "artificial intelligence forecasting",
+      "machine learning",
+      "artificial neural networks",
+      "smart grid"
+    ],
+    "category": "Electrical Power Systems",
+    "category_slug": "electrical-power-systems",
+    "doi": "10.1016/j.ecmx.2025.100922",
+    "work_url": "https://doi.org/10.1016/j.ecmx.2025.100922",
+    "source_url": "https://doi.org/10.1016/j.ecmx.2025.100922",
     "pdf_url": null,
     "dataset_url": null
   },
@@ -993,6 +1507,67 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "cafef693-b087-d9e8-9a85-279e50cb0925",
+    "title": "Electrocardiogram based arrhythmia classification using wavelet transform with deep learning model",
+    "authors": [
+      "Shadhon Chandra Mohonta",
+      "Mohammod Abdul Motin",
+      "Dinesh Kumar"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Electronic Engineering",
+    "department_slug": "electrical-and-electronic-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "High-risk patients of cardiovascular disease can be provided with computerized electrocardiogram (ECG) devices to detect Arrhythmia. These require long segments of quality ECG which however can lead to missing the episode. To overcome this, we have proposed a deep-learning approach, where the scalogram obtained by continuous wavelet transform (CWT) is classified by the network based on the signature corresponding to arrhythmia. The CWT of the recordings is obtained and used to train the 2D convolutional neural network (CNN) for automatic arrhythmia detection. The proposed model is trained and tested to identify five types of heartbeats such as normal, left bundle branch block, right bundle branch block, atrial premature, and premature ventricular contraction. The model shows an average sensitivity, specificity, and accuracy to be 98.87%, 99.85%, and 99.65%, respectively. The result shows that the proposed model can detect arrhythmia effectively from short segments of ECG and has the potential for being used for personalised and digital healthcare.",
+    "keywords": [
+      "arrhythmia detection",
+      "electrocardiogram",
+      "continuous wavelet transform",
+      "scalogram",
+      "2D convolutional neural network",
+      "left bundle branch block"
+    ],
+    "category": "Data Science",
+    "category_slug": "data-science",
+    "doi": "10.1016/j.sbsr.2022.100502",
+    "work_url": "https://doi.org/10.1016/j.sbsr.2022.100502",
+    "source_url": "https://doi.org/10.1016/j.sbsr.2022.100502",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2214180422000319/pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "2dc15dbb-e8fe-fe99-6bcb-50bc91a3d1b0",
+    "title": "Highly Sensitive TiO2/Au/Graphene Layer-Based Surface Plasmon Resonance Biosensor for Cancer Detection",
+    "authors": [
+      "Shahriar Mostufa",
+      "Tarik Bin Abdul Akib",
+      "Md. Masud Rana",
+      "Md. Rabiul Islam"
+    ],
+    "supervisor": null,
+    "department": "Electrical & Electronic Engineering",
+    "department_slug": "electrical-and-electronic-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "In this article, a hybrid TiO2/Au/graphene layer-based surface plasmon resonance (SPR) sensor with improved sensitivity and capability for cancer detection is presented. The finite element method (FEM) was used for numerical analysis. The proposed SPR biosensor was structured based on the angular analysis of the attenuated total reflection (ATR) method for the detection of various types of cancer using the refractive index component. The resonance angle shifted owing to the increment of normal and cancerous cells' refractive index, which varied between 1.36 and 1.401 for six different types of normal and cancerous cells. According to numerical results, the obtained sensitivities for skin (basal), cervical (HeLa), adrenal gland (PC12), blood (Jurkat), and breast (MCF-7 and MDA-MB-231) cancer cells were 210 deg/RIU, 245.83 deg/RIU, 264.285 deg/RIU, 285.71 deg/RIU, 292.86 deg/RIU, and 278.57 deg/RIU, respectively. Furthermore, the detection accuracy (DA), figure of merits (FOM), and signal-to-noise ratio (SNR) were also obtained, with values of 0.263 deg-1, 48.02 RIU-1, and 3.84, respectively. Additionally, the distribution of the electric field and the propagation of the magnetic field for resonant and non-resonant conditions of the proposed structure were illustrated. It was found that an enhanced field was exhibited on the surface of the plasmonic material for resonant conditions. We also measured the penetration depth of 180 nm using decayed electric field intensity. Furthermore, the impact of using a TiO2/Au/graphene layer was demonstrated. We further conducted analyses of the effects of the thickness of the gold layer and the effects of additional graphene layers on overall sensitivities for six different types of cancer. The proposed TiO2/Au/graphene layered structure exhibited the highest overall sensitivity in terms of detecting cancerous cells from healthy cells. Moreover, the proposed sensor was numerically analyzed for a wide range of biological solutions (refractive index 1.33-1.41), and the sensor linearity was calculated with a linear regression coefficient (R2) of 0.9858. Finally, numerical results obtained in this manuscript exhibited high sensitivity in comparison with previously reported studies.",
+    "keywords": [
+      "surface plasmon resonance biosensor",
+      "cancer cell detection",
+      "ATR",
+      "refractive index sensitivity",
+      "gold film thickness",
+      "graphene layers"
+    ],
+    "category": "Photonics",
+    "category_slug": "photonics",
+    "doi": "10.3390/bios12080603",
+    "work_url": "https://doi.org/10.3390/bios12080603",
+    "source_url": "https://doi.org/10.3390/bios12080603",
+    "pdf_url": "https://www.mdpi.com/2079-6374/12/8/603/pdf?version=1659930287",
+    "dataset_url": null
+  },
+  {
     "id": "2bb0dc61-2b25-9609-d8b7-cd7a38959c44",
     "title": "Investigation of AgInSe2-Based Thin Film Heterojunction Solar Cells for Enhanced Energy Conversion",
     "authors": [
@@ -1201,6 +1776,101 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "237e24bb-1c27-de9b-b3ed-2d8bf5efeb1e",
+    "title": "A Five-Level Switched-Capacitor Based Transformerless Inverter With Boosting Capability for Grid-Tied PV Applications",
+    "authors": [
+      "Sudipto Mondal",
+      "Shuvra Prokash Biswas",
+      "Md. Rabiul Islam",
+      "S. M. Muyeen"
+    ],
+    "supervisor": null,
+    "department": "Electronics & Telecommunication Engineering",
+    "department_slug": "electronics-and-telecommunication-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Transformerless grid-connected inverters have attained a lot of research interest in renewable energy interface applications, due to certain promising properties like greater efficiency, light weight, affordable price, and tolerable power density. Among various types of transformerless grid-tied photovoltaic (PV) inverters, multilevel inverters (MLIs) are mostly popular due to their ability to transmit reactive power, small filter size for reducing total harmonic distortion (THD) and their common-ground (CG) configuration to mitigate the detrimental leakage current due to the parasitic capacitances of the PV array. Again, among different types of MLIs for PV systems, switched-capacitor (SC) based multilevel inverter topologies are the burning topic in current decades due to their single source requirements for producing multilevel output voltage. However, for mostly used single-phase five-level inverters, most of the existing SC based topology requires at least two SCs for power conversion. In this paper, a five-level transformerless inverter based on a single SC is proposed, requiring only seven switches, no diode, a single capacitor, and one dc voltage source. The proposed transformerless MLI also has auto-boosting capability. Notably, the number of power switches operating at high frequency is limited to three, which lowers down the switching losses of the inverter. Rather than a new single SC based five-level transformerless inverter topology, a control scheme is also presented to inject a precisely regulated current into the grid that can govern both the active and reactive power support modes. In-depth comparisons between the proposed and cutting-edge MLIs are also provided. All these claims are validated through MATLAB/Simulink and PLECS computer simulation environments. A laboratory-scaled prototype is also built and tested to support the simulated claims further and validate the effectiveness and feasibility of the proposed five-level transformerless inverter topology.",
+    "keywords": [
+      "transformerless inverter",
+      "switched-capacitor multilevel inverter",
+      "five-level inverter",
+      "grid-tied photovoltaic inverter",
+      "reactive power support",
+      "grid current control"
+    ],
+    "category": "Renewable Energy",
+    "category_slug": "renewable-energy",
+    "doi": "10.1109/access.2023.3241927",
+    "work_url": "https://doi.org/10.1109/access.2023.3241927",
+    "source_url": "https://doi.org/10.1109/access.2023.3241927",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10035945.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "36565ba4-65ba-b17d-2c73-4b6ca5d5f385",
+    "title": "An End-to-End Lightweight Multi-Scale CNN for the Classification of Lung and Colon Cancer with XAI Integration",
+    "authors": [
+      "Mohammad Asif Hasan",
+      "Fariha Musharrat Haque",
+      "Saifur Rahman Sabuj",
+      "Hasan Sarker",
+      "Md. Omaer Faruq Goni",
+      "Fahmida Saadia Rahman",
+      "Md Mamunur Rashid"
+    ],
+    "supervisor": null,
+    "department": "Electronics & Telecommunication Engineering",
+    "department_slug": "electronics-and-telecommunication-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "To effectively treat lung and colon cancer and save lives, early and accurate identification is essential. Conventional diagnosis takes a long time and requires the manual expertise of radiologists. The rising number of new cancer cases makes it challenging to process massive volumes of data quickly. Different machine learning approaches to the classification and detection of lung and colon cancer have been proposed by multiple research studies. However, when it comes to self-learning classification and detection tasks, deep learning (DL) excels. This paper suggests a novel DL convolutional neural network (CNN) model for detecting lung and colon cancer. The proposed model is lightweight and multi-scale since it uses only 1.1 million parameters, making it appropriate for real-time applications as it provides an end-to-end solution. By incorporating features extracted at multiple scales, the model can effectively capture both local and global patterns within the input data. The explainability tools such as gradient-weighted class activation mapping and Shapley additive explanation can identify potential problems by highlighting the specific input data areas that have an impact on the model’s choice. The experimental findings demonstrate that for lung and colon cancer detection, the proposed model was outperformed by the competition and accuracy rates of 99.20% have been achieved for multi-class (containing five classes) predictions.",
+    "keywords": [
+      "lung cancer detection",
+      "colon cancer detection",
+      "multi-scale convolutional neural network",
+      "lightweight convolutional neural network",
+      "explainable AI",
+      "Grad-CAM"
+    ],
+    "category": "Computer Vision",
+    "category_slug": "computer-vision",
+    "doi": "10.3390/technologies12040056",
+    "work_url": "https://doi.org/10.3390/technologies12040056",
+    "source_url": "https://doi.org/10.3390/technologies12040056",
+    "pdf_url": "https://www.mdpi.com/2227-7080/12/4/56/pdf?version=1713681425",
+    "dataset_url": null
+  },
+  {
+    "id": "02229810-f65e-9291-8b7c-0c49c00addf5",
+    "title": "An investigation of machine learning algorithms and data augmentation techniques for diabetes diagnosis using class imbalanced BRFSS dataset",
+    "authors": [
+      "Mohammad Mihrab Chowdhury",
+      "Ragib Shahariar Ayon",
+      "Md Sakhawat Hossain"
+    ],
+    "supervisor": null,
+    "department": "Electronics & Telecommunication Engineering",
+    "department_slug": "electronics-and-telecommunication-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Diabetes is a prevalent chronic condition that poses significant challenges to early diagnosis and identifying at-risk individuals. Machine learning plays a crucial role in diabetes detection by leveraging its ability to process large volumes of data and identify complex patterns. However, imbalanced data, where the number of diabetic cases is substantially smaller than non-diabetic cases, complicates the identification of individuals with diabetes using machine learning algorithms. This study focuses on predicting whether a person is at risk of diabetes, considering the individual’s health and socio-economic conditions while mitigating the challenges posed by imbalanced data. We employ several data augmentation techniques, such as oversampling (Synthetic Minority Over Sampling for Nominal Data, i.e.SMOTE-N), undersampling (Edited Nearest Neighbor, i.e. ENN), and hybrid sampling techniques (SMOTE-Tomek and SMOTE-ENN) on training data before applying machine learning algorithms to minimize the impact of imbalanced data. Our study sheds light on the significance of carefully utilizing data augmentation techniques without any data leakage to enhance the effectiveness of machine learning algorithms. Moreover, it offers a complete machine learning structure for healthcare practitioners, from data obtaining to machine learning prediction, enabling them to make informed decisions.",
+    "keywords": [
+      "diabetes diagnosis",
+      "class imbalance",
+      "data augmentation",
+      "oversampling",
+      "undersampling",
+      "SMOTE-Tomek"
+    ],
+    "category": "Wireless Communications",
+    "category_slug": "wireless-communications",
+    "doi": "10.1016/j.health.2023.100297",
+    "work_url": "https://doi.org/10.1016/j.health.2023.100297",
+    "source_url": "https://doi.org/10.1016/j.health.2023.100297",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
     "id": "b2f3c6da-3c3d-bcdf-d352-4cb1eb47e008",
     "title": "Multi RIS-Integrated MIMO Wireless Communication: End to End (E2E) Learning Performance across Diverse Network Scenarios",
     "authors": [
@@ -1340,6 +2010,39 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "de316fa8-58d6-26e0-b542-02399b008fe0",
+    "title": "Effect of Ag-doping on morphology, structure, band gap and photocatalytic activity of bio-mediated TiO2 nanoparticles",
+    "authors": [
+      "Tasnuva Zahan Liza",
+      "Md Mahamud Hasan Tusher",
+      "Foysal Anwar",
+      "Maria Ferdous Monika",
+      "Kazi Faiza Amin",
+      "FNU Asrafuzzaman"
+    ],
+    "supervisor": null,
+    "department": "Materials Science & Engineering",
+    "department_slug": "materials-science-and-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "The production of nanoparticles using biogenic synthesis techniques is becoming more prominent due to its diverse applications. In this research, the extract from mango leaf was utilized to fabricate a green method for producing Ag-doped and undoped TiO2 nanoparticles that is non-toxic, economical, and environmentally favorable. Titanium isopropoxide (TTIP) was used as a precursor for Ag-doped and undoped TiO2 nanoparticle production, where the concentrations of the dopant material silver were 2.5 and 3%. Acquired undoped and Ag-doped TiO2 nanoparticles were characterized using several analytical techniques. The morphological, structural, and photocatalytic activity were evaluated using XRD, SEM, EDX, and UV–Vis spectroscopy. In the XRD analysis, undoped and Ag-doped TiO2 nanoparticles indicated the formation of an anatase phase, but there was no rutile phase. The photocatalytic activity and nanoparticles’ band gap were assessed using UV–Vis spectroscopy. The UV–Vis Spectroscopy also revealed a reduced band gap energy (Eg) of Ag-doped TiO2 nanoparticles than the undoped TiO2 Nanoparticles (NPs). The development of photocatalytic activity and features of the “Red-shift” characteristic was established by the progressive photo-degradation of Methylene Blue (MB). The SEM analysis revealed that Ag-doped TiO2 nanoparticles showed more agglomeration than the undoped sample. The average particle size of undoped TiO2 nanoparticles was 38.33 nm, and the size gradually increased for 2.5% and 3% Ag-doping. Utilizing EDX analysis, the doping of Ag+ in the TiO2 lattice structure was confirmed. We can predict from the findings that utilizing biosynthesized TiO2 nanoparticles can be an excellent option for water purification, dye-sensitized solar cells, photo-degradation process, etc., in the long run.",
+    "keywords": [
+      "silver-doped TiO2",
+      "titanium dioxide nanoparticles",
+      "mango leaf extract",
+      "green synthesis",
+      "photocatalytic activity",
+      "band gap narrowing"
+    ],
+    "category": "Materials Engineering",
+    "category_slug": "materials-engineering",
+    "doi": "10.1016/j.rinma.2024.100559",
+    "work_url": "https://doi.org/10.1016/j.rinma.2024.100559",
+    "source_url": "https://doi.org/10.1016/j.rinma.2024.100559",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
     "id": "64c5665c-8b6d-3006-11d1-14f9f8591364",
     "title": "The Study of the Green Synthesis of Y-Doped TiO₂ Nanoparticles for enhancing the performance of Solar Cells",
     "authors": [
@@ -1391,6 +2094,38 @@ select * from jsonb_to_recordset($ruet_catalog$
     "doi": null,
     "work_url": null,
     "source_url": "https://www.me.ruet.ac.bd/mehoque",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "72c132b2-eb00-9505-caf6-2a91382beb26",
+    "title": "Energy management and sizing of a stand-alone hybrid renewable energy system for community electricity, fresh water, and cooking gas demands of a remote island",
+    "authors": [
+      "Mim Mashrur Ahmed",
+      "Barun Kumar Das",
+      "Pronob Das",
+      "Md. Sanowar Hossain",
+      "Md Golam Kibria"
+    ],
+    "supervisor": null,
+    "department": "Mechanical Engineering",
+    "department_slug": "mechanical-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Research into the off-grid hybrid energy system to provide reliable electricity to a remote community has extensively been done. However, simultaneous meeting electric, freshwater, and gas demands from the off-grid hybrid energy sources are very scarce in literature. Power- to-X (PtX) is gaining attention in recent days in the energy transition scenarios to generate green hydrogen, the primary product of the process as an energy carrier, which is deemed to replace conventional fuels to reach absolute carbon neutrality. In this study, renewable–based hybrid energy is developed to simultaneously meet the electricity, freshwater, and gas (cooking gas via methanation process) demands for a remote Island in Bangladesh. In this process, an energy management strategy has been developed to use the excess energy to generate both freshwater and the hydrogen, where hydrogen is then converted to natural gas via methanation process. The PV, wind turbine, diesel generator, battery, and fuel cell have been optimized using non-dominating sorting algorithm-II (NSGA-II) to offer reliable, cost-effective solutions of electricity, freshwater, and cooking gas for the end users. Results reported that the PV/WT/DG/Batt configuration has been found the most economic configuration with the lowest COE (0.1724 $/kWh) which is 9 % lower than PV/WT/Batt configuration which has the second lowest COE. The cost of water (COW) and cost of gas (COG) of the PV/WT/DG/Batt system are also the lowest among all the four configurations and have been found 1.185 $/m3 and 3.978 $/m3, respectively.",
+    "keywords": [
+      "hybrid renewable energy systems",
+      "off-grid power supply",
+      "stand-alone energy systems",
+      "power-to-X",
+      "green hydrogen",
+      "methanation"
+    ],
+    "category": "Renewable Energy",
+    "category_slug": "renewable-energy",
+    "doi": "10.1016/j.enconman.2023.117865",
+    "work_url": "https://doi.org/10.1016/j.enconman.2023.117865",
+    "source_url": "https://doi.org/10.1016/j.enconman.2023.117865",
     "pdf_url": null,
     "dataset_url": null
   },
@@ -1452,6 +2187,38 @@ select * from jsonb_to_recordset($ruet_catalog$
     "dataset_url": null
   },
   {
+    "id": "7fc22c33-2bdc-6a6f-7041-03cacbb1c1e0",
+    "title": "Investigation of a modified double slope solar still integrated with nanoparticle-mixed phase change materials: Energy, exergy, exergo-economic, environmental, and sustainability analyses",
+    "authors": [
+      "Sumaiya Sadika Tuly",
+      "Md Saiful Islam",
+      "Rakibul Hassan",
+      "Barun Kumar Das",
+      "M.R.I. Sarker"
+    ],
+    "supervisor": null,
+    "department": "Mechanical Engineering",
+    "department_slug": "mechanical-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Despite being simpler, cheaper, and less energy-intensive than other desalination processes, solar stills have apparent shortcomings in terms of productivity. Such a limitation has been prompting the researchers to strive in upgrading this renewable-driven technology through innovative add-ons. With a similar goal, the present study looks into the combined effect of unique modifications of internal sidewall reflector (ISR), hollow circular fin (HCF), phase change material (PCM), and nanoparticle mixed PCM (nano-PCM) on the thermodynamic performance of double slope solar stills. One passive (conventional) and one active (modified) double slope stills are constructed to experimentally evaluate and compare selected energy, exergy, exergo-economic, environmental, and sustainability metrics. The results indicate that the cumulative action of ISR, HCF, and PCM (Case II) leads up to 51.8% augmented productivity compared to the conventional case (Case I) where there is an additional increase of 21.5% when PCM is mixed with nanoparticles (Case III). While both the modified cases experience sizeable improvements in energy and exergy efficiencies compared to the conventional one, nano-PCM, in particular, boosts these quantities by 20.1% and 25%, respectively. Furthermore, nano-PCM induces around 2% additional cost-saving per unit of water production while mitigating a maximum CO 2 emission of 3.65 ton. In addition to these assessments, the exergetic sustainability of the stills is discussed using vital indicators such as waste exergy ratio, improvement potential, sustainability index, etc. For the three experimental cases, the values of improvement potential, environmental effect factor, and sustainability index are attained within the ranges of 1374–1469 kWh/yr, 0.529–1.137, and 1.006–1.016, respectively.",
+    "keywords": [
+      "double slope solar still",
+      "solar desalination",
+      "exergy analysis",
+      "exergoeconomic analysis",
+      "water productivity",
+      "CO2 emission reduction"
+    ],
+    "category": "Renewable Energy",
+    "category_slug": "renewable-energy",
+    "doi": "10.1016/j.csite.2022.102256",
+    "work_url": "https://doi.org/10.1016/j.csite.2022.102256",
+    "source_url": "https://doi.org/10.1016/j.csite.2022.102256",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2214157X22005020/pdf",
+    "dataset_url": null
+  },
+  {
     "id": "e79ae549-9e85-41f1-fef5-39cf2459c58a",
     "title": "Investigation on the effect of slurry flow rate and channel geometry on electrolyte conductivity in a carbon-based slurry flow battery",
     "authors": [
@@ -1473,6 +2240,263 @@ select * from jsonb_to_recordset($ruet_catalog$
     "doi": null,
     "work_url": null,
     "source_url": "https://www.me.ruet.ac.bd/mehoque",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "2a2d1b2b-d221-5b04-0336-991ace20e414",
+    "title": "Numerical simulation and performance optimization of a lead-free inorganic perovskite solar cell using SCAPS-1D",
+    "authors": [
+      "Sujan Banik",
+      "Arnob Das",
+      "Barun Kumar Das",
+      "Nurul Islam"
+    ],
+    "supervisor": null,
+    "department": "Mechanical Engineering",
+    "department_slug": "mechanical-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "The perovskite solar cells, founded on lead halides, have garnered significant attention from the photovoltaic industry owing to their superior efficiency, ease of production, lightweight characteristics, and affordability. However, due to the hazardous nature of lead-based compounds, these solar cells are currently unsuitable for commercial production. In this context, a lead-free perovskite, cesium-bismuth iodide (Cs3Bi2I9) is considered as a potential alternative to the lead halide-based cell due to their non-toxicity and stability, but this perovskite cannot be matched with random hole transport layer (HTL) and electron transport layer (ETL) materials compared to lead halide-based perovskite because of their crystal structure and band gap. Therefore, in this study, performance comparison of different ideal HTL and ETL materials for Cs3Bi2I9 perovskite layer were studied using SCAPS-1D device simulation on the basis of open circuit voltage, short circuit current, power conversion efficiency (PCE) and fill factor (FF) as well as several novel PSC configuration models were designed that can direct for further experimental research for PSC device commercialization. Results from this investigation reveals that the maximum efficiency of 20.96 % is obtained for the configuration ITO/WS2/Cs3Bi2I9/NiO/Au with optimized parameters such as thickness 400 nm, band gap 2.1eV, absorber layer defect density 1012 cm-3, donor density of ETL 1018 cm-3 and the acceptor density of HTL 1020 cm-3.",
+    "keywords": [
+      "lead-free perovskite solar cells",
+      "Cs3Bi2I9",
+      "hole transport layer",
+      "electron transport layer",
+      "SCAPS-1D simulation",
+      "power conversion efficiency"
+    ],
+    "category": "Renewable Energy",
+    "category_slug": "renewable-energy",
+    "doi": "10.1016/j.heliyon.2024.e23985",
+    "work_url": "https://doi.org/10.1016/j.heliyon.2024.e23985",
+    "source_url": "https://doi.org/10.1016/j.heliyon.2024.e23985",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "09be967e-bde4-a1df-d54b-ff832c1ae1ba",
+    "title": "State-of-the-art recent developments of large magnetorheological (MR) dampers: a review",
+    "authors": [
+      "Mohammad Abdul Aziz",
+      "Sakib Muhammad Mohtasim",
+      "Rubel Ahammed"
+    ],
+    "supervisor": null,
+    "department": "Mechanical Engineering",
+    "department_slug": "mechanical-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Large MR (MR) dampers are popular due to their higher damping force capabilities which makes them suitable in the field of civil engineering, structural engineering, suspension bridge structure, mining engineering, and agricultural engineering applications. This paper presents a comprehensive review of large MR dampers. The classifications and applications of large MR dampers, the principle of operation, different fluid models, their structural design and control systems are classified and reviewed in this paper. The large MR dampers have higher damping force controllability than conventional MR dampers. The review indicates that the large MR dampers have enough vibration mitigation ability and higher damping performances.",
+    "keywords": [
+      "magnetorheological damper",
+      "vibration suppression",
+      "structural vibration control"
+    ],
+    "category": "Mechanical Systems",
+    "category_slug": "mechanical-systems",
+    "doi": "10.1007/s13367-022-00021-2",
+    "work_url": "https://doi.org/10.1007/s13367-022-00021-2",
+    "source_url": "https://doi.org/10.1007/s13367-022-00021-2",
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s13367-022-00021-2.pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "cb91633d-1915-27f6-c234-43f6971153c0",
+    "title": "A review on microgrid optimization with meta-heuristic techniques: Scopes, trends and recommendation",
+    "authors": [
+      "Afifa Akter",
+      "Ehsanul Islam Zafir",
+      "Nazia Hasan Dana",
+      "Rahul Joysoyal",
+      "Subrata Kumar Sarker",
+      "Li Li",
+      "S. M. Muyeen",
+      "Sajal K. Das",
+      "Innocent Kamwa"
+    ],
+    "supervisor": null,
+    "department": "Mechatronics Engineering",
+    "department_slug": "mechatronics-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "Microgrids (MGs) use renewable sources to meet the growing demand for energy with increasing consumer needs and technological advancement. They operate independently as small-scale energy networks using distributed energy resources. However, the intermittent nature of renewable energy sources and poor power quality are essential operational problems that must be mitigated to improve the MG’s performance. To address these challenges, researchers have introduced heuristic optimization mechanisms for MGs. However, local minima and the inability to find a global minimum in heuristic methods create errors in non-linear and nonconvex optimization, posing challenges in dealing with several operational aspects of MG such as energy management optimization, cost-effective dispatch, dependability, storage sizing, cyber-attack minimization, and grid integration. These challenges affect MG’s performance by adding complexity to the management of storage capacity, cost minimization, reliability assurance, and balance of renewable sources, which accelerates the need for meta-heuristic optimization algorithms (MHOAs). This paper presents a state-of-the-art review of MHOAs and their role in improving the operational performance of MGs. Firstly, the fundamentals of MG optimization are discussed to explore the scopes, requisites, and opportunities of MHOAs in MG networks. Secondly, several MHOAs in the MG domain are described, and their recent trends in MG’s techno-economic analysis, load forecasting, resiliency improvement, control operation, fault diagnosis, and energy management are summarized. The summary reveals that nearly 25% of the research in these areas utilizes the particle swarm optimization method, while the genetic and grey wolf algorithms are utilized by nearly 10% and 5% of the works studied in this paper, respectively, for optimizing the MG’s performance. This result summarizes that MHOA presents a system-agnostic optimization approach, offering a new avenue for enhancing the effectiveness of future MGs. Finally, we highlight some challenges that emerge during the integration of MHOAs into MGs, potentially motivating researchers to conduct further studies in this area.",
+    "keywords": [
+      "microgrids",
+      "metaheuristic optimization algorithm",
+      "energy management optimization",
+      "distributed energy resources",
+      "renewable energy integration",
+      "storage sizing"
+    ],
+    "category": "Electrical Power Systems",
+    "category_slug": "electrical-power-systems",
+    "doi": "10.1016/j.esr.2024.101298",
+    "work_url": "https://doi.org/10.1016/j.esr.2024.101298",
+    "source_url": "https://doi.org/10.1016/j.esr.2024.101298",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "6c437bc9-f608-3d9d-3d62-20020c9f8e89",
+    "title": "Data-driven next-generation smart grid towards sustainable energy evolution: techniques and technology review",
+    "authors": [
+      "Faiaz Ahsan",
+      "Nazia Hasan Dana",
+      "Subrata Kumar Sarker",
+      "Li Li",
+      "S. M. Muyeen",
+      "Md. Firoj Ali",
+      "Zinat Tasneem",
+      "Md. Mehedi Hasan",
+      "Sarafat Hussain Abhi",
+      "Md. Robiul Islam",
+      "Md. Hafiz Ahamed",
+      "Md. Manirul Islam",
+      "Sajal K. Das",
+      "Faisal Rahman Badal",
+      "Prangon Das"
+    ],
+    "supervisor": null,
+    "department": "Mechatronics Engineering",
+    "department_slug": "mechatronics-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "Meteorological changes urge engineering communities to look for sustainable and clean energy technologies to keep the environment safe by reducing CO 2 emissions. The structure of these technologies relies on the deep integration of advanced data-driven techniques which can ensure efficient energy generation, transmission, and distribution. After conducting thorough research for more than a decade, the concept of the smart grid (SG) has emerged, and its practice around the world paves the ways for efficient use of reliable energy technology. However, many developing features evoke keen interest and their improvements can be regarded as the next-generation smart grid (NGSG). Also, to deal with the non-linearity and uncertainty, the emergence of data-driven NGSG technology can become a great initiative to reduce the diverse impact of non-linearity. This paper exhibits the conceptual framework of NGSG by enabling some intelligent technical features to ensure its reliable operation, including intelligent control, agent-based energy conversion, edge computing for energy management, internet of things (IoT) enabled inverter, agent-oriented demand side management, etc. Also, a study on the development of data-driven NGSG is discussed to facilitate the use of emerging data-driven techniques (DDTs) for the sustainable operation of the SG. The prospects of DDTs in the NGSG and their adaptation challenges in real-time are also explored in this paper from various points of view including engineering, technology, et al. Finally, the trends of DDTs towards securing sustainable and clean energy evolution from the NGSG technology in order to keep the environment safe is also studied, while some major future issues are highlighted. This paper can offer extended support for engineers and researchers in the context of data-driven technology and the SG.",
+    "keywords": [
+      "data-driven methods",
+      "sustainable energy",
+      "edge computing",
+      "energy management",
+      "Internet of Things",
+      "inverter"
+    ],
+    "category": "Electrical Power Systems",
+    "category_slug": "electrical-power-systems",
+    "doi": "10.1186/s41601-023-00319-5",
+    "work_url": "https://doi.org/10.1186/s41601-023-00319-5",
+    "source_url": "https://doi.org/10.1186/s41601-023-00319-5",
+    "pdf_url": "https://pcmp.springeropen.com/counter/pdf/10.1186/s41601-023-00319-5",
+    "dataset_url": null
+  },
+  {
+    "id": "fa1c2157-5311-57bd-97d6-8b14c07d6c0b",
+    "title": "Digital twin: Data exploration, architecture, implementation and future",
+    "authors": [
+      "Md. Shezad Dihan",
+      "Anwar Islam Akash",
+      "Zinat Tasneem",
+      "Prangon Das",
+      "Sajal K. Das",
+      "Md. Robiul Islam",
+      "Md. Manirul Islam",
+      "Faisal Rahman Badal",
+      "Md. Firoj Ali",
+      "Md. Hafiz Ahamed",
+      "Sarafat Hussain Abhi",
+      "Subrata Kumar Sarker",
+      "Md. Mehedi Hasan"
+    ],
+    "supervisor": null,
+    "department": "Mechatronics Engineering",
+    "department_slug": "mechatronics-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2024,
+    "abstract": "A Digital Twin (DT) is a digital copy or virtual representation of an object, process, service, or system in the real world. It was first introduced to the world by the National Aeronautics and Space Administration (NASA) through its Apollo Mission in the '60s. It can successfully design a virtual object from its physical counterpart. However, the main function of a digital twin system is to provide a bidirectional data flow between the physical and the virtual entity so that it can continuously upgrade the physical counterpart. It is a state-of-the-art iterative method for creating an autonomous system. Data is the brain or building block of any digital twin system. The articles that are found online cover an individual field or two at a time regarding data analysis technology. There are no overall studies found regarding this manner online. The purpose of this study is to provide an overview of the data level in the digital twin system, and it involves the data at various phases. This paper will provide a comparative study among all the fields in which digital twins have been applied in recent years. Digital twin works with a vast amount of data, which needs to be organized, stored, linked, and put together, which is also a motive of our study. Data is essential for building virtual models, making cyber-physical connections, and running intelligent operations. The current development status and the challenges present in the different phases of digital twin data analysis have been discussed. This paper also outlines how DT is used in different fields, like manufacturing, urban planning, agriculture, medicine, robotics, and the military/aviation industry, and shows a data structure based on every sector using recent review papers. Finally, we attempted to give a horizontal comparison based on the features of the data across various fields, to extract the commonalities and uniqueness of the data in different sectors, and to shed light on the challenges at the current level as well as the limitations and future of DT from a data standpoint.",
+    "keywords": [
+      "digital twin",
+      "data architecture",
+      "data management",
+      "bidirectional data flow",
+      "cyber-physical systems",
+      "data structures"
+    ],
+    "category": "Mechanical Systems",
+    "category_slug": "mechanical-systems",
+    "doi": "10.1016/j.heliyon.2024.e26503",
+    "work_url": "https://doi.org/10.1016/j.heliyon.2024.e26503",
+    "source_url": "https://doi.org/10.1016/j.heliyon.2024.e26503",
+    "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "979843d2-d2ac-e183-bad4-9dba7191ceb1",
+    "title": "Towards electric digital twin grid: Technology and framework review",
+    "authors": [
+      "Md. Mhamud Hussen Sifat",
+      "Safwat Mukarrama Choudhury",
+      "Sajal K. Das",
+      "Md. Hafiz Ahamed",
+      "S. M. Muyeen",
+      "Md. Mehedi Hasan",
+      "Md. Firoj Ali",
+      "Zinat Tasneem",
+      "Md. Manirul Islam",
+      "Md. Robiul Islam",
+      "Faisal Rahman Badal",
+      "Sarafat Hussain Abhi",
+      "Subrata Kumar Sarker",
+      "Prangon Das"
+    ],
+    "supervisor": null,
+    "department": "Mechatronics Engineering",
+    "department_slug": "mechatronics-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "The major hindrances in the energy system are ecological consciousness, lack of clean and sustainable energy management, insufficient energy distribution–transmission–optimization, expensive power transfer costs, and increased customer knowledge of energy charges. Thus why, universal access to the grid with high cybersecurity, and reliability is needed to solve all these challenges. The digital twin concept turns a new dimension of technology into the world. Electric Digital Twin grid can perform online analysis of the grid in real-time and integrates all the past and present data and express the current grid status to the producers and consumers and also predicts the future grid status. Thus, the power grid transmission loss and location of the overheated line and power connection missing can be detected in addition decision-making and self-healing can possible. The future prediction saves the power grid from small to long accidents such as power outages and even blackout problems. The whole consumers and nation feel relief from these types of accidents and saves from large economic and business loss. The blockchain-enabled digital twin grid provides high security for the grid from cyberattacks. The paper conveys the framework of the electric digital twin grid and the concept of the DT grid processing and the way of serving the producer, prosumers, consumers even the whole nation in infrastructure, education, research, economic, business, and political development.",
+    "keywords": [
+      "power grid",
+      "blockchain",
+      "power grid cybersecurity",
+      "power outage prediction",
+      "self-healing grids",
+      "prosumers"
+    ],
+    "category": "Mechanical Systems",
+    "category_slug": "mechanical-systems",
+    "doi": "10.1016/j.egyai.2022.100213",
+    "work_url": "https://doi.org/10.1016/j.egyai.2022.100213",
+    "source_url": "https://doi.org/10.1016/j.egyai.2022.100213",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666546822000593/pdf",
+    "dataset_url": null
+  },
+  {
+    "id": "91edcef4-608f-85be-16bd-23dda26a62aa",
+    "title": "Towards next generation digital twin in robotics: Trends, scopes, challenges, and future",
+    "authors": [
+      "Arif Hossain Mazumder",
+      "M.F. Sahed",
+      "Zinat Tasneem",
+      "Prangon Das",
+      "Faisal Rahman Badal",
+      "Md. Firoj Ali",
+      "Md. Hafiz Ahamed",
+      "Sarafat Hussain Abhi",
+      "Subrata Kumar Sarker",
+      "Sumit Kumar Das",
+      "Md Mehedi Hasan",
+      "Md Munjurul Islam",
+      "Md. Robiul Islam"
+    ],
+    "supervisor": null,
+    "department": "Mechatronics Engineering",
+    "department_slug": "mechatronics-engineering",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2023,
+    "abstract": "With the advent of Industry 4.0, several cutting-edge technologies such as cyber-physical systems, digital twins, IoT, robots, big data, cloud computation have emerged. However, how these technologies are interconnected or fused for collaborative and increased functionality is what elevates 4.0 to a grand scale. Among these fusions, the digital twin (DT) in robotics is relatively new but has unrivaled possibilities. In order to move forward with DT-integrated robotics research, a complete evaluation of the literature and the creation of a framework are now required. Given the importance of this research, the paper seeks to explore the trends of DT incorporated robotics in both high and low research saturated robotic domains in order to discover the gap, rising and dying trends, potential scopes, challenges, and viable solutions. Finally, considering the findings, the study proposes a framework based on a hypothesis for the future paradigm of DT incorporated robotics.",
+    "keywords": [
+      "digital twin",
+      "robotics",
+      "Industry 4.0",
+      "cyber-physical systems",
+      "Internet of Things",
+      "big data"
+    ],
+    "category": "Mechanical Systems",
+    "category_slug": "mechanical-systems",
+    "doi": "10.1016/j.heliyon.2023.e13359",
+    "work_url": "https://doi.org/10.1016/j.heliyon.2023.e13359",
+    "source_url": "https://doi.org/10.1016/j.heliyon.2023.e13359",
     "pdf_url": null,
     "dataset_url": null
   },
@@ -1707,6 +2731,36 @@ select * from jsonb_to_recordset($ruet_catalog$
     "work_url": null,
     "source_url": "https://www.bip.org.bd/admin/uploads/bip-publication/publication-41/paper/J0HXUV1365ILTPW7QRZOKSE28.pdf#page=16",
     "pdf_url": null,
+    "dataset_url": null
+  },
+  {
+    "id": "97940982-dedb-d2a1-5f25-09b83a2cf28b",
+    "title": "Insights into the socio-economic impacts of traffic congestion in the port and industrial areas of Chittagong city, Bangladesh",
+    "authors": [
+      "Md. Abdul Fattah",
+      "Syed Riad Morshed",
+      "Abdulla ‐ Al Kafy"
+    ],
+    "supervisor": null,
+    "department": "Urban & Regional Planning",
+    "department_slug": "urban-and-regional-planning",
+    "university": "Rajshahi University of Engineering & Technology",
+    "publication_year": 2022,
+    "abstract": "Traffic congestion is one of the major barriers to the economic development of developing economies, resulting in severe social and economic impacts. The severity of traffic congestion in port and industrial areas is more thought-provoking than destructive barriers. The purpose of this research is to better understand the social, economic, and environmental effects of road traffic congestion in a developing city's port and industrial areas. This study adopted an on-site survey strategy to collect data from regular road-users by administering questionnaires, performing volume count surveys, and measuring travel time, delay time, and vehicle speed throughout the day. Along with documenting numerous social impacts, this assessment also assessed the impacts on stress through a four-point Likert-type scale. The congestion level in the four divided road sections was identified using the Level of Service index and based on respondents’ opinions. The delayed costs, fuel loss costs, pollution costs, and loss of vehicle operators due to traffic congestion have been estimated. The study found that excessive vehicles, narrow roads, ineffective public transport modes, and bus operators’ attitudes are causing congestion, resulting in high to extreme stress levels for road users, with a total economic loss of $2.01 million per day. The overall stress score of 3.23 ± 0.71 indicates the impact of traffic congestion on the respondents was high to an extreme level and had significant social impacts on different sociodemographic groups. This study can guide future work regarding sustainable transportation systems in emerging cities as well as traffic planning and policy adaptation for sustainable transportation systems, focusing on the reduction of adverse socioeconomic impacts.",
+    "keywords": [
+      "traffic congestion",
+      "socio-economic impacts",
+      "port areas",
+      "industrial areas",
+      "Chittagong",
+      "level of service"
+    ],
+    "category": "Urban Planning",
+    "category_slug": "urban-planning",
+    "doi": "10.1016/j.treng.2022.100122",
+    "work_url": "https://doi.org/10.1016/j.treng.2022.100122",
+    "source_url": "https://doi.org/10.1016/j.treng.2022.100122",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666691X22000203/pdf",
     "dataset_url": null
   },
   {
