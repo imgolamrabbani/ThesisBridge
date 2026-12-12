@@ -123,6 +123,31 @@ create table if not exists public.bookmarks (
   primary key (user_id, paper_id, list_type)
 );
 
+alter table public.bookmarks
+  add column if not exists list_type text not null default 'favorite';
+
+do $$
+begin
+  if not exists (
+    select 1 from pg_constraint
+    where conrelid = 'public.bookmarks'::regclass
+      and conname = 'bookmarks_list_type_check'
+  ) then
+    alter table public.bookmarks
+      add constraint bookmarks_list_type_check check (list_type in ('favorite', 'read_later'));
+  end if;
+
+  if exists (
+    select 1 from pg_constraint
+    where conrelid = 'public.bookmarks'::regclass
+      and contype = 'p'
+      and array_length(conkey, 1) = 2
+  ) then
+    alter table public.bookmarks drop constraint bookmarks_pkey;
+    alter table public.bookmarks add primary key (user_id, paper_id, list_type);
+  end if;
+end $$;
+
 create table if not exists public.submission_reviews (
   id uuid primary key default gen_random_uuid(),
   paper_id uuid not null references public.research_papers(id) on delete cascade,
